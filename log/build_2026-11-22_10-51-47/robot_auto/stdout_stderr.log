@@ -1,0 +1,60 @@
+[ 20%] Building CXX object CMakeFiles/rviz_base_sim.dir/src/map_display.cpp.o
+[ 40%] Linking CXX shared library librviz_base_sim.so
+[100%] Built target rviz_base_sim
+-- Install configuration: ""
+-- Installing: /home/tsosh/auto_ws/install/robot_auto/lib/librviz_base_sim.so
+-- Set non-toolchain portion of runtime path of "/home/tsosh/auto_ws/install/robot_auto/lib/librviz_base_sim.so" to ""
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/include
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/include/robot_auto
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/include/robot_auto/map_display.hpp
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/include/robot_auto/csv_map.hpp
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/include/robot_auto/wheel_kinematics.hpp
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/urdf
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/urdf/omuni.urdf.xacro
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/launch
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/launch/robot_visualizer.xml
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/rviz
+-- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/rviz/robot_visualizer.rviz
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_2.stl
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_keisokurinn_3d_02_01_1.stl
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_core.stl
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1.stl
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_2_core.stl
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_3omuni_ziku01_01_1.stl
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_keisokurinn_3d_01_02_1.stl
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/c_26_off_omuni_1.dae
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/RoboMaster_M3508_P19_Brushless_DC_Gear_Motor_Non_Cable_1.dae
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_3_core.stl
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/c_26_off_omuni_1.stl
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/c_10_15_4_F_1.dae
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/c_10_15_4_F_1.stl
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/RoboMaster_M3508_P19_Brushless_DC_Gear_Motor_Non_Cable_1.stl
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_3.dae
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_keisokurinn_3d_01_02_1.dae
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_keisokurinn_3d_02_01_1.dae
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_3omuni_ziku01_01_1.dae
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_2.dae
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_3.stl
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1.dae
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/config
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/config/nav2_params.yaml
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/config/map
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/config/map/line_segments.csv
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/config/map/circles.csv
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/ament_index/resource_index/package_run_dependencies/robot_auto
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/ament_index/resource_index/parent_prefix_path/robot_auto
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/environment/ament_prefix_path.sh
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/environment/path.sh
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/environment/path.dsv
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/local_setup.bash
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/local_setup.sh
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/local_setup.zsh
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/local_setup.dsv
+-- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/package.dsv
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/ament_index/resource_index/packages/robot_auto
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/ament_index/resource_index/rclcpp_components/robot_auto
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/cmake/robot_autoConfig.cmake
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/cmake/robot_autoConfig-version.cmake
+-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/package.xml

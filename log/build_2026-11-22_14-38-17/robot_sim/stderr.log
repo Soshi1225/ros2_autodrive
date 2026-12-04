@@ -1,0 +1,7 @@
+[01m[K/home/tsosh/auto_ws/src/robot_sim/src/rviz_base_sim.cpp:17:10:[m[K [01;31m[Kfatal error: [m[Krobot_navigation/csv_map.hpp: そのようなファイルやディレクトリはありません
+   17 | #include [01;31m[K"robot_navigation/csv_map.hpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/rviz_base_sim_component.dir/build.make:76: CMakeFiles/rviz_base_sim_component.dir/src/rviz_base_sim.cpp.o] エラー 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rviz_base_sim_component.dir/all] エラー 2
+gmake: *** [Makefile:146: all] エラー 2

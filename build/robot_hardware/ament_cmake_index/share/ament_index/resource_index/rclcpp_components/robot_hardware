@@ -1,0 +1,3 @@
+robot_hardware::Canable;lib/libcanable_component.so
+robot_hardware::Eariel;lib/libdevice_components.so
+robot_hardware::Jupiter;lib/libdevice_components.so

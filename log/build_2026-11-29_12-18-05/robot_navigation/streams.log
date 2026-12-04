@@ -1,0 +1,46 @@
+[0.091s] Invoking command in '/home/tsosh/auto_ws/build/robot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_navigation -- -j12 -l12
+[0.668s] [ 16%] Built target csv_map_node
+[0.805s] [ 50%] Built target robot_navigation_components
+[0.954s] [ 66%] Built target map_display_node
+[0.961s] [ 83%] Built target wheel_kinematics_node
+[1.059s] [ 91%] Building CXX object CMakeFiles/navigation_node.dir/src/navigation_node.cpp.o
+[63.368s] [100%] Linking CXX executable navigation_node
+[65.838s] [100%] Built target navigation_node
+[65.863s] Invoked command in '/home/tsosh/auto_ws/build/robot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_navigation -- -j12 -l12
+[65.891s] Invoking command in '/home/tsosh/auto_ws/build/robot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_navigation
+[65.910s] -- Install configuration: ""
+[65.911s] -- Execute custom install script
+[65.912s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/lib/robot_navigation/navigation_node
+[65.913s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/lib/robot_navigation/csv_map_node
+[65.915s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/lib/robot_navigation/map_display_node
+[65.916s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/lib/robot_navigation/wheel_kinematics_node
+[65.916s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/lib/librobot_navigation_components.so
+[65.918s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/robot_navigation/config/map/circles.csv
+[65.918s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/robot_navigation/config/map/line_segments.csv
+[65.918s] -- Symlinking: /home/tsosh/auto_ws/install/robot_navigation/share/robot_navigation/config/navigation.yaml
+[65.938s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/robot_navigation/launch/navigation.launch.xml
+[65.939s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/include/robot_navigation/csv_map.hpp
+[65.940s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/include/robot_navigation/map_display.hpp
+[65.941s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/include/robot_navigation/robot_model.hpp
+[65.942s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/include/robot_navigation/wheel_kinematics.hpp
+[65.943s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/robot_navigation/environment/library_path.sh
+[65.944s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/robot_navigation/environment/library_path.dsv
+[65.944s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/ament_index/resource_index/package_run_dependencies/robot_navigation
+[65.944s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/ament_index/resource_index/parent_prefix_path/robot_navigation
+[65.944s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/robot_navigation/environment/ament_prefix_path.sh
+[65.944s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/robot_navigation/environment/ament_prefix_path.dsv
+[65.944s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/robot_navigation/environment/path.sh
+[65.945s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/robot_navigation/environment/path.dsv
+[65.945s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/robot_navigation/local_setup.bash
+[65.945s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/robot_navigation/local_setup.sh
+[65.945s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/robot_navigation/local_setup.zsh
+[65.945s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/robot_navigation/local_setup.dsv
+[65.946s] -- Symlinking: /home/tsosh/auto_ws/install/robot_navigation/share/robot_navigation/package.dsv
+[65.965s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/ament_index/resource_index/packages/robot_navigation
+[65.966s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/ament_index/resource_index/rclcpp_components/robot_navigation
+[65.966s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/robot_navigation/cmake/ament_cmake_export_include_directories-extras.cmake
+[65.966s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/robot_navigation/cmake/ament_cmake_export_libraries-extras.cmake
+[65.967s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/robot_navigation/cmake/robot_navigationConfig.cmake
+[65.967s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/robot_navigation/cmake/robot_navigationConfig-version.cmake
+[65.967s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_navigation/share/robot_navigation/package.xml
+[65.972s] Invoked command in '/home/tsosh/auto_ws/build/robot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_navigation

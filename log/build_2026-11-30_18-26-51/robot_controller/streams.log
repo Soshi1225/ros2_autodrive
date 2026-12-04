@@ -1,0 +1,30 @@
+[0.028s] Invoking command in '/home/tsosh/auto_ws/build/robot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_controller -- -j12 -l12
+[0.168s] [ 33%] Built target joy_to_twist_component
+[0.169s] [ 66%] Built target joy_to_twist
+[0.179s] [ 83%] Building CXX object CMakeFiles/velocity_selector.dir/src/velocity_selector.cpp.o
+[30.791s] [100%] Linking CXX executable velocity_selector
+[31.900s] [100%] Built target velocity_selector
+[31.938s] Invoked command in '/home/tsosh/auto_ws/build/robot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_controller -- -j12 -l12
+[31.961s] Invoking command in '/home/tsosh/auto_ws/build/robot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_controller
+[31.975s] -- Install configuration: ""
+[31.976s] -- Execute custom install script
+[31.977s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/lib/robot_controller/joy_to_twist
+[31.978s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/lib/libjoy_to_twist_component.so
+[31.979s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/lib/robot_controller/velocity_selector
+[31.980s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/ament_index/resource_index/package_run_dependencies/robot_controller
+[31.981s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/ament_index/resource_index/parent_prefix_path/robot_controller
+[31.981s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/environment/ament_prefix_path.sh
+[31.982s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/environment/ament_prefix_path.dsv
+[31.983s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/environment/path.sh
+[31.984s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/environment/path.dsv
+[31.984s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/local_setup.bash
+[31.985s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/local_setup.sh
+[31.986s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/local_setup.zsh
+[31.986s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/local_setup.dsv
+[31.986s] -- Symlinking: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/package.dsv
+[32.006s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/ament_index/resource_index/packages/robot_controller
+[32.007s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/ament_index/resource_index/rclcpp_components/robot_controller
+[32.007s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/cmake/robot_controllerConfig.cmake
+[32.007s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/cmake/robot_controllerConfig-version.cmake
+[32.008s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/package.xml
+[32.010s] Invoked command in '/home/tsosh/auto_ws/build/robot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_controller

@@ -1,0 +1,4 @@
+Invoking command in '/home/tsosh/auto_ws/build/robot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_sim -- -j12 -l12
+Invoked command in '/home/tsosh/auto_ws/build/robot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_sim -- -j12 -l12
+Invoking command in '/home/tsosh/auto_ws/build/robot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_sim
+Invoked command in '/home/tsosh/auto_ws/build/robot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_sim

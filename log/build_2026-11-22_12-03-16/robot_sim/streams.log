@@ -1,0 +1,53 @@
+[0.041s] Invoking command in '/home/tsosh/auto_ws/build/robot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/tsosh/auto_ws/src/robot_sim -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tsosh/auto_ws/install/robot_sim
+[0.239s] -- The C compiler identification is GNU 13.3.0
+[0.979s] -- The CXX compiler identification is GNU 13.3.0
+[1.514s] -- Detecting C compiler ABI info
+[1.817s] -- Detecting C compiler ABI info - done
+[1.831s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.832s] -- Detecting C compile features
+[1.832s] -- Detecting C compile features - done
+[1.921s] -- Detecting CXX compiler ABI info
+[2.237s] -- Detecting CXX compiler ABI info - done
+[2.254s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.254s] -- Detecting CXX compile features
+[2.254s] -- Detecting CXX compile features - done
+[2.258s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.499s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.628s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.697s] -- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+[2.957s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.980s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[3.005s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.032s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.168s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[3.174s] -- Found rmw_cyclonedds_cpp: 2.2.4 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[3.342s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[3.453s] -- Found rclcpp_components: 28.1.22 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[3.505s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[3.675s] -- Added test 'lint_cmake' to check CMake code style
+[3.675s] -- Added test 'xmllint' to check XML markup files
+[3.677s] -- Configuring done (3.6s)
+[3.686s] -- Generating done (0.0s)
+[3.692s] -- Build files have been written to: /home/tsosh/auto_ws/build/robot_sim
+[3.700s] Invoked command in '/home/tsosh/auto_ws/build/robot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/tsosh/auto_ws/src/robot_sim -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tsosh/auto_ws/install/robot_sim
+[3.702s] Invoking command in '/home/tsosh/auto_ws/build/robot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_sim -- -j12 -l12
+[3.750s] Invoked command in '/home/tsosh/auto_ws/build/robot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_sim -- -j12 -l12
+[3.752s] Invoking command in '/home/tsosh/auto_ws/build/robot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_sim
+[3.759s] -- Install configuration: ""
+[3.760s] -- Execute custom install script
+[3.761s] -- Symlinking: /home/tsosh/auto_ws/install/robot_sim/share/ament_index/resource_index/package_run_dependencies/robot_sim
+[3.774s] -- Symlinking: /home/tsosh/auto_ws/install/robot_sim/share/ament_index/resource_index/parent_prefix_path/robot_sim
+[3.787s] -- Symlinking: /home/tsosh/auto_ws/install/robot_sim/share/robot_sim/environment/ament_prefix_path.sh
+[3.795s] -- Symlinking: /home/tsosh/auto_ws/install/robot_sim/share/robot_sim/environment/ament_prefix_path.dsv
+[3.804s] -- Symlinking: /home/tsosh/auto_ws/install/robot_sim/share/robot_sim/environment/path.sh
+[3.814s] -- Symlinking: /home/tsosh/auto_ws/install/robot_sim/share/robot_sim/environment/path.dsv
+[3.823s] -- Symlinking: /home/tsosh/auto_ws/install/robot_sim/share/robot_sim/local_setup.bash
+[3.832s] -- Symlinking: /home/tsosh/auto_ws/install/robot_sim/share/robot_sim/local_setup.sh
+[3.843s] -- Symlinking: /home/tsosh/auto_ws/install/robot_sim/share/robot_sim/local_setup.zsh
+[3.854s] -- Symlinking: /home/tsosh/auto_ws/install/robot_sim/share/robot_sim/local_setup.dsv
+[3.862s] -- Symlinking: /home/tsosh/auto_ws/install/robot_sim/share/robot_sim/package.dsv
+[3.874s] -- Symlinking: /home/tsosh/auto_ws/install/robot_sim/share/ament_index/resource_index/packages/robot_sim
+[3.883s] -- Symlinking: /home/tsosh/auto_ws/install/robot_sim/share/robot_sim/cmake/robot_simConfig.cmake
+[3.893s] -- Symlinking: /home/tsosh/auto_ws/install/robot_sim/share/robot_sim/cmake/robot_simConfig-version.cmake
+[3.902s] -- Symlinking: /home/tsosh/auto_ws/install/robot_sim/share/robot_sim/package.xml
+[3.914s] Invoked command in '/home/tsosh/auto_ws/build/robot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_sim

@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/tsosh/auto_ws/build/robot_hardware/rosidl_generator_py/robot_hardware/robot_hardware_s__rosidl_typesupport_c.so" "TARGETS" "robot_hardware_s__rosidl_typesupport_c" "DESTINATION" "lib/python3.12/site-packages/robot_hardware")

@@ -1,0 +1,69 @@
+[0.019s] Invoking command in '/home/tsosh/auto_ws/build/robot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/tsosh/auto_ws/src/robot_hardware/robot_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tsosh/auto_ws/install/robot_controller
+[0.279s] -- The C compiler identification is GNU 13.3.0
+[1.332s] -- The CXX compiler identification is GNU 13.3.0
+[2.231s] -- Detecting C compiler ABI info
+[2.699s] -- Detecting C compiler ABI info - done
+[2.720s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.721s] -- Detecting C compile features
+[2.721s] -- Detecting C compile features - done
+[2.884s] -- Detecting CXX compiler ABI info
+[3.353s] -- Detecting CXX compiler ABI info - done
+[3.375s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.375s] -- Detecting CXX compile features
+[3.376s] -- Detecting CXX compile features - done
+[3.386s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[3.762s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[3.942s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[4.086s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[4.443s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[4.484s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[4.531s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.580s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.761s] -- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+[4.952s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[4.962s] -- Found rmw_cyclonedds_cpp: 2.2.4 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[5.240s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[5.431s] -- Found rclcpp_components: 28.1.22 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[5.544s] -- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[5.631s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[5.959s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[5.959s] -- Configured cppcheck include dirs: 
+[5.959s] -- Configured cppcheck exclude dirs and/or files: 
+[5.964s] -- Added test 'lint_cmake' to check CMake code style
+[5.969s] -- Added test 'uncrustify' to check C / C++ code style
+[5.969s] -- Configured uncrustify additional arguments: 
+[5.972s] -- Added test 'xmllint' to check XML markup files
+[5.980s] -- Configuring done (5.9s)
+[6.022s] -- Generating done (0.0s)
+[6.037s] -- Build files have been written to: /home/tsosh/auto_ws/build/robot_controller
+[6.059s] Invoked command in '/home/tsosh/auto_ws/build/robot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/tsosh/auto_ws/src/robot_hardware/robot_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tsosh/auto_ws/install/robot_controller
+[6.062s] Invoking command in '/home/tsosh/auto_ws/build/robot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_controller -- -j12 -l12
+[6.176s] [ 25%] Building CXX object CMakeFiles/joy_to_twist_component.dir/src/joy_to_twist.cpp.o
+[6.177s] [ 50%] Building CXX object CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.o
+[15.769s] [ 75%] Linking CXX executable joy_to_twist
+[16.157s] [ 75%] Built target joy_to_twist
+[28.638s] [100%] Linking CXX shared library libjoy_to_twist_component.so
+[29.644s] [100%] Built target joy_to_twist_component
+[29.674s] Invoked command in '/home/tsosh/auto_ws/build/robot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_controller -- -j12 -l12
+[29.703s] Invoking command in '/home/tsosh/auto_ws/build/robot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_controller
+[29.731s] -- Install configuration: ""
+[29.732s] -- Execute custom install script
+[29.743s] -- Symlinking: /home/tsosh/auto_ws/install/robot_controller/lib/robot_controller/joy_to_twist
+[29.772s] -- Symlinking: /home/tsosh/auto_ws/install/robot_controller/lib/libjoy_to_twist_component.so
+[29.802s] -- Symlinking: /home/tsosh/auto_ws/install/robot_controller/share/ament_index/resource_index/package_run_dependencies/robot_controller
+[29.835s] -- Symlinking: /home/tsosh/auto_ws/install/robot_controller/share/ament_index/resource_index/parent_prefix_path/robot_controller
+[29.869s] -- Symlinking: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/environment/ament_prefix_path.sh
+[29.892s] -- Symlinking: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/environment/ament_prefix_path.dsv
+[29.911s] -- Symlinking: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/environment/path.sh
+[29.929s] -- Symlinking: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/environment/path.dsv
+[29.946s] -- Symlinking: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/local_setup.bash
+[29.965s] -- Symlinking: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/local_setup.sh
+[29.983s] -- Symlinking: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/local_setup.zsh
+[30.003s] -- Symlinking: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/local_setup.dsv
+[30.019s] -- Symlinking: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/package.dsv
+[30.035s] -- Symlinking: /home/tsosh/auto_ws/install/robot_controller/share/ament_index/resource_index/packages/robot_controller
+[30.053s] -- Symlinking: /home/tsosh/auto_ws/install/robot_controller/share/ament_index/resource_index/rclcpp_components/robot_controller
+[30.076s] -- Symlinking: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/cmake/robot_controllerConfig.cmake
+[30.096s] -- Symlinking: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/cmake/robot_controllerConfig-version.cmake
+[30.121s] -- Symlinking: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/package.xml
+[30.144s] Invoked command in '/home/tsosh/auto_ws/build/robot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_controller

@@ -1,0 +1,454 @@
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found ament_index_cpp: 1.8.4 (/opt/ros/jazzy/share/ament_index_cpp/cmake)
+-- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found nav_msgs: 5.3.8 (/opt/ros/jazzy/share/nav_msgs/cmake)
+-- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_cyclonedds_cpp: 2.2.4 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+-- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+-- Found rclcpp_components: 28.1.22 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+-- Found tf2_ros: 0.36.23 (/opt/ros/jazzy/share/tf2_ros/cmake)
+-- Found visualization_msgs: 5.3.8 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+-- Configuring done (2.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/tsosh/auto_ws/build/robot_navigation
+[ 50%] [32mBuilding CXX object CMakeFiles/robot_navigation_components.dir/src/wheel_kinematics.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/robot_navigation_components.dir/src/csv_map.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/robot_navigation_components.dir/src/map_display.cpp.o[0m
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:101:1:[m[K [01;31m[Kerror: [m[K‘[01m[KCsvMap[m[K’ does not name a type
+  101 | [01;31m[KCsvMap[m[K::CsvMap(
+      | [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:115:6:[m[K [01;31m[Kerror: [m[K‘[01m[KCsvMap[m[K’ has not been declared
+  115 | void [01;31m[KCsvMap[m[K::load_line_segments(const std::string & path)
+      |      [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K In function ‘[01m[Kvoid robot_auto::[01;32m[Kload_line_segments[m[K(const std::string&)[m[K’:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:140:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kline_segments_[m[K’ was not declared in this scope; did you mean ‘[01m[Kload_line_segments[m[K’?
+  140 |     [01;31m[Kline_segments_[m[K.push_back({values[0], values[1], values[3], values[4]});
+      |     [01;31m[K^~~~~~~~~~~~~~[m[K
+      |     [32m[Kload_line_segments[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K At global scope:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:147:6:[m[K [01;31m[Kerror: [m[K‘[01m[KCsvMap[m[K’ has not been declared
+  147 | void [01;31m[KCsvMap[m[K::load_circles(const std::string & path)
+      |      [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K In function ‘[01m[Kvoid robot_auto::[01;32m[Kload_circles[m[K(const std::string&)[m[K’:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:172:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcircles_[m[K’ was not declared in this scope
+  172 |     [01;31m[Kcircles_[m[K.push_back({values[0], values[1], values[3], values[4], values[5]});
+      |     [01;31m[K^~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K At global scope:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:179:8:[m[K [01;31m[Kerror: [m[K‘[01m[KCsvMap[m[K’ has not been declared
+  179 | double [01;31m[KCsvMap[m[K::point_segment_distance_squared(
+      |        [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:193:6:[m[K [01;31m[Kerror: [m[K‘[01m[KCsvMap[m[K’ has not been declared
+  193 | bool [01;31m[KCsvMap[m[K::angle_is_on_arc(double angle, double start, double end)
+      |      [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:210:6:[m[K [01;31m[Kerror: [m[K‘[01m[KCsvMap[m[K’ has not been declared
+  210 | void [01;31m[KCsvMap[m[K::rasterize()
+      |      [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K In function ‘[01m[Kvoid robot_auto::[01;32m[Krasterize[m[K()[m[K’:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:212:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kline_segments_[m[K’ was not declared in this scope; did you mean ‘[01m[Kload_line_segments[m[K’?
+  212 |   if ([01;31m[Kline_segments_[m[K.empty() && circles_.empty()) {
+      |       [01;31m[K^~~~~~~~~~~~~~[m[K
+      |       [32m[Kload_line_segments[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:212:33:[m[K [01;31m[Kerror: [m[K‘[01m[Kcircles_[m[K’ was not declared in this scope
+  212 |   if (line_segments_.empty() && [01;31m[Kcircles_[m[K.empty()) {
+      |                                 [01;31m[K^~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:220:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kline_segments_[m[K’ was not declared in this scope; did you mean ‘[01m[Kload_line_segments[m[K’?
+  220 |   for (const auto & segment : [01;31m[Kline_segments_[m[K) {
+      |                               [01;31m[K^~~~~~~~~~~~~~[m[K
+      |                               [32m[Kload_line_segments[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:221:21:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kmin(<brace-enclosed initializer list>)[m[K’
+  221 |     min_x = [01;31m[Kstd::min({min_x, segment.start_x, segment.end_x})[m[K;
+      |             [01;31m[K~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/13/string:51[m[K,
+                 from [01m[K/home/tsosh/auto_ws/src/robot_navigation/include/robot_navigation/csv_map.hpp:6[m[K,
+                 from [01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:1[m[K:
+[01m[K/usr/include/c++/13/bits/stl_algobase.h:233:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp> constexpr const _Tp& std::[01;32m[Kmin[m[K(const _Tp&, const _Tp&)[m[K’
+  233 |     [01;36m[Kmin[m[K(const _Tp& __a, const _Tp& __b)
+      |     [01;36m[K^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algobase.h:233:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:221:21:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 1 provided
+  221 |     min_x = [01;36m[Kstd::min({min_x, segment.start_x, segment.end_x})[m[K;
+      |             [01;36m[K~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algobase.h:281:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class _Compare> constexpr const _Tp& std::[01;32m[Kmin[m[K(const _Tp&, const _Tp&, _Compare)[m[K’
+  281 |     [01;36m[Kmin[m[K(const _Tp& __a, const _Tp& __b, _Compare __comp)
+      |     [01;36m[K^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algobase.h:281:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:221:21:[m[K [01;36m[Knote: [m[K  candidate expects 3 arguments, 1 provided
+  221 |     min_x = [01;36m[Kstd::min({min_x, segment.start_x, segment.end_x})[m[K;
+      |             [01;36m[K~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/13/algorithm:61[m[K,
+                 from [01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:3[m[K:
+[01m[K/usr/include/c++/13/bits/stl_algo.h:5775:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp> constexpr _Tp std::[01;32m[Kmin[m[K(initializer_list<_Tp>)[m[K’
+ 5775 |     [01;36m[Kmin[m[K(initializer_list<_Tp> __l)
+      |     [01;36m[K^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algo.h:5775:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/usr/include/c++/13/bits/stl_algo.h:5785:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class _Compare> constexpr _Tp std::[01;32m[Kmin[m[K(initializer_list<_Tp>, _Compare)[m[K’
+ 5785 |     [01;36m[Kmin[m[K(initializer_list<_Tp> __l, _Compare __comp)
+      |     [01;36m[K^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algo.h:5785:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:222:21:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kmin(<brace-enclosed initializer list>)[m[K’
+  222 |     min_y = [01;31m[Kstd::min({min_y, segment.start_y, segment.end_y})[m[K;
+      |             [01;31m[K~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algobase.h:233:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp> constexpr const _Tp& std::[01;32m[Kmin[m[K(const _Tp&, const _Tp&)[m[K’
+  233 |     [01;36m[Kmin[m[K(const _Tp& __a, const _Tp& __b)
+      |     [01;36m[K^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algobase.h:233:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:222:21:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 1 provided
+  222 |     min_y = [01;36m[Kstd::min({min_y, segment.start_y, segment.end_y})[m[K;
+      |             [01;36m[K~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algobase.h:281:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class _Compare> constexpr const _Tp& std::[01;32m[Kmin[m[K(const _Tp&, const _Tp&, _Compare)[m[K’
+  281 |     [01;36m[Kmin[m[K(const _Tp& __a, const _Tp& __b, _Compare __comp)
+      |     [01;36m[K^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algobase.h:281:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:222:21:[m[K [01;36m[Knote: [m[K  candidate expects 3 arguments, 1 provided
+  222 |     min_y = [01;36m[Kstd::min({min_y, segment.start_y, segment.end_y})[m[K;
+      |             [01;36m[K~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algo.h:5775:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp> constexpr _Tp std::[01;32m[Kmin[m[K(initializer_list<_Tp>)[m[K’
+ 5775 |     [01;36m[Kmin[m[K(initializer_list<_Tp> __l)
+      |     [01;36m[K^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algo.h:5775:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/usr/include/c++/13/bits/stl_algo.h:5785:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class _Compare> constexpr _Tp std::[01;32m[Kmin[m[K(initializer_list<_Tp>, _Compare)[m[K’
+ 5785 |     [01;36m[Kmin[m[K(initializer_list<_Tp> __l, _Compare __comp)
+      |     [01;36m[K^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algo.h:5785:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:223:21:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kmax(<brace-enclosed initializer list>)[m[K’
+  223 |     max_x = [01;31m[Kstd::max({max_x, segment.start_x, segment.end_x})[m[K;
+      |             [01;31m[K~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algobase.h:257:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp> constexpr const _Tp& std::[01;32m[Kmax[m[K(const _Tp&, const _Tp&)[m[K’
+  257 |     [01;36m[Kmax[m[K(const _Tp& __a, const _Tp& __b)
+      |     [01;36m[K^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algobase.h:257:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:223:21:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 1 provided
+  223 |     max_x = [01;36m[Kstd::max({max_x, segment.start_x, segment.end_x})[m[K;
+      |             [01;36m[K~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algobase.h:303:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class _Compare> constexpr const _Tp& std::[01;32m[Kmax[m[K(const _Tp&, const _Tp&, _Compare)[m[K’
+  303 |     [01;36m[Kmax[m[K(const _Tp& __a, const _Tp& __b, _Compare __comp)
+      |     [01;36m[K^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algobase.h:303:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:223:21:[m[K [01;36m[Knote: [m[K  candidate expects 3 arguments, 1 provided
+  223 |     max_x = [01;36m[Kstd::max({max_x, segment.start_x, segment.end_x})[m[K;
+      |             [01;36m[K~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algo.h:5795:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp> constexpr _Tp std::[01;32m[Kmax[m[K(initializer_list<_Tp>)[m[K’
+ 5795 |     [01;36m[Kmax[m[K(initializer_list<_Tp> __l)
+      |     [01;36m[K^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algo.h:5795:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/usr/include/c++/13/bits/stl_algo.h:5805:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class _Compare> constexpr _Tp std::[01;32m[Kmax[m[K(initializer_list<_Tp>, _Compare)[m[K’
+ 5805 |     [01;36m[Kmax[m[K(initializer_list<_Tp> __l, _Compare __comp)
+      |     [01;36m[K^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algo.h:5805:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:224:21:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kmax(<brace-enclosed initializer list>)[m[K’
+  224 |     max_y = [01;31m[Kstd::max({max_y, segment.start_y, segment.end_y})[m[K;
+      |             [01;31m[K~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algobase.h:257:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp> constexpr const _Tp& std::[01;32m[Kmax[m[K(const _Tp&, const _Tp&)[m[K’
+  257 |     [01;36m[Kmax[m[K(const _Tp& __a, const _Tp& __b)
+      |     [01;36m[K^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algobase.h:257:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:224:21:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 1 provided
+  224 |     max_y = [01;36m[Kstd::max({max_y, segment.start_y, segment.end_y})[m[K;
+      |             [01;36m[K~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algobase.h:303:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class _Compare> constexpr const _Tp& std::[01;32m[Kmax[m[K(const _Tp&, const _Tp&, _Compare)[m[K’
+  303 |     [01;36m[Kmax[m[K(const _Tp& __a, const _Tp& __b, _Compare __comp)
+      |     [01;36m[K^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algobase.h:303:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:224:21:[m[K [01;36m[Knote: [m[K  candidate expects 3 arguments, 1 provided
+  224 |     max_y = [01;36m[Kstd::max({max_y, segment.start_y, segment.end_y})[m[K;
+      |             [01;36m[K~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algo.h:5795:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp> constexpr _Tp std::[01;32m[Kmax[m[K(initializer_list<_Tp>)[m[K’
+ 5795 |     [01;36m[Kmax[m[K(initializer_list<_Tp> __l)
+      |     [01;36m[K^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algo.h:5795:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/usr/include/c++/13/bits/stl_algo.h:5805:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class _Compare> constexpr _Tp std::[01;32m[Kmax[m[K(initializer_list<_Tp>, _Compare)[m[K’
+ 5805 |     [01;36m[Kmax[m[K(initializer_list<_Tp> __l, _Compare __comp)
+      |     [01;36m[K^~~[m[K
+[01m[K/usr/include/c++/13/bits/stl_algo.h:5805:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:226:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kcircles_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcircle[m[K’?
+  226 |   for (const auto & circle : [01;31m[Kcircles_[m[K) {
+      |                              [01;31m[K^~~~~~~~[m[K
+      |                              [32m[Kcircle[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:233:3:[m[K [01;31m[Kerror: [m[K‘[01m[Korigin_x_[m[K’ was not declared in this scope
+  233 |   [01;31m[Korigin_x_[m[K = min_x;
+      |   [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:234:3:[m[K [01;31m[Kerror: [m[K‘[01m[Korigin_y_[m[K’ was not declared in this scope
+  234 |   [01;31m[Korigin_y_[m[K = min_y;
+      |   [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:235:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kwidth_[m[K’ was not declared in this scope
+  235 |   [01;31m[Kwidth_[m[K = grid_cells_for_span(max_x - min_x, resolution_);
+      |   [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:235:47:[m[K [01;31m[Kerror: [m[K‘[01m[Kresolution_[m[K’ was not declared in this scope
+  235 |   width_ = grid_cells_for_span(max_x - min_x, [01;31m[Kresolution_[m[K);
+      |                                               [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:236:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kheight_[m[K’ was not declared in this scope
+  236 |   [01;31m[Kheight_[m[K = grid_cells_for_span(max_y - min_y, resolution_);
+      |   [01;31m[K^~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:240:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kdata_[m[K’ was not declared in this scope
+  240 |   [01;31m[Kdata_[m[K.assign(width_ * height_, 0);
+      |   [01;31m[K^~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:249:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kline_segments_[m[K’ was not declared in this scope; did you mean ‘[01m[Kload_line_segments[m[K’?
+  249 |       for (const auto & segment : [01;31m[Kline_segments_[m[K) {
+      |                                   [01;31m[K^~~~~~~~~~~~~~[m[K
+      |                                   [32m[Kload_line_segments[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:259:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kcircles_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcircle[m[K’?
+  259 |         for (const auto & circle : [01;31m[Kcircles_[m[K) {
+      |                                    [01;31m[K^~~~~~~~[m[K
+      |                                    [32m[Kcircle[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K At global scope:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:285:6:[m[K [01;31m[Kerror: [m[K‘[01m[KCsvMap[m[K’ has not been declared
+  285 | bool [01;31m[KCsvMap[m[K::cell_is_occupied(std::ptrdiff_t x, std::ptrdiff_t y) const
+      |      [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:285:67:[m[K [01;31m[Kerror: [m[Knon-member function ‘[01m[Kbool robot_auto::[01;32m[Kcell_is_occupied[m[K(std::ptrdiff_t, std::ptrdiff_t)[m[K’ cannot have cv-qualifier
+  285 |  CsvMap::cell_is_occupied(std::ptrdiff_t x, std::ptrdiff_t y) [01;31m[Kconst[m[K
+      |                                                               [01;31m[K^~~~~[m[K
+
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K In function ‘[01m[Kbool robot_auto::[01;32m[Kcell_is_occupied[m[K(std::ptrdiff_t, std::ptrdiff_t)[m[K’:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:288:38:[m[K [01;31m[Kerror: [m[K‘[01m[Kwidth_[m[K’ was not declared in this scope
+  288 |     x >= static_cast<std::ptrdiff_t>([01;31m[Kwidth_[m[K) ||
+      |                                      [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:289:38:[m[K [01;31m[Kerror: [m[K‘[01m[Kheight_[m[K’ was not declared in this scope
+  289 |     y >= static_cast<std::ptrdiff_t>([01;31m[Kheight_[m[K))
+      |                                      [01;31m[K^~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:293:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kdata_[m[K’ was not declared in this scope
+  293 |   return [01;31m[Kdata_[m[K[static_cast<std::size_t>(y) * width_ +
+      |          [01;31m[K^~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:293:46:[m[K [01;31m[Kerror: [m[K‘[01m[Kwidth_[m[K’ was not declared in this scope
+  293 |   return data_[static_cast<std::size_t>(y) * [01;31m[Kwidth_[m[K +
+      |                                              [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K At global scope:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:297:6:[m[K [01;31m[Kerror: [m[K‘[01m[KCsvMap[m[K’ has not been declared
+  297 | bool [01;31m[KCsvMap[m[K::position_is_free(double x, double y, double robot_radius) const
+      |      [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:297:72:[m[K [01;31m[Kerror: [m[Knon-member function ‘[01m[Kbool robot_auto::[01;32m[Kposition_is_free[m[K(double, double, double)[m[K’ cannot have cv-qualifier
+  297 | ap::position_is_free(double x, double y, double robot_radius) [01;31m[Kconst[m[K
+      |                                                               [01;31m[K^~~~~[m[K
+
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K In function ‘[01m[Kbool robot_auto::[01;32m[Kposition_is_free[m[K(double, double, double)[m[K’:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:300:36:[m[K [01;31m[Kerror: [m[K‘[01m[Korigin_x_[m[K’ was not declared in this scope
+  300 |     std::floor((x - robot_radius - [01;31m[Korigin_x_[m[K) / resolution_));
+      |                                    [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:300:49:[m[K [01;31m[Kerror: [m[K‘[01m[Kresolution_[m[K’ was not declared in this scope
+  300 |     std::floor((x - robot_radius - origin_x_) / [01;31m[Kresolution_[m[K));
+      |                                                 [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:304:36:[m[K [01;31m[Kerror: [m[K‘[01m[Korigin_y_[m[K’ was not declared in this scope
+  304 |     std::floor((y - robot_radius - [01;31m[Korigin_y_[m[K) / resolution_));
+      |                                    [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:308:47:[m[K [01;31m[Kerror: [m[K‘[01m[Kwidth_[m[K’ was not declared in this scope
+  308 |     max_cell_x >= static_cast<std::ptrdiff_t>([01;31m[Kwidth_[m[K) ||
+      |                                               [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:309:47:[m[K [01;31m[Kerror: [m[K‘[01m[Kheight_[m[K’ was not declared in this scope
+  309 |     max_cell_y >= static_cast<std::ptrdiff_t>([01;31m[Kheight_[m[K))
+      |                                               [01;31m[K^~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K At global scope:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:333:6:[m[K [01;31m[Kerror: [m[K‘[01m[KCsvMap[m[K’ has not been declared
+  333 | bool [01;31m[KCsvMap[m[K::position_is_occupied(double x, double y) const
+      |      [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:333:55:[m[K [01;31m[Kerror: [m[Knon-member function ‘[01m[Kbool robot_auto::[01;32m[Kposition_is_occupied[m[K(double, double)[m[K’ cannot have cv-qualifier
+  333 | bool CsvMap::position_is_occupied(double x, double y) [01;31m[Kconst[m[K
+      |                                                       [01;31m[K^~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K In function ‘[01m[Kbool robot_auto::[01;32m[Kposition_is_occupied[m[K(double, double)[m[K’:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:336:21:[m[K [01;31m[Kerror: [m[K‘[01m[Korigin_x_[m[K’ was not declared in this scope
+  336 |     std::floor((x - [01;31m[Korigin_x_[m[K) / resolution_));
+      |                     [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:336:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kresolution_[m[K’ was not declared in this scope
+  336 |     std::floor((x - origin_x_) / [01;31m[Kresolution_[m[K));
+      |                                  [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:338:21:[m[K [01;31m[Kerror: [m[K‘[01m[Korigin_y_[m[K’ was not declared in this scope
+  338 |     std::floor((y - [01;31m[Korigin_y_[m[K) / resolution_));
+      |                     [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/wheel_kinematics.cpp:30:6:[m[K [01;31m[Kerror: [m[K‘[01m[KWheelKinematics[m[K’ has not been declared
+   30 | void [01;31m[KWheelKinematics[m[K::update(
+      |      [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K At global scope:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:342:8:[m[K [01;31m[Kerror: [m[K‘[01m[KCsvMap[m[K’ has not been declared
+  342 | double [01;31m[KCsvMap[m[K::raycast(
+      |        [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:344:39:[m[K [01;31m[Kerror: [m[Knon-member function ‘[01m[Kdouble robot_auto::[01;32m[Kraycast[m[K(double, double, double, double, double, double)[m[K’ cannot have cv-qualifier
+  344 |   double range_min, double range_max) [01;31m[Kconst[m[K
+      |                                       [01;31m[K^~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K In function ‘[01m[Kdouble robot_auto::[01;32m[Kraycast[m[K(double, double, double, double, double, double)[m[K’:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:346:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kresolution_[m[K’ was not declared in this scope
+  346 |   const double step = [01;31m[Kresolution_[m[K * 0.5;
+      |                       [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/wheel_kinematics.cpp:[m[K In function ‘[01m[Kvoid robot_auto::[01;32m[Kupdate[m[K(const geometry_msgs::msg::Twist&, double)[m[K’:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/wheel_kinematics.cpp:33:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kwheels_[m[K’ was not declared in this scope
+   33 |   for (std::size_t i = 0; i < [01;31m[Kwheels_[m[K.size(); ++i) {
+      |                               [01;31m[K^~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K At global scope:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:357:8:[m[K [01;31m[Kerror: [m[K‘[01m[KCsvMap[m[K’ has not been declared
+  357 | double [01;31m[KCsvMap[m[K::resolution() const
+      |        [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:357:29:[m[K [01;31m[Kerror: [m[Knon-member function ‘[01m[Kdouble robot_auto::[01;32m[Kresolution[m[K()[m[K’ cannot have cv-qualifier
+  357 | double CsvMap::resolution() [01;31m[Kconst[m[K
+      |                             [01;31m[K^~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/wheel_kinematics.cpp:[m[K At global scope:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/wheel_kinematics.cpp:47:18:[m[K [01;31m[Kerror: [m[K‘[01m[KWheelState[m[K’ was not declared in this scope; did you mean ‘[01m[Krobot_navigation::WheelState[m[K’?
+   47 | const std::array<[01;31m[KWheelState[m[K, 3> & WheelKinematics::wheels() const
+      |                  [01;31m[K^~~~~~~~~~[m[K
+      |                  [32m[Krobot_navigation::WheelState[m[K
+In file included from [01m[K/home/tsosh/auto_ws/src/robot_navigation/src/wheel_kinematics.cpp:1[m[K:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/include/robot_navigation/wheel_kinematics.hpp:11:8:[m[K [01;36m[Knote: [m[K‘[01m[Krobot_navigation::WheelState[m[K’ declared here
+   11 | struct [01;36m[KWheelState[m[K
+      |        [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/wheel_kinematics.cpp:47:31:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   47 | const std::array<WheelState, 3[01;31m[K>[m[K & WheelKinematics::wheels() const
+      |                               [01;31m[K^[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/wheel_kinematics.cpp:47:35:[m[K [01;31m[Kerror: [m[K‘[01m[KWheelKinematics[m[K’ has not been declared
+   47 | const std::array<WheelState, 3> & [01;31m[KWheelKinematics[m[K::wheels() const
+      |                                   [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/wheel_kinematics.cpp:47:61:[m[K [01;31m[Kerror: [m[Knon-member function ‘[01m[Kconst int& robot_auto::[01;32m[Kwheels[m[K()[m[K’ cannot have cv-qualifier
+   47 | const std::array<WheelState, 3> & WheelKinematics::wheels() [01;31m[Kconst[m[K
+      |                                                             [01;31m[K^~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K In function ‘[01m[Kdouble robot_auto::[01;32m[Kresolution[m[K()[m[K’:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:359:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kresolution_[m[K’ was not declared in this scope; did you mean ‘[01m[Kresolution[m[K’?
+  359 |   return [01;31m[Kresolution_[m[K;
+      |          [01;31m[K^~~~~~~~~~~[m[K
+      |          [32m[Kresolution[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K At global scope:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:362:8:[m[K [01;31m[Kerror: [m[K‘[01m[KCsvMap[m[K’ has not been declared
+  362 | double [01;31m[KCsvMap[m[K::origin_x() const
+      |        [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:362:27:[m[K [01;31m[Kerror: [m[Knon-member function ‘[01m[Kdouble robot_auto::[01;32m[Korigin_x[m[K()[m[K’ cannot have cv-qualifier
+  362 | double CsvMap::origin_x() [01;31m[Kconst[m[K
+      |                           [01;31m[K^~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/wheel_kinematics.cpp:[m[K In function ‘[01m[Kconst int& robot_auto::[01;32m[Kwheels[m[K()[m[K’:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/wheel_kinematics.cpp:49:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kwheels_[m[K’ was not declared in this scope; did you mean ‘[01m[Kwheels[m[K’?
+   49 |   return [01;31m[Kwheels_[m[K;
+      |          [01;31m[K^~~~~~~[m[K
+      |          [32m[Kwheels[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K In function ‘[01m[Kdouble robot_auto::[01;32m[Korigin_x[m[K()[m[K’:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:364:10:[m[K [01;31m[Kerror: [m[K‘[01m[Korigin_x_[m[K’ was not declared in this scope; did you mean ‘[01m[Korigin_x[m[K’?
+  364 |   return [01;31m[Korigin_x_[m[K;
+      |          [01;31m[K^~~~~~~~~[m[K
+      |          [32m[Korigin_x[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K At global scope:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:367:8:[m[K [01;31m[Kerror: [m[K‘[01m[KCsvMap[m[K’ has not been declared
+  367 | double [01;31m[KCsvMap[m[K::origin_y() const
+      |        [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:367:27:[m[K [01;31m[Kerror: [m[Knon-member function ‘[01m[Kdouble robot_auto::[01;32m[Korigin_y[m[K()[m[K’ cannot have cv-qualifier
+  367 | double CsvMap::origin_y() [01;31m[Kconst[m[K
+      |                           [01;31m[K^~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K In function ‘[01m[Kdouble robot_auto::[01;32m[Korigin_y[m[K()[m[K’:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:369:10:[m[K [01;31m[Kerror: [m[K‘[01m[Korigin_y_[m[K’ was not declared in this scope; did you mean ‘[01m[Korigin_y[m[K’?
+  369 |   return [01;31m[Korigin_y_[m[K;
+      |          [01;31m[K^~~~~~~~~[m[K
+      |          [32m[Korigin_y[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K At global scope:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:372:13:[m[K [01;31m[Kerror: [m[K‘[01m[KCsvMap[m[K’ has not been declared
+  372 | std::size_t [01;31m[KCsvMap[m[K::width() const
+      |             [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:372:29:[m[K [01;31m[Kerror: [m[Knon-member function ‘[01m[Kstd::size_t robot_auto::[01;32m[Kwidth[m[K()[m[K’ cannot have cv-qualifier
+  372 | std::size_t CsvMap::width() [01;31m[Kconst[m[K
+      |                             [01;31m[K^~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K In function ‘[01m[Kstd::size_t robot_auto::[01;32m[Kwidth[m[K()[m[K’:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:374:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kwidth_[m[K’ was not declared in this scope; did you mean ‘[01m[Kwidth[m[K’?
+  374 |   return [01;31m[Kwidth_[m[K;
+      |          [01;31m[K^~~~~~[m[K
+      |          [32m[Kwidth[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K At global scope:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:377:13:[m[K [01;31m[Kerror: [m[K‘[01m[KCsvMap[m[K’ has not been declared
+  377 | std::size_t [01;31m[KCsvMap[m[K::height() const
+      |             [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:377:30:[m[K [01;31m[Kerror: [m[Knon-member function ‘[01m[Kstd::size_t robot_auto::[01;32m[Kheight[m[K()[m[K’ cannot have cv-qualifier
+  377 | std::size_t CsvMap::height() [01;31m[Kconst[m[K
+      |                              [01;31m[K^~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K In function ‘[01m[Kstd::size_t robot_auto::[01;32m[Kheight[m[K()[m[K’:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:379:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kheight_[m[K’ was not declared in this scope; did you mean ‘[01m[Kheight[m[K’?
+  379 |   return [01;31m[Kheight_[m[K;
+      |          [01;31m[K^~~~~~~[m[K
+      |          [32m[Kheight[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K At global scope:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:382:34:[m[K [01;31m[Kerror: [m[K‘[01m[KCsvMap[m[K’ has not been declared
+  382 | const std::vector<std::int8_t> & [01;31m[KCsvMap[m[K::data() const
+      |                                  [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:382:49:[m[K [01;31m[Kerror: [m[Knon-member function ‘[01m[Kconst std::vector<signed char>& robot_auto::[01;32m[Kdata[m[K()[m[K’ cannot have cv-qualifier
+  382 | const std::vector<std::int8_t> & CsvMap::data() [01;31m[Kconst[m[K
+      |                                                 [01;31m[K^~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K In function ‘[01m[Kconst std::vector<signed char>& robot_auto::[01;32m[Kdata[m[K()[m[K’:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:384:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kdata_[m[K’ was not declared in this scope; did you mean ‘[01m[Kdata[m[K’?
+  384 |   return [01;31m[Kdata_[m[K;
+      |          [01;31m[K^~~~~[m[K
+      |          [32m[Kdata[m[K
+gmake[2]: *** [CMakeFiles/robot_navigation_components.dir/build.make:104: CMakeFiles/robot_navigation_components.dir/src/wheel_kinematics.cpp.o] エラー 1
+gmake[2]: *** 未完了のジョブを待っています....
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:[m[K At global scope:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/csv_map.cpp:88:13:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstd::size_t {anonymous}::[01;32m[Kgrid_cells_for_span[m[K(double, double)[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+   88 | std::size_t [01;35m[Kgrid_cells_for_span[m[K(double span, double resolution)
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/robot_navigation_components.dir/build.make:76: CMakeFiles/robot_navigation_components.dir/src/csv_map.cpp.o] エラー 1
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:13:1:[m[K [01;31m[Kerror: [m[K‘[01m[KMapDisplay[m[K’ does not name a type
+   13 | [01;31m[KMapDisplay[m[K::MapDisplay(rclcpp::Node & node)
+      | [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:22:6:[m[K [01;31m[Kerror: [m[K‘[01m[KMapDisplay[m[K’ has not been declared
+   22 | void [01;31m[KMapDisplay[m[K::publish(const CsvMap & map)
+      |      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:22:32:[m[K [01;31m[Kerror: [m[K‘[01m[KCsvMap[m[K’ does not name a type
+   22 | void MapDisplay::publish(const [01;31m[KCsvMap[m[K & map)
+      |                                [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:[m[K In function ‘[01m[Kvoid robot_auto::[01;32m[Kpublish[m[K(const int&)[m[K’:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:25:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kclock_[m[K’ was not declared in this scope; did you mean ‘[01m[Kclock_t[m[K’?
+   25 |   occupancy.header.stamp = [01;31m[Kclock_[m[K->now();
+      |                            [01;31m[K^~~~~~[m[K
+      |                            [32m[Kclock_t[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:27:54:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kresolution[m[K’ in ‘[01m[Kmap[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+   27 |   occupancy.info.resolution = static_cast<float>(map.[01;31m[Kresolution[m[K());
+      |                                                      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:28:57:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kwidth[m[K’ in ‘[01m[Kmap[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+   28 |   occupancy.info.width = static_cast<std::uint32_t>(map.[01;31m[Kwidth[m[K());
+      |                                                         [01;31m[K^~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:29:58:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kheight[m[K’ in ‘[01m[Kmap[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+   29 |   occupancy.info.height = static_cast<std::uint32_t>(map.[01;31m[Kheight[m[K());
+      |                                                          [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:30:42:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Korigin_x[m[K’ in ‘[01m[Kmap[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+   30 |   occupancy.info.origin.position.x = map.[01;31m[Korigin_x[m[K();
+      |                                          [01;31m[K^~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:31:42:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Korigin_y[m[K’ in ‘[01m[Kmap[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+   31 |   occupancy.info.origin.position.y = map.[01;31m[Korigin_y[m[K();
+      |                                          [01;31m[K^~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:33:24:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kdata[m[K’ in ‘[01m[Kmap[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+   33 |   occupancy.data = map.[01;31m[Kdata[m[K();
+      |                        [01;31m[K^~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:34:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kmap_publisher_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_publisher_t[m[K’?
+   34 |   [01;31m[Kmap_publisher_[m[K->publish(occupancy);
+      |   [01;31m[K^~~~~~~~~~~~~~[m[K
+      |   [32m[Krmw_publisher_t[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:45:28:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kresolution[m[K’ in ‘[01m[Kmap[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+   45 |   free_cells.scale.x = map.[01;31m[Kresolution[m[K();
+      |                            [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:46:28:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kresolution[m[K’ in ‘[01m[Kmap[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+   46 |   free_cells.scale.y = map.[01;31m[Kresolution[m[K();
+      |                            [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:59:35:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kheight[m[K’ in ‘[01m[Kmap[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+   59 |   for (std::size_t y = 0; y < map.[01;31m[Kheight[m[K(); ++y) {
+      |                                   [01;31m[K^~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:60:37:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kwidth[m[K’ in ‘[01m[Kmap[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+   60 |     for (std::size_t x = 0; x < map.[01;31m[Kwidth[m[K(); ++x) {
+      |                                     [01;31m[K^~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:62:21:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Korigin_x[m[K’ in ‘[01m[Kmap[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+   62 |       point.x = map.[01;31m[Korigin_x[m[K() + (static_cast<double>(x) + 0.5) * map.resolution();
+      |                     [01;31m[K^~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:62:71:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kresolution[m[K’ in ‘[01m[Kmap[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+   62 |       point.x = map.origin_x() + (static_cast<double>(x) + 0.5) * map.[01;31m[Kresolution[m[K();
+      |                                                                       [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:63:21:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Korigin_y[m[K’ in ‘[01m[Kmap[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+   63 |       point.y = map.[01;31m[Korigin_y[m[K() + (static_cast<double>(y) + 0.5) * map.resolution();
+      |                     [01;31m[K^~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:63:71:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kresolution[m[K’ in ‘[01m[Kmap[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+   63 |       point.y = map.origin_y() + (static_cast<double>(y) + 0.5) * map.[01;31m[Kresolution[m[K();
+      |                                                                       [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:64:15:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kdata[m[K’ in ‘[01m[Kmap[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+   64 |       if (map.[01;31m[Kdata[m[K()[y * map.width() + x] >= 50) {
+      |               [01;31m[K^~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:64:30:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kwidth[m[K’ in ‘[01m[Kmap[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+   64 |       if (map.data()[y * map.[01;31m[Kwidth[m[K() + x] >= 50) {
+      |                              [01;31m[K^~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:74:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kmarker_publisher_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_publisher_t[m[K’?
+   74 |   [01;31m[Kmarker_publisher_[m[K->publish(markers);
+      |   [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+      |   [32m[Krmw_publisher_t[m[K
+gmake[2]: *** [CMakeFiles/robot_navigation_components.dir/build.make:90: CMakeFiles/robot_navigation_components.dir/src/map_display.cpp.o] エラー 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/robot_navigation_components.dir/all] エラー 2
+gmake: *** [Makefile:146: all] エラー 2

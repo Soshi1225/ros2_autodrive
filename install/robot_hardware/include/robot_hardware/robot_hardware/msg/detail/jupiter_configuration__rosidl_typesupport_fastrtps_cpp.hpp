@@ -1,0 +1,1 @@
+/home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/jupiter_configuration__rosidl_typesupport_fastrtps_cpp.hpp

@@ -1,0 +1,382 @@
+[0.000000] (-) TimerEvent: {}
+[0.000212] (robot_auto) JobQueued: {'identifier': 'robot_auto', 'dependencies': OrderedDict()}
+[0.001309] (robot_auto) JobStarted: {'identifier': 'robot_auto'}
+[0.019374] (robot_auto) JobProgress: {'identifier': 'robot_auto', 'progress': 'cmake'}
+[0.022176] (robot_auto) JobProgress: {'identifier': 'robot_auto', 'progress': 'build'}
+[0.024565] (robot_auto) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/tsosh/auto_ws/build/robot_auto', '--', '-j12', '-l12'], 'cwd': '/home/tsosh/auto_ws/build/robot_auto', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/opt/ros/jazzy/lib', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'AUTO_LOCAL_ROUTING': 'false', 'RUBBER_DUCK_AGENT': 'true', 'COPILOT_EXP_COPILOT_CLI_EXECUTION_SUBAGENT': 'false', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'AI_AGENT': 'github_copilot_vscode_agent', 'NODE_EXTRA_CA_CERTS': '/home/tsosh/.vscode-server/data/certificates/certificates-950a88bc98c240053678b329edeaa5241a0a4f38f9bed1b40a1c0c9d25f05854.pem', 'USER': 'tsosh', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'GIT_ASKPASS': '/home/tsosh/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/node_modules/@github/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/tsosh', 'GIT_CONFIG_COUNT': '4', 'COPILOT_CLI_RUN_AS_NODE': '1', 'ROS_PYTHON_VERSION': '3', 'SUDO_ASKPASS': '/home/tsosh/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/node_modules/@github/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime', 'COPILOT_CLI': '1', 'SSH_ASKPASS': '/home/tsosh/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/node_modules/@github/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime', 'ANTHROPIC_ADVISOR': 'false', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu-24.04', 'COPILOT_HOME': '/home/tsosh/.copilot', 'GIT_OPTIONAL_LOCKS': '0', 'WAYLAND_DISPLAY': 'wayland-0', 'GCM_INTERACTIVE': 'Never', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'tsosh', 'NAME': 'soshipc', 'WSL_INTEROP': '/run/WSL/14503_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'SKILL_CHAR_BUDGET': '30000', 'TERM': 'xterm-256color', 'COPILOT_ASKPASS_ENDPOINT': '/tmp/cpa-14647-f0c3831e21ea44faadf29a66181dd7b9/s', 'WINML_LOCAL_MODELS': 'false', 'GIT_CONFIG_VALUE_0': 'explicit', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/tsosh/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/MATLAB/R2026a/bin:/mnt/c/Program Files/usbipd-win/:/mnt/c/msys64/ucrt64/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/WSL/:/mnt/c/Users/tsosh/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/tsosh/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/tsosh/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/tsosh/Downloads/Microsoft VS Code/bin:/mnt/c/Users/tsosh/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/tsosh/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/tsosh/AppData/Local/Unity/bin:/mnt/c/Users/tsosh/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim:/snap/bin:/home/tsosh/.dotnet/tools:/home/tsosh/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/node_modules/@vscode/ripgrep-universal/bin/linux-x64:/home/tsosh/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/node_modules/@github/copilot-sdk-linux-x64/ripgrep/bin/linux-x64', 'GIT_CONFIG_VALUE_1': 'never', 'CLAUDE_CODE_DISABLE_PRECOMPACT_SKIP': '1', 'GIT_CONFIG_VALUE_2': 'false', 'XDG_RUNTIME_DIR': '/run/user/1000', 'SSH_ASKPASS_REQUIRE': 'force', 'GIT_CONFIG_VALUE_3': 'true', 'DISPLAY': ':0', 'LANG': 'ja_JP.UTF-8', 'DOTNET_BUNDLE_EXTRACT_BASE_DIR': '/home/tsosh/.cache/dotnet_bundle_extract', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'COPILOT_AGENT_SESSION_ID': '031c7ee1-8033-464e-9046-f33d24afa190', 'SHELL': '/bin/bash', 'COPILOT_RUNTIME_PROCESS_FILE_LOGGING': '1', 'GIT_TERMINAL_PROMPT': '0', 'GIT_CONFIG_KEY_0': 'safe.bareRepository', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GIT_CONFIG_KEY_1': 'credential.interactive', 'GIT_CONFIG_KEY_2': 'core.fsmonitor', 'COPILOT_MCP_APPS': 'true', 'GIT_CONFIG_KEY_3': 'credential.interactive', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/tsosh/auto_ws/build/robot_auto', 'AUTO_APPROVAL': 'true', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'COPILOT_ENABLE_BUILTIN_GITHUB_MCP': 'true', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COPILOT_EXP_COPILOT_CLI_EXECUTION_SUBAGENT_MODEL': 'gpt-5.6-luna', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'COPILOT_CLI_ENABLED_FEATURE_FLAGS': 'SHELL_SPAWN_BACKEND,DYNAMIC_AUTO_TIERS', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'WSLENV': 'VSCODE_WSL_EXT_LOCATION/up'}), 'shell': False}
+[0.098864] (-) TimerEvent: {}
+[0.169998] (robot_auto) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/rviz_base_sim.dir/src/rviz_base_sim.cpp.o\n'}
+[0.199150] (-) TimerEvent: {}
+[0.299810] (-) TimerEvent: {}
+[0.400418] (-) TimerEvent: {}
+[0.500963] (-) TimerEvent: {}
+[0.601615] (-) TimerEvent: {}
+[0.702166] (-) TimerEvent: {}
+[0.802713] (-) TimerEvent: {}
+[0.903395] (-) TimerEvent: {}
+[1.003871] (-) TimerEvent: {}
+[1.104423] (-) TimerEvent: {}
+[1.205012] (-) TimerEvent: {}
+[1.305589] (-) TimerEvent: {}
+[1.406105] (-) TimerEvent: {}
+[1.506575] (-) TimerEvent: {}
+[1.607243] (-) TimerEvent: {}
+[1.707702] (-) TimerEvent: {}
+[1.808214] (-) TimerEvent: {}
+[1.909432] (-) TimerEvent: {}
+[2.009915] (-) TimerEvent: {}
+[2.110442] (-) TimerEvent: {}
+[2.211012] (-) TimerEvent: {}
+[2.311575] (-) TimerEvent: {}
+[2.412031] (-) TimerEvent: {}
+[2.512601] (-) TimerEvent: {}
+[2.613102] (-) TimerEvent: {}
+[2.713726] (-) TimerEvent: {}
+[2.814334] (-) TimerEvent: {}
+[2.915019] (-) TimerEvent: {}
+[3.015685] (-) TimerEvent: {}
+[3.116282] (-) TimerEvent: {}
+[3.216889] (-) TimerEvent: {}
+[3.317421] (-) TimerEvent: {}
+[3.417863] (-) TimerEvent: {}
+[3.518567] (-) TimerEvent: {}
+[3.619327] (-) TimerEvent: {}
+[3.720014] (-) TimerEvent: {}
+[3.820506] (-) TimerEvent: {}
+[3.921120] (-) TimerEvent: {}
+[4.021673] (-) TimerEvent: {}
+[4.122253] (-) TimerEvent: {}
+[4.223034] (-) TimerEvent: {}
+[4.323536] (-) TimerEvent: {}
+[4.424025] (-) TimerEvent: {}
+[4.524607] (-) TimerEvent: {}
+[4.625216] (-) TimerEvent: {}
+[4.725700] (-) TimerEvent: {}
+[4.826354] (-) TimerEvent: {}
+[4.927111] (-) TimerEvent: {}
+[5.027730] (-) TimerEvent: {}
+[5.128278] (-) TimerEvent: {}
+[5.228942] (-) TimerEvent: {}
+[5.329576] (-) TimerEvent: {}
+[5.430121] (-) TimerEvent: {}
+[5.530632] (-) TimerEvent: {}
+[5.631217] (-) TimerEvent: {}
+[5.731774] (-) TimerEvent: {}
+[5.832256] (-) TimerEvent: {}
+[5.932824] (-) TimerEvent: {}
+[6.033251] (-) TimerEvent: {}
+[6.134260] (-) TimerEvent: {}
+[6.234807] (-) TimerEvent: {}
+[6.335438] (-) TimerEvent: {}
+[6.436164] (-) TimerEvent: {}
+[6.536798] (-) TimerEvent: {}
+[6.637319] (-) TimerEvent: {}
+[6.737907] (-) TimerEvent: {}
+[6.838442] (-) TimerEvent: {}
+[6.938991] (-) TimerEvent: {}
+[7.039540] (-) TimerEvent: {}
+[7.140142] (-) TimerEvent: {}
+[7.240707] (-) TimerEvent: {}
+[7.341379] (-) TimerEvent: {}
+[7.441987] (-) TimerEvent: {}
+[7.543144] (-) TimerEvent: {}
+[7.643716] (-) TimerEvent: {}
+[7.744231] (-) TimerEvent: {}
+[7.844832] (-) TimerEvent: {}
+[7.945228] (-) TimerEvent: {}
+[8.045833] (-) TimerEvent: {}
+[8.146434] (-) TimerEvent: {}
+[8.247044] (-) TimerEvent: {}
+[8.347461] (-) TimerEvent: {}
+[8.448041] (-) TimerEvent: {}
+[8.548543] (-) TimerEvent: {}
+[8.649063] (-) TimerEvent: {}
+[8.749552] (-) TimerEvent: {}
+[8.850229] (-) TimerEvent: {}
+[8.950702] (-) TimerEvent: {}
+[9.051344] (-) TimerEvent: {}
+[9.151733] (-) TimerEvent: {}
+[9.252173] (-) TimerEvent: {}
+[9.352785] (-) TimerEvent: {}
+[9.453206] (-) TimerEvent: {}
+[9.553778] (-) TimerEvent: {}
+[9.654340] (-) TimerEvent: {}
+[9.755072] (-) TimerEvent: {}
+[9.855688] (-) TimerEvent: {}
+[9.956327] (-) TimerEvent: {}
+[10.056873] (-) TimerEvent: {}
+[10.157552] (-) TimerEvent: {}
+[10.258029] (-) TimerEvent: {}
+[10.358515] (-) TimerEvent: {}
+[10.459151] (-) TimerEvent: {}
+[10.559981] (-) TimerEvent: {}
+[10.660685] (-) TimerEvent: {}
+[10.761333] (-) TimerEvent: {}
+[10.861972] (-) TimerEvent: {}
+[10.962630] (-) TimerEvent: {}
+[11.063253] (-) TimerEvent: {}
+[11.163703] (-) TimerEvent: {}
+[11.264222] (-) TimerEvent: {}
+[11.364890] (-) TimerEvent: {}
+[11.465350] (-) TimerEvent: {}
+[11.565870] (-) TimerEvent: {}
+[11.666615] (-) TimerEvent: {}
+[11.767207] (-) TimerEvent: {}
+[11.867868] (-) TimerEvent: {}
+[11.968572] (-) TimerEvent: {}
+[12.069153] (-) TimerEvent: {}
+[12.169759] (-) TimerEvent: {}
+[12.270337] (-) TimerEvent: {}
+[12.370865] (-) TimerEvent: {}
+[12.471355] (-) TimerEvent: {}
+[12.572012] (-) TimerEvent: {}
+[12.672789] (-) TimerEvent: {}
+[12.773391] (-) TimerEvent: {}
+[12.874186] (-) TimerEvent: {}
+[12.974818] (-) TimerEvent: {}
+[13.075443] (-) TimerEvent: {}
+[13.176136] (-) TimerEvent: {}
+[13.276817] (-) TimerEvent: {}
+[13.377436] (-) TimerEvent: {}
+[13.477993] (-) TimerEvent: {}
+[13.578709] (-) TimerEvent: {}
+[13.679465] (-) TimerEvent: {}
+[13.780056] (-) TimerEvent: {}
+[13.880631] (-) TimerEvent: {}
+[13.981786] (-) TimerEvent: {}
+[14.082605] (-) TimerEvent: {}
+[14.183220] (-) TimerEvent: {}
+[14.283894] (-) TimerEvent: {}
+[14.384552] (-) TimerEvent: {}
+[14.485314] (-) TimerEvent: {}
+[14.585986] (-) TimerEvent: {}
+[14.686639] (-) TimerEvent: {}
+[14.787319] (-) TimerEvent: {}
+[14.887898] (-) TimerEvent: {}
+[14.988408] (-) TimerEvent: {}
+[15.089049] (-) TimerEvent: {}
+[15.189788] (-) TimerEvent: {}
+[15.290542] (-) TimerEvent: {}
+[15.391144] (-) TimerEvent: {}
+[15.491979] (-) TimerEvent: {}
+[15.592578] (-) TimerEvent: {}
+[15.693111] (-) TimerEvent: {}
+[15.793642] (-) TimerEvent: {}
+[15.894217] (-) TimerEvent: {}
+[15.994753] (-) TimerEvent: {}
+[16.095336] (-) TimerEvent: {}
+[16.195912] (-) TimerEvent: {}
+[16.296594] (-) TimerEvent: {}
+[16.397363] (-) TimerEvent: {}
+[16.498078] (-) TimerEvent: {}
+[16.598726] (-) TimerEvent: {}
+[16.699300] (-) TimerEvent: {}
+[16.799854] (-) TimerEvent: {}
+[16.900479] (-) TimerEvent: {}
+[17.001242] (-) TimerEvent: {}
+[17.101915] (-) TimerEvent: {}
+[17.202547] (-) TimerEvent: {}
+[17.303319] (-) TimerEvent: {}
+[17.404311] (-) TimerEvent: {}
+[17.505035] (-) TimerEvent: {}
+[17.605729] (-) TimerEvent: {}
+[17.706277] (-) TimerEvent: {}
+[17.806730] (-) TimerEvent: {}
+[17.907519] (-) TimerEvent: {}
+[18.008096] (-) TimerEvent: {}
+[18.108587] (-) TimerEvent: {}
+[18.209045] (-) TimerEvent: {}
+[18.309558] (-) TimerEvent: {}
+[18.410034] (-) TimerEvent: {}
+[18.510764] (-) TimerEvent: {}
+[18.611380] (-) TimerEvent: {}
+[18.712014] (-) TimerEvent: {}
+[18.812685] (-) TimerEvent: {}
+[18.913191] (-) TimerEvent: {}
+[19.013812] (-) TimerEvent: {}
+[19.114438] (-) TimerEvent: {}
+[19.214866] (-) TimerEvent: {}
+[19.315563] (-) TimerEvent: {}
+[19.416090] (-) TimerEvent: {}
+[19.516597] (-) TimerEvent: {}
+[19.617264] (-) TimerEvent: {}
+[19.717899] (-) TimerEvent: {}
+[19.818581] (-) TimerEvent: {}
+[19.919256] (-) TimerEvent: {}
+[20.019975] (-) TimerEvent: {}
+[20.120447] (-) TimerEvent: {}
+[20.221098] (-) TimerEvent: {}
+[20.321639] (-) TimerEvent: {}
+[20.422132] (-) TimerEvent: {}
+[20.522737] (-) TimerEvent: {}
+[20.623291] (-) TimerEvent: {}
+[20.723957] (-) TimerEvent: {}
+[20.824853] (-) TimerEvent: {}
+[20.925394] (-) TimerEvent: {}
+[21.026000] (-) TimerEvent: {}
+[21.126639] (-) TimerEvent: {}
+[21.227316] (-) TimerEvent: {}
+[21.327916] (-) TimerEvent: {}
+[21.428511] (-) TimerEvent: {}
+[21.529171] (-) TimerEvent: {}
+[21.629763] (-) TimerEvent: {}
+[21.730394] (-) TimerEvent: {}
+[21.830899] (-) TimerEvent: {}
+[21.931522] (-) TimerEvent: {}
+[22.032025] (-) TimerEvent: {}
+[22.132569] (-) TimerEvent: {}
+[22.233047] (-) TimerEvent: {}
+[22.333659] (-) TimerEvent: {}
+[22.434098] (-) TimerEvent: {}
+[22.534512] (-) TimerEvent: {}
+[22.634991] (-) TimerEvent: {}
+[22.735855] (-) TimerEvent: {}
+[22.836453] (-) TimerEvent: {}
+[22.936983] (-) TimerEvent: {}
+[23.037608] (-) TimerEvent: {}
+[23.138261] (-) TimerEvent: {}
+[23.238871] (-) TimerEvent: {}
+[23.339367] (-) TimerEvent: {}
+[23.439918] (-) TimerEvent: {}
+[23.540420] (-) TimerEvent: {}
+[23.641044] (-) TimerEvent: {}
+[23.741664] (-) TimerEvent: {}
+[23.842233] (-) TimerEvent: {}
+[23.942853] (-) TimerEvent: {}
+[24.043707] (-) TimerEvent: {}
+[24.144449] (-) TimerEvent: {}
+[24.245217] (-) TimerEvent: {}
+[24.345884] (-) TimerEvent: {}
+[24.446552] (-) TimerEvent: {}
+[24.547303] (-) TimerEvent: {}
+[24.647944] (-) TimerEvent: {}
+[24.748595] (-) TimerEvent: {}
+[24.849140] (-) TimerEvent: {}
+[24.949652] (-) TimerEvent: {}
+[25.050164] (-) TimerEvent: {}
+[25.150806] (-) TimerEvent: {}
+[25.251332] (-) TimerEvent: {}
+[25.351830] (-) TimerEvent: {}
+[25.452413] (-) TimerEvent: {}
+[25.552856] (-) TimerEvent: {}
+[25.653341] (-) TimerEvent: {}
+[25.753808] (-) TimerEvent: {}
+[25.854426] (-) TimerEvent: {}
+[25.955101] (-) TimerEvent: {}
+[26.055636] (-) TimerEvent: {}
+[26.156238] (-) TimerEvent: {}
+[26.256832] (-) TimerEvent: {}
+[26.357498] (-) TimerEvent: {}
+[26.458044] (-) TimerEvent: {}
+[26.558620] (-) TimerEvent: {}
+[26.659234] (-) TimerEvent: {}
+[26.759774] (-) TimerEvent: {}
+[26.860377] (-) TimerEvent: {}
+[26.960989] (-) TimerEvent: {}
+[27.061558] (-) TimerEvent: {}
+[27.162118] (-) TimerEvent: {}
+[27.262673] (-) TimerEvent: {}
+[27.363237] (-) TimerEvent: {}
+[27.463842] (-) TimerEvent: {}
+[27.573411] (-) TimerEvent: {}
+[27.674035] (-) TimerEvent: {}
+[27.774766] (-) TimerEvent: {}
+[27.875373] (-) TimerEvent: {}
+[27.975933] (-) TimerEvent: {}
+[28.076535] (-) TimerEvent: {}
+[28.177017] (-) TimerEvent: {}
+[28.277552] (-) TimerEvent: {}
+[28.378242] (-) TimerEvent: {}
+[28.478769] (-) TimerEvent: {}
+[28.579279] (-) TimerEvent: {}
+[28.679911] (-) TimerEvent: {}
+[28.780462] (-) TimerEvent: {}
+[28.881143] (-) TimerEvent: {}
+[28.981702] (-) TimerEvent: {}
+[29.082399] (-) TimerEvent: {}
+[29.183039] (-) TimerEvent: {}
+[29.283825] (-) TimerEvent: {}
+[29.384387] (-) TimerEvent: {}
+[29.484938] (-) TimerEvent: {}
+[29.585532] (-) TimerEvent: {}
+[29.686078] (-) TimerEvent: {}
+[29.786617] (-) TimerEvent: {}
+[29.887285] (-) TimerEvent: {}
+[29.987665] (-) TimerEvent: {}
+[30.088085] (-) TimerEvent: {}
+[30.188752] (-) TimerEvent: {}
+[30.289201] (-) TimerEvent: {}
+[30.350349] (robot_auto) StdoutLine: {'line': b'[100%] Linking CXX shared library librviz_base_sim.so\n'}
+[30.389478] (-) TimerEvent: {}
+[30.489941] (-) TimerEvent: {}
+[30.590356] (-) TimerEvent: {}
+[30.690984] (-) TimerEvent: {}
+[30.791557] (-) TimerEvent: {}
+[30.892164] (-) TimerEvent: {}
+[30.992580] (-) TimerEvent: {}
+[31.093140] (-) TimerEvent: {}
+[31.193966] (-) TimerEvent: {}
+[31.294545] (-) TimerEvent: {}
+[31.395004] (-) TimerEvent: {}
+[31.495430] (-) TimerEvent: {}
+[31.595927] (-) TimerEvent: {}
+[31.696412] (-) TimerEvent: {}
+[31.715374] (robot_auto) StdoutLine: {'line': b'[100%] Built target rviz_base_sim\n'}
+[31.739739] (robot_auto) CommandEnded: {'returncode': 0}
+[31.741825] (robot_auto) JobProgress: {'identifier': 'robot_auto', 'progress': 'install'}
+[31.761783] (robot_auto) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/tsosh/auto_ws/build/robot_auto'], 'cwd': '/home/tsosh/auto_ws/build/robot_auto', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/opt/ros/jazzy/lib', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'AUTO_LOCAL_ROUTING': 'false', 'RUBBER_DUCK_AGENT': 'true', 'COPILOT_EXP_COPILOT_CLI_EXECUTION_SUBAGENT': 'false', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'AI_AGENT': 'github_copilot_vscode_agent', 'NODE_EXTRA_CA_CERTS': '/home/tsosh/.vscode-server/data/certificates/certificates-950a88bc98c240053678b329edeaa5241a0a4f38f9bed1b40a1c0c9d25f05854.pem', 'USER': 'tsosh', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'GIT_ASKPASS': '/home/tsosh/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/node_modules/@github/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/tsosh', 'GIT_CONFIG_COUNT': '4', 'COPILOT_CLI_RUN_AS_NODE': '1', 'ROS_PYTHON_VERSION': '3', 'SUDO_ASKPASS': '/home/tsosh/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/node_modules/@github/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime', 'COPILOT_CLI': '1', 'SSH_ASKPASS': '/home/tsosh/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/node_modules/@github/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime', 'ANTHROPIC_ADVISOR': 'false', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu-24.04', 'COPILOT_HOME': '/home/tsosh/.copilot', 'GIT_OPTIONAL_LOCKS': '0', 'WAYLAND_DISPLAY': 'wayland-0', 'GCM_INTERACTIVE': 'Never', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'tsosh', 'NAME': 'soshipc', 'WSL_INTEROP': '/run/WSL/14503_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'SKILL_CHAR_BUDGET': '30000', 'TERM': 'xterm-256color', 'COPILOT_ASKPASS_ENDPOINT': '/tmp/cpa-14647-f0c3831e21ea44faadf29a66181dd7b9/s', 'WINML_LOCAL_MODELS': 'false', 'GIT_CONFIG_VALUE_0': 'explicit', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/tsosh/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/MATLAB/R2026a/bin:/mnt/c/Program Files/usbipd-win/:/mnt/c/msys64/ucrt64/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/WSL/:/mnt/c/Users/tsosh/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/tsosh/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/tsosh/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/tsosh/Downloads/Microsoft VS Code/bin:/mnt/c/Users/tsosh/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/tsosh/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/tsosh/AppData/Local/Unity/bin:/mnt/c/Users/tsosh/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim:/snap/bin:/home/tsosh/.dotnet/tools:/home/tsosh/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/node_modules/@vscode/ripgrep-universal/bin/linux-x64:/home/tsosh/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/node_modules/@github/copilot-sdk-linux-x64/ripgrep/bin/linux-x64', 'GIT_CONFIG_VALUE_1': 'never', 'CLAUDE_CODE_DISABLE_PRECOMPACT_SKIP': '1', 'GIT_CONFIG_VALUE_2': 'false', 'XDG_RUNTIME_DIR': '/run/user/1000', 'SSH_ASKPASS_REQUIRE': 'force', 'GIT_CONFIG_VALUE_3': 'true', 'DISPLAY': ':0', 'LANG': 'ja_JP.UTF-8', 'DOTNET_BUNDLE_EXTRACT_BASE_DIR': '/home/tsosh/.cache/dotnet_bundle_extract', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'COPILOT_AGENT_SESSION_ID': '031c7ee1-8033-464e-9046-f33d24afa190', 'SHELL': '/bin/bash', 'COPILOT_RUNTIME_PROCESS_FILE_LOGGING': '1', 'GIT_TERMINAL_PROMPT': '0', 'GIT_CONFIG_KEY_0': 'safe.bareRepository', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GIT_CONFIG_KEY_1': 'credential.interactive', 'GIT_CONFIG_KEY_2': 'core.fsmonitor', 'COPILOT_MCP_APPS': 'true', 'GIT_CONFIG_KEY_3': 'credential.interactive', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/tsosh/auto_ws/build/robot_auto', 'AUTO_APPROVAL': 'true', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'COPILOT_ENABLE_BUILTIN_GITHUB_MCP': 'true', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COPILOT_EXP_COPILOT_CLI_EXECUTION_SUBAGENT_MODEL': 'gpt-5.6-luna', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'COPILOT_CLI_ENABLED_FEATURE_FLAGS': 'SHELL_SPAWN_BACKEND,DYNAMIC_AUTO_TIERS', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'WSLENV': 'VSCODE_WSL_EXT_LOCATION/up'}), 'shell': False}
+[31.785097] (robot_auto) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[31.785707] (robot_auto) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_auto/lib/librviz_base_sim.so\n'}
+[31.796696] (-) TimerEvent: {}
+[31.807620] (robot_auto) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tsosh/auto_ws/install/robot_auto/lib/librviz_base_sim.so" to ""\n'}
+[31.809292] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/urdf\n'}
+[31.810040] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/urdf/mr2027_field.urdf.xacro\n'}
+[31.810798] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/urdf/omuni.urdf.xacro\n'}
+[31.811185] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/launch\n'}
+[31.811309] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/launch/robot_visualizer.xml\n'}
+[31.811505] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/rviz\n'}
+[31.814462] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/rviz/robot_visualizer.rviz\n'}
+[31.816409] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes\n'}
+[31.816972] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_2.stl\n'}
+[31.817100] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_keisokurinn_3d_02_01_1.stl\n'}
+[31.817196] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_core.stl\n'}
+[31.817286] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1.stl\n'}
+[31.817373] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_2_core.stl\n'}
+[31.817459] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_3omuni_ziku01_01_1.stl\n'}
+[31.817544] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/mfield.stl\n'}
+[31.817628] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_keisokurinn_3d_01_02_1.stl\n'}
+[31.818454] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/c_26_off_omuni_1.dae\n'}
+[31.820614] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/RoboMaster_M3508_P19_Brushless_DC_Gear_Motor_Non_Cable_1.dae\n'}
+[31.823192] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_3_core.stl\n'}
+[31.824667] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/c_26_off_omuni_1.stl\n'}
+[31.825071] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/c_10_15_4_F_1.dae\n'}
+[31.825325] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/c_10_15_4_F_1.stl\n'}
+[31.826615] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/mfield.dae\n'}
+[31.829443] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/RoboMaster_M3508_P19_Brushless_DC_Gear_Motor_Non_Cable_1.stl\n'}
+[31.831029] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_3.dae\n'}
+[31.831896] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_keisokurinn_3d_01_02_1.dae\n'}
+[31.834031] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_keisokurinn_3d_02_01_1.dae\n'}
+[31.834405] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_3omuni_ziku01_01_1.dae\n'}
+[31.835293] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_2.dae\n'}
+[31.835595] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_3.stl\n'}
+[31.835787] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1.dae\n'}
+[31.835898] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/ament_index/resource_index/package_run_dependencies/robot_auto\n'}
+[31.836076] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/ament_index/resource_index/parent_prefix_path/robot_auto\n'}
+[31.838139] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/environment/ament_prefix_path.sh\n'}
+[31.839715] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/environment/ament_prefix_path.dsv\n'}
+[31.840071] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/environment/path.sh\n'}
+[31.840400] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/environment/path.dsv\n'}
+[31.841443] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/local_setup.bash\n'}
+[31.844724] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/local_setup.sh\n'}
+[31.847550] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/local_setup.zsh\n'}
+[31.848046] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/local_setup.dsv\n'}
+[31.848383] (robot_auto) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/package.dsv\n'}
+[31.850181] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/ament_index/resource_index/packages/robot_auto\n'}
+[31.851106] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/ament_index/resource_index/rclcpp_components/robot_auto\n'}
+[31.851403] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/cmake/robot_autoConfig.cmake\n'}
+[31.852189] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/cmake/robot_autoConfig-version.cmake\n'}
+[31.852704] (robot_auto) StdoutLine: {'line': b'-- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/package.xml\n'}
+[31.853140] (robot_auto) CommandEnded: {'returncode': 0}
+[31.898469] (-) TimerEvent: {}
+[31.913425] (robot_auto) JobEnded: {'identifier': 'robot_auto', 'rc': 0}
+[31.916844] (-) EventReactorShutdown: {}

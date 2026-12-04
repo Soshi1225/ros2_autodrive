@@ -1,0 +1,1 @@
+/home/tsosh/auto_ws/build/robot_navigation/ament_cmake_export_libraries/ament_cmake_export_libraries-extras.cmake

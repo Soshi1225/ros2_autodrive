@@ -1,0 +1,1 @@
+/home/tsosh/auto_ws/build/robot_hardware/rosidl_cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake

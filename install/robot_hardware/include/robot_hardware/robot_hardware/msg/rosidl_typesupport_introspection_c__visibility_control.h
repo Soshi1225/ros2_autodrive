@@ -1,0 +1,1 @@
+/home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_introspection_c/robot_hardware/msg/rosidl_typesupport_introspection_c__visibility_control.h

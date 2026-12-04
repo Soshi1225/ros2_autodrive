@@ -1,0 +1,252 @@
+[0.043s] Invoking command in '/home/tsosh/auto_ws/build/robot_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/tsosh/auto_ws/src/robot_hardware -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tsosh/auto_ws/install/robot_hardware
+[0.069s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.395s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.424s] -- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.974s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.015s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.074s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.139s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.462s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.469s] -- Found rmw_cyclonedds_cpp: 2.2.4 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[1.729s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[1.851s] -- Found rclcpp_components: 28.1.22 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[1.902s] -- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[1.923s] -- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[1.926s] -- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)
+[2.448s] -- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[2.733s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.858s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.862s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[3.462s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[3.601s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[3.635s] -- Configuring done (3.6s)
+[3.789s] -- Generating done (0.1s)
+[3.827s] -- Build files have been written to: /home/tsosh/auto_ws/build/robot_hardware
+[3.845s] Invoked command in '/home/tsosh/auto_ws/build/robot_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/tsosh/auto_ws/src/robot_hardware -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tsosh/auto_ws/install/robot_hardware
+[3.847s] Invoking command in '/home/tsosh/auto_ws/build/robot_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_hardware -- -j12 -l12
+[4.018s] [  1%] Built target robot_hardware__rs
+[4.033s] [  3%] Built target canable_node
+[4.050s] [  3%] Built target ament_cmake_python_symlink_robot_hardware
+[4.053s] [  4%] Built target robot_hardware__rosidl_generator_type_description
+[4.097s] [  5%] Built target robot_hardware__cpp
+[4.119s] [ 27%] Built target robot_hardware__rosidl_generator_c
+[4.321s] [ 44%] Built target robot_hardware__rosidl_typesupport_fastrtps_cpp
+[4.321s] [ 44%] Built target robot_hardware__rosidl_typesupport_fastrtps_c
+[4.323s] [ 53%] Built target robot_hardware__rosidl_typesupport_introspection_c
+[4.325s] [ 61%] Built target robot_hardware__rosidl_typesupport_c
+[4.328s] [ 70%] Built target robot_hardware__rosidl_typesupport_introspection_cpp
+[4.330s] [ 79%] Built target robot_hardware__rosidl_typesupport_cpp
+[4.382s] [ 79%] Built target robot_hardware
+[4.400s] [ 81%] Built target canable_component
+[4.409s] [ 84%] Built target device_components
+[4.428s] [ 85%] Built target robot_hardware__py
+[4.503s] [ 93%] Built target robot_hardware__rosidl_generator_py
+[4.562s] [ 95%] Built target robot_hardware_s__rosidl_typesupport_c
+[4.564s] [ 97%] Built target robot_hardware_s__rosidl_typesupport_fastrtps_c
+[4.565s] [100%] Built target robot_hardware_s__rosidl_typesupport_introspection_c
+[4.597s] running egg_info
+[4.645s] writing robot_hardware.egg-info/PKG-INFO
+[4.646s] writing dependency_links to robot_hardware.egg-info/dependency_links.txt
+[4.647s] writing top-level names to robot_hardware.egg-info/top_level.txt
+[4.760s] reading manifest file 'robot_hardware.egg-info/SOURCES.txt'
+[4.761s] writing manifest file 'robot_hardware.egg-info/SOURCES.txt'
+[4.815s] [100%] Built target ament_cmake_python_build_robot_hardware_egg
+[4.838s] Invoked command in '/home/tsosh/auto_ws/build/robot_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_hardware -- -j12 -l12
+[4.841s] Invoking command in '/home/tsosh/auto_ws/build/robot_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_hardware
+[4.853s] -- Install configuration: ""
+[4.854s] -- Execute custom install script
+[4.855s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/ament_index/resource_index/rosidl_interfaces/robot_hardware
+[4.855s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/msg/CanFrame.json
+[4.855s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/msg/EarielPosition.json
+[4.855s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/msg/EarielYawPitch.json
+[4.856s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/msg/JupiterCommand.json
+[4.856s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/msg/JupiterConfiguration.json
+[4.856s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/msg/JupiterFeedback.json
+[4.857s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/can_frame.h
+[4.857s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__functions.h
+[4.857s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__struct.h
+[4.858s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__type_support.h
+[4.858s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_position__functions.h
+[4.859s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_position__struct.h
+[4.859s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_position__type_support.h
+[4.859s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_yaw_pitch__functions.h
+[4.860s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_yaw_pitch__struct.h
+[4.860s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_yaw_pitch__type_support.h
+[4.861s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_command__functions.h
+[4.861s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_command__struct.h
+[4.861s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_command__type_support.h
+[4.862s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_configuration__functions.h
+[4.862s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_configuration__struct.h
+[4.863s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_configuration__type_support.h
+[4.864s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_feedback__functions.h
+[4.864s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_feedback__struct.h
+[4.865s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_feedback__type_support.h
+[4.866s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/eariel_position.h
+[4.866s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/eariel_yaw_pitch.h
+[4.867s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/jupiter_command.h
+[4.867s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/jupiter_configuration.h
+[4.867s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/jupiter_feedback.h
+[4.868s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/rosidl_generator_c__visibility_control.h
+[4.868s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/environment/library_path.sh
+[4.868s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/environment/library_path.dsv
+[4.869s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__rosidl_typesupport_fastrtps_c.h
+[4.870s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_position__rosidl_typesupport_fastrtps_c.h
+[4.870s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_yaw_pitch__rosidl_typesupport_fastrtps_c.h
+[4.871s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_command__rosidl_typesupport_fastrtps_c.h
+[4.872s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_configuration__rosidl_typesupport_fastrtps_c.h
+[4.872s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_feedback__rosidl_typesupport_fastrtps_c.h
+[4.873s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[4.873s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/can_frame.hpp
+[4.874s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__builder.hpp
+[4.875s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__struct.hpp
+[4.875s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__traits.hpp
+[4.876s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__type_support.hpp
+[4.876s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_position__builder.hpp
+[4.877s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_position__struct.hpp
+[4.877s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_position__traits.hpp
+[4.877s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_position__type_support.hpp
+[4.877s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_yaw_pitch__builder.hpp
+[4.878s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_yaw_pitch__struct.hpp
+[4.878s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_yaw_pitch__traits.hpp
+[4.879s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_yaw_pitch__type_support.hpp
+[4.879s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_command__builder.hpp
+[4.879s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_command__struct.hpp
+[4.879s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_command__traits.hpp
+[4.879s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_command__type_support.hpp
+[4.880s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_configuration__builder.hpp
+[4.880s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_configuration__struct.hpp
+[4.880s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_configuration__traits.hpp
+[4.880s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_configuration__type_support.hpp
+[4.880s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_feedback__builder.hpp
+[4.880s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_feedback__struct.hpp
+[4.880s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_feedback__traits.hpp
+[4.881s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_feedback__type_support.hpp
+[4.881s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/eariel_position.hpp
+[4.881s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/eariel_yaw_pitch.hpp
+[4.881s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/jupiter_command.hpp
+[4.881s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/jupiter_configuration.hpp
+[4.882s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/jupiter_feedback.hpp
+[4.882s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/rosidl_generator_cpp__visibility_control.hpp
+[4.882s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__rosidl_typesupport_fastrtps_cpp.hpp
+[4.882s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_position__rosidl_typesupport_fastrtps_cpp.hpp
+[4.882s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_yaw_pitch__rosidl_typesupport_fastrtps_cpp.hpp
+[4.883s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_command__rosidl_typesupport_fastrtps_cpp.hpp
+[4.883s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_configuration__rosidl_typesupport_fastrtps_cpp.hpp
+[4.883s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_feedback__rosidl_typesupport_fastrtps_cpp.hpp
+[4.883s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[4.885s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__rosidl_typesupport_introspection_c.h
+[4.885s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_position__rosidl_typesupport_introspection_c.h
+[4.886s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_yaw_pitch__rosidl_typesupport_introspection_c.h
+[4.886s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_command__rosidl_typesupport_introspection_c.h
+[4.886s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_configuration__rosidl_typesupport_introspection_c.h
+[4.887s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_feedback__rosidl_typesupport_introspection_c.h
+[4.887s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[4.888s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__rosidl_typesupport_introspection_cpp.hpp
+[4.889s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_position__rosidl_typesupport_introspection_cpp.hpp
+[4.889s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/eariel_yaw_pitch__rosidl_typesupport_introspection_cpp.hpp
+[4.890s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_command__rosidl_typesupport_introspection_cpp.hpp
+[4.890s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_configuration__rosidl_typesupport_introspection_cpp.hpp
+[4.890s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/jupiter_feedback__rosidl_typesupport_introspection_cpp.hpp
+[4.891s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/environment/pythonpath.sh
+[4.891s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/environment/pythonpath.dsv
+[4.892s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware-0.0.0-py3.12.egg-info/PKG-INFO
+[4.892s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware-0.0.0-py3.12.egg-info/SOURCES.txt
+[4.893s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware-0.0.0-py3.12.egg-info/dependency_links.txt
+[4.893s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware-0.0.0-py3.12.egg-info/top_level.txt
+[4.894s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/__init__.py
+[4.895s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_c.c
+[4.895s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastrtps_c.c
+[4.895s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_introspection_c.c
+[4.896s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/msg/__init__.py
+[4.896s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/msg/_can_frame.py
+[4.897s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/msg/_can_frame_s.c
+[4.897s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/msg/_eariel_position.py
+[4.898s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/msg/_eariel_position_s.c
+[4.898s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/msg/_eariel_yaw_pitch.py
+[4.899s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/msg/_eariel_yaw_pitch_s.c
+[4.899s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/msg/_jupiter_command.py
+[4.899s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/msg/_jupiter_command_s.c
+[4.899s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/msg/_jupiter_configuration.py
+[4.900s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/msg/_jupiter_configuration_s.c
+[4.901s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/msg/_jupiter_feedback.py
+[4.901s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/msg/_jupiter_feedback_s.c
+[4.901s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/robot_hardware_s__rosidl_typesupport_c.so
+[4.901s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/robot_hardware_s__rosidl_typesupport_fastrtps_c.so
+[4.901s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/robot_hardware_s__rosidl_typesupport_introspection_c.so
+[4.902s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/robot_hardware_s__rosidl_typesupport_fastrtps_c.so
+[4.903s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/robot_hardware_s__rosidl_typesupport_introspection_c.so
+[4.904s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/robot_hardware_s__rosidl_typesupport_c.so
+[4.905s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/rust/Cargo.toml
+[4.906s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/rust/build.rs
+[4.907s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/rust/src/lib.rs
+[4.907s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/rust/src/msg.rs
+[4.907s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/rust/src/msg/rmw.rs
+[4.908s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/msg/CanFrame.idl
+[4.908s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/msg/EarielPosition.idl
+[4.909s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/msg/EarielYawPitch.idl
+[4.910s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/msg/JupiterCommand.idl
+[4.910s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/msg/JupiterConfiguration.idl
+[4.910s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/msg/JupiterFeedback.idl
+[4.910s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/msg/CanFrame.msg
+[4.911s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/msg/EarielPosition.msg
+[4.911s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/msg/EarielYawPitch.msg
+[4.912s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/msg/JupiterCommand.msg
+[4.912s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/msg/JupiterConfiguration.msg
+[4.912s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/msg/JupiterFeedback.msg
+[4.913s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/robot_hardware/canable_node
+[4.913s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/libcanable_component.so
+[4.914s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/libdevice_components.so
+[4.915s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/launch/hardware.launch.xml
+[4.915s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/ament_index/resource_index/package_run_dependencies/robot_hardware
+[4.916s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/ament_index/resource_index/parent_prefix_path/robot_hardware
+[4.917s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/environment/ament_prefix_path.sh
+[4.917s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/environment/ament_prefix_path.dsv
+[4.918s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/environment/path.sh
+[4.919s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/environment/path.dsv
+[4.919s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/local_setup.bash
+[4.919s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/local_setup.sh
+[4.919s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/local_setup.zsh
+[4.919s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/local_setup.dsv
+[4.920s] -- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/package.dsv
+[4.934s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/ament_index/resource_index/packages/robot_hardware
+[4.935s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/ament_index/resource_index/rclcpp_components/robot_hardware
+[4.935s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/rosidl_cmake-extras.cmake
+[4.936s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.937s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/ament_cmake_export_libraries-extras.cmake
+[4.937s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/ament_cmake_export_targets-extras.cmake
+[4.937s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[4.938s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.938s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[4.939s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[4.939s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/robot_hardwareConfig.cmake
+[4.940s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/robot_hardwareConfig-version.cmake
+[4.941s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/package.xml
+[4.941s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_generator_c.so
+[4.941s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_typesupport_fastrtps_c.so
+[4.941s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_typesupport_fastrtps_cpp.so
+[4.941s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_typesupport_introspection_c.so
+[4.941s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_typesupport_c.so
+[4.941s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_typesupport_introspection_cpp.so
+[4.941s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_typesupport_cpp.so
+[5.015s] Listing '/home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware'...
+[5.015s] Compiling '/home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/__init__.py'...
+[5.015s] Listing '/home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/msg'...
+[5.027s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_generator_py.so
+[5.028s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/export_robot_hardware__rosidl_generator_cExport.cmake
+[5.029s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/export_robot_hardware__rosidl_generator_cExport-noconfig.cmake
+[5.029s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/export_robot_hardware__rosidl_typesupport_fastrtps_cExport.cmake
+[5.030s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/export_robot_hardware__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[5.030s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/export_robot_hardware__rosidl_generator_cppExport.cmake
+[5.030s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/export_robot_hardware__rosidl_typesupport_fastrtps_cppExport.cmake
+[5.030s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/export_robot_hardware__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[5.030s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/robot_hardware__rosidl_typesupport_introspection_cExport.cmake
+[5.030s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/robot_hardware__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[5.031s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/robot_hardware__rosidl_typesupport_cExport.cmake
+[5.031s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/robot_hardware__rosidl_typesupport_cExport-noconfig.cmake
+[5.031s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/robot_hardware__rosidl_typesupport_introspection_cppExport.cmake
+[5.031s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/robot_hardware__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[5.031s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/robot_hardware__rosidl_typesupport_cppExport.cmake
+[5.031s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/robot_hardware__rosidl_typesupport_cppExport-noconfig.cmake
+[5.031s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/export_robot_hardware__rosidl_generator_pyExport.cmake
+[5.031s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/export_robot_hardware__rosidl_generator_pyExport-noconfig.cmake
+[5.035s] Invoked command in '/home/tsosh/auto_ws/build/robot_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_hardware

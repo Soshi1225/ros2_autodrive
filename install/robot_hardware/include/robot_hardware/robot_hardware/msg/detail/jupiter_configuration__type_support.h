@@ -1,0 +1,1 @@
+/home/tsosh/auto_ws/build/robot_hardware/rosidl_generator_c/robot_hardware/msg/detail/jupiter_configuration__type_support.h

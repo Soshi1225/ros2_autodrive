@@ -1,0 +1,136 @@
+auto_ws の自律走行
+
+変更内容
+・Nav2 の起動、設定、RViz プラグインと、未使用の teleop_twist_keyboard 依存を削除しました。
+・シミュレーターは robot_sim に統合しました。
+・robot_description は機体の URDF、メッシュ、robot_state_publisher の起動を担当します。
+・robot_navigation は CSV 地図、自己位置推定、経路作成、経路追従、車輪の運動学、Unity の表示に使う地図マーカーの配信を担当します。
+・robot_sim は機体の動きと LiDAR をシミュレーションし、機体モデルとナビゲーションをまとめて起動します。
+・ワークスペース外の依存は ROS 2 のパッケージと通常のビルド環境です。実装には C++ 標準ライブラリを使用しています。
+
+アルゴリズム
+・自己位置推定はモンテカルロ位置推定（MCL）です。既定で240個の粒子をオドメトリの移動量とノイズで更新し、2D LiDAR の測距点が地図の障害物とどの程度一致するかで重みを付け、再サンプリングします。推定結果から map → odom の TF を配信します。
+・経路作成は占有格子上の8近傍 A* です。このロボットは円形のフットプリントで近似し、障害物の周囲に機体の通過に必要な余裕を確保します。障害物との余裕を保って直進できる区間をまとめ、経路を /plan に配信します。
+・経路追従は全方向移動向けの Pure Pursuit を参考にしています。速度に応じて先読み距離を変え、経路上の目標点への変位を機体座標系の前後・左右速度に変換します。目標位置の近くで指定の向きに回転します。
+・初期位置はおおよその位置と向きの指定が必要です。経路作成と走行可否の判定は、静的な /map に登録された障害物が対象です。
+
+参考資料
+はしもと かずさ「ロボコン向けROS 2ライブラリnatto_libraryの紹介」
+https://qiita.com/kzs321kzs/items/5dd7b71c1d9fed4abfb5
+記事の MCL、A*、全方向移動向け Pure Pursuit を参考に、この円形オムニロボット向けに実装しました。
+
+ビルドと起動
+ROS 2 Jazzy と colcon が利用できる端末で、auto_ws ディレクトリから実行します。
+  source /opt/ros/jazzy/setup.bash
+  colcon build --symlink-install
+  source install/setup.bash
+  ros2 launch robot_sim sim.launch.xml
+
+起動コマンドの末尾に次の引数を追加できます。
+  initial_x:=3.0 initial_y:=1.0 initial_yaw:=0.0
+  line_segments_path:=/path/to/line_segments.csv circles_path:=/path/to/circles.csv
+  map_markers:=false
+位置はメートル、角度はラジアンです。既定の CSV は robot_navigation の config/map にあります。
+
+ナビゲーションの速度を調整する
+src/robot_navigation/config/navigation.yaml で、並進・旋回速度の上限、加速、先読み距離、到着判定などを調整します。たとえば max_linear_speed を 0.30 にすると上限は 0.30 m/s になります。
+colcon build --symlink-install でセットアップ済みなら、YAML を保存して再起動すると設定が反映されます。別の YAML を使う場合は、実機・シミュレーションどちらの起動コマンドにも次の引数を追加できます。
+  navigation_config:=/path/to/navigation.yaml
+YAML 内の小数パラメーターは 1.0 のように、小数点付きで記述します。
+
+Unity での表示と操作
+Unity 側で /map、/map_markers、/plan、/scan、/tf、/tf_static、/robot_description、/joint_states のうち必要なトピックを購読します。/map_markers は既定で配信されます。
+1. 目標位置と到着時の向きは、map 座標系の geometry_msgs/msg/PoseStamped として /goal_pose に送信します。
+2. 自己位置を合わせ直す場合は、map 座標系の geometry_msgs/msg/PoseWithCovarianceStamped を /initialpose に送信します。実行中の目標は取り消されます。シミュレーターの開始位置は起動引数で変更できます。
+3. 走行を中止するには、起動時と同じ ROS 2 環境を読み込んだ別の端末で実行します。
+     ros2 service call /cancel_navigation std_srvs/srv/Trigger '{}'
+4. 端末から目標を送る例です。目標は map 座標系で指定します。
+     ros2 topic pub --once /goal_pose geometry_msgs/msg/PoseStamped '{header: {frame_id: map}, pose: {position: {x: 4.0, y: 2.0}, orientation: {w: 1.0}}}'
+
+ジョイスティック操作とナビゲーション
+・sim.launch.xml と navigation.launch.xml は、ジョイスティック入力とナビゲーションの指令を切り替え、選んだ速度を /cmd_vel に配信します。
+・スティックをデッドゾーン（既定値 0.1）より大きく倒すと手動操作を優先し、現在のナビゲーションの目標と経路を消去します。スティックを中央に戻すか、手動指令が 0.5 秒途切れると手動操作が解除されます。ナビゲーションを再開するには、新しい目標を指定します。有効な指令がなければゼロ速度を配信します。
+・手動操作ではスティックの右がマップの -X、左が +X、手前が +Y、奥が -Y です。ロボットの向きに合わせて機体座標へ変換し、旋回入力の符号は手動時だけ反転します。マップ上の向きが取得できない間は並進を止め、旋回のみ可能です。
+・別のノードから /joy を配信する場合は、起動時に start_joy_node:=false を指定します。
+
+実機や別のシミュレーターに接続する場合は、robot_navigation の navigation.launch.xml が地図とナビゲーションを起動します。接続先は /odom、時刻付きの odom → base_link TF、/scan、base_link → LiDAR の TF を用意し、/cmd_vel の geometry_msgs/msg/Twist を受け取ります。/map は map 座標系に軸を合わせた OccupancyGrid です。経路作成時の障害物との距離は機体モデルから求めます。モデルが配信されない構成では 0.23 m を使い、robot_clearance パラメーターに正の値を指定するとその値を優先します。
+
+機体モデルを入れ替える
+1. STL を src/robot_description/meshes/ に置きます。
+2. URDF を src/robot_description/urdf/robot.urdf.xacro に上書きします。通常の URDF もそのまま使えます。URDF 内の表示用メッシュは、たとえば次のように指定します。
+     <mesh filename="package://robot_description/meshes/my_robot.stl"/>
+3. 初回または新しいファイルを追加したときは colcon build --symlink-install を実行し、source install/setup.bash を読み直します。起動済みの場合は終了して再起動します。
+     ros2 launch robot_sim sim.launch.xml
+
+既定モデルを保持したまま別の URDF を試す場合は、URDF ファイルのパスを指定します。
+  ros2 launch robot_sim sim.launch.xml robot_model:=/path/to/my_robot.urdf
+
+自律走行シミュレーション用 URDF の条件
+・機体の基準リンクを base_link とします。機体全体を平面に投影したときに収まる円を、base_link の原点を中心に、次のように設定します。単位はメートルです。
+     <collision name="footprint">
+       <geometry><cylinder radius="0.30" length="0.01"/></geometry>
+     </collision>
+・lidar_link は base_link に固定ジョイントで接続します。固定ジョイントを複数経由しても構いません。スキャン面は水平とし、前後・左右位置とヨー角は URDF の値を使用します。
+・オムニホイールを回転表示するには、車輪のジョイントを continuous とし、水平な回転軸を指定します。車輪リンクに <collision name="wheel"> を設け、その cylinder の radius に車輪半径を設定します。車輪の名前と個数は URDF から読み取ります。
+・走行モデルは平面上の全方向移動です。車体衝突は上記の円で判定し、経路作成ではさらに 0.01 m の余裕を付けます。
+
+実機用 CANable 2.0
+・robot_hardware パッケージの robot_hardware::Canable コンポーネントが、Linux の SocketCAN と ROS 2 の間で Classic CAN フレームを送受信します。実機用 launch から起動します。シミュレーションは従来どおり robot_sim の launch で起動します。
+・CANable 2.0 は Candlelight ファームウェアを使用し、USB 接続時に can0 などのネットワークインターフェースとして認識されるようにします。
+・ビットレートは接続先の機器に合わせて設定してください。以下は can0 を 1 Mbps で起動する例です。
+     ip -details link show can0
+     sudo ip link set dev can0 down
+     sudo ip link set dev can0 type can bitrate 1000000
+     sudo ip link set dev can0 up
+
+ROS 2 側の起動と受信
+共通のビルド手順でビルドし、source install/setup.bash を読み込んでから起動します。
+     ros2 launch robot_hardware hardware.launch.xml can_interface:=can0
+
+別の端末で同じ ROS 2 環境を読み込み、受信フレームを表示します。
+     ros2 topic echo /can/receive
+
+送信は /can/transmit に robot_hardware/msg/CanFrame を発行します。
+・id は標準フレームで 11 ビット、拡張フレームで 29 ビットです。拡張フレームでは is_extended を true にします。
+・dlc は 0～8 です。data は常に8要素で、データフレームでは先頭 dlc バイトが送信されます。is_rtr はリモートフレーム指定です。
+・モーターなどへの指令の生成は、接続先機器の CAN プロトコルに合わせたノードが担当します。
+
+参考資料
+はしもと かずさ「CANable 2.0で高速can通信 with ROS 2」
+https://qiita.com/kzs321kzs/items/463f1b1ce21877e8b4b6
+
+実機用 Eariel と Jupiter
+hardware.launch.xml を起動すると、CANable、Eariel、Jupiter が1つのコンテナで動作し、コンテナ内で CAN メッセージを受け渡します。CAN インターフェースが見つからない間は1秒ごとに再確認します。同じ CAN バスで使う場合は、すべての機器のビットレートを揃えてください。添付の Jupiter コードは 1 Mbps です。
+
+Eariel の受信
+・/eariel/position は CAN 0x103 の符号付き整数 X、Y です。
+・/eariel/yaw_pitch は CAN 0x104 の yaw、pitch、/eariel/roll は CAN 0x105 の roll です。
+・位置、角度ともファームウェアの生値を配信します。単位や座標系は実機の仕様に合わせて扱います。
+
+Jupiter の受信と送信
+・/jupiter/feedback にモーター番号、電流、RPM、位置の生値を配信します。
+・/jupiter/command に JupiterCommand を発行すると、指定モーターの指令フレームを1回送ります。motor_id は 1～8、mode は 0～3 で、モードの意味はファームウェアに準拠します。位置の下位バイトの上位2ビットには mode が入ります。
+・/jupiter/configuration に JupiterConfiguration を発行すると、速度 PID、位置 PID、位置リセット、モーター種別のうち指定したフレームを1回送ります。PID 値にはゲインを1000倍した符号付き整数を指定します。モーター種別は M2006 が 0、M3508 が 1 です。
+・/jupiter/overheat_mask の bit 0～7 がモーター 1～8 の過熱フラグです。
+
+Jupiter の起動引数
+jupiter_dip は DIP 番号です。指令・設定・個別フィードバックの ID には DIP × 16 が加わります。
+jupiter_pid_id は 1536 (0x600)、jupiter_feedback_base_id は 1792 (0x700) が既定値です。
+添付コードに数値がない ID は、Jupiter.h にある定数を10進数で指定します。
+・jupiter_command_base_id は ID_CMD_MOTOR_BASE（モーター1の指令 ID の基準値）
+・jupiter_motor_type_id は ID_CMD_MOTOR_TYPE
+・jupiter_status_id は ID_FB_STATUS（DIP 加算なし）
+既定値 -1 の機能は無効です。各 ID の設定後、指令元のノードから必要な周期で指令を発行してください。
+
+Raspberry Pi 5 でナビゲーションも動かす場合
+Raspberry Pi 5 では、共通のビルド手順の colcon コマンドを次のようにすると、並行コンパイルを2ジョブに抑え、Release ビルドで実行時の処理を最適化できます。
+     CMAKE_BUILD_PARALLEL_LEVEL=2 colcon build --symlink-install --executor sequential --cmake-args -DCMAKE_BUILD_TYPE=Release
+
+source install/setup.bash を読み込んでから、ナビゲーションを起動します。
+     ros2 launch robot_navigation navigation.launch.xml wheel_animation:=false
+
+実機側から /odom、/scan、odom → base_link と LiDAR の TF を供給します。実機用 CAN の起動コマンドは別の端末で実行します。
+・地図の更新時に LiDAR 測距点との照合スコアを計算しておき、自己位置推定ではその値を参照します。LiDAR の角度表と粒子用バッファも再利用します。
+・自己位置推定の間隔は localization_period_ms で指定します。既定値は 100 ミリ秒です。経路追従の周期は navigation.yaml の control_period_ms で指定し、既定値は 50 ミリ秒です。
+・さらに負荷を下げる場合は、起動コマンドに localization_particles:=160 を追加できます。粒子が少ないほど位置ずれから復帰しにくくなるため、現地で必要な精度を確認してください。
+・Unity 側で /map から地図を描画する場合は、map_markers:=false で地図マーカーの生成を省けます。

@@ -1,0 +1,66 @@
+<?xml version="1.0" ?>
+<launch>
+  <arg name="navigation_config"
+       default="$(find-pkg-share robot_navigation)/config/navigation.yaml" />
+  <arg name="start_joy_node" default="true" />
+  <arg name="map_markers" default="true" />
+  <arg name="wheel_animation" default="true" />
+  <arg name="localization_particles" default="240" />
+  <arg name="localization_period_ms" default="100" />
+  <arg name="use_sim_time" default="false" />
+  <arg name="initial_x" default="3.0" />
+  <arg name="initial_y" default="1.0" />
+  <arg name="initial_yaw" default="0.0" />
+  <arg name="line_segments_path"
+       default="$(find-pkg-share robot_navigation)/config/map/line_segments.csv" />
+  <arg name="circles_path"
+       default="$(find-pkg-share robot_navigation)/config/map/circles.csv" />
+
+  <node if="$(var start_joy_node)" pkg="joy" exec="joy_node" name="joy_node" output="screen">
+    <param name="autorepeat_rate" value="20.0" />
+  </node>
+  <node pkg="robot_controller" exec="joy_to_twist" name="joy_to_twist" output="screen">
+    <param name="use_sim_time" value="$(var use_sim_time)" type="bool" />
+  </node>
+  <node pkg="robot_controller" exec="velocity_selector" name="velocity_selector" output="screen">
+    <param name="use_sim_time" value="$(var use_sim_time)" type="bool" />
+  </node>
+
+  <node pkg="robot_navigation" exec="navigation_node" name="navigation" output="screen">
+    <remap from="cmd_vel" to="cmd_vel_navigation" />
+    <param from="$(var navigation_config)" />
+    <param name="localization_particles" value="$(var localization_particles)" type="int" />
+    <param name="localization_period_ms" value="$(var localization_period_ms)" type="int" />
+    <param name="initial_x" value="$(var initial_x)" type="float" />
+    <param name="initial_y" value="$(var initial_y)" type="float" />
+    <param name="initial_yaw" value="$(var initial_yaw)" type="float" />
+    <param name="use_sim_time" value="$(var use_sim_time)" type="bool" />
+  </node>
+
+  <node_container pkg="rclcpp_components"
+                  exec="component_container"
+                  name="navigation_container"
+                  namespace="/">
+    <composable_node pkg = "robot_navigation"
+					 plugin = "robot_navigation::CsvMap"
+					 name = "csv_map"
+					 namespace = "/">
+	  <param name="use_sim_time" value="$(var use_sim_time)" type="bool" />
+	  <param name="line_segments_path" value="$(var line_segments_path)" />
+	  <param name="circles_path" value="$(var circles_path)" />
+    </composable_node>
+	<composable_node if="$(var map_markers)" pkg = "robot_navigation"
+					 plugin = "robot_navigation::MapDisplay"
+					 name = "map_display"
+					 namespace = "/">
+	  <param name="use_sim_time" value="$(var use_sim_time)" type="bool" />
+	</composable_node>
+	<composable_node if="$(var wheel_animation)" pkg = "robot_navigation"
+					 plugin = "robot_navigation::WheelKinematics"
+					 name = "wheel_kinematics"
+					 namespace = "/">
+	  <param name="use_sim_time" value="$(var use_sim_time)" type="bool" />
+	</composable_node>
+  </node_container>
+
+</launch>

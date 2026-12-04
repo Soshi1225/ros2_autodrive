@@ -1,0 +1,88 @@
+[0.025s] Invoking command in '/home/tsosh/auto_ws/build/robot_auto': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/tsosh/auto_ws/src/robot_auto -DCMAKE_INSTALL_PREFIX=/home/tsosh/auto_ws/install/robot_auto
+[0.391s] -- The C compiler identification is GNU 13.3.0
+[1.680s] -- The CXX compiler identification is GNU 13.3.0
+[2.662s] -- Detecting C compiler ABI info
+[3.124s] -- Detecting C compiler ABI info - done
+[3.153s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.154s] -- Detecting C compile features
+[3.157s] -- Detecting C compile features - done
+[3.301s] -- Detecting CXX compiler ABI info
+[3.807s] -- Detecting CXX compiler ABI info - done
+[3.822s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.822s] -- Detecting CXX compile features
+[3.823s] -- Detecting CXX compile features - done
+[3.881s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[4.204s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[4.485s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[4.807s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[4.844s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[4.888s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.931s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.042s] -- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+[5.198s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[5.207s] -- Found rmw_cyclonedds_cpp: 2.2.4 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[5.438s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[5.606s] -- Found rclcpp_components: 28.1.22 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[5.696s] -- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[5.753s] -- Found tf2_ros: 0.36.23 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[6.184s] -- Configuring done (6.1s)
+[6.216s] -- Generating done (0.0s)
+[6.227s] -- Build files have been written to: /home/tsosh/auto_ws/build/robot_auto
+[6.252s] Invoked command in '/home/tsosh/auto_ws/build/robot_auto' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/tsosh/auto_ws/src/robot_auto -DCMAKE_INSTALL_PREFIX=/home/tsosh/auto_ws/install/robot_auto
+[6.254s] Invoking command in '/home/tsosh/auto_ws/build/robot_auto': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_auto -- -j12 -l12
+[6.353s] [ 50%] [32mBuilding CXX object CMakeFiles/rviz_base_sim.dir/src/rviz_base_sim.cpp.o[0m
+[30.358s] [100%] [32m[1mLinking CXX shared library librviz_base_sim.so[0m
+[31.527s] [100%] Built target rviz_base_sim
+[31.556s] Invoked command in '/home/tsosh/auto_ws/build/robot_auto' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_auto -- -j12 -l12
+[31.580s] Invoking command in '/home/tsosh/auto_ws/build/robot_auto': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_auto
+[31.602s] -- Install configuration: ""
+[31.602s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/lib/librviz_base_sim.so
+[31.615s] -- Set non-toolchain portion of runtime path of "/home/tsosh/auto_ws/install/robot_auto/lib/librviz_base_sim.so" to ""
+[31.616s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/urdf
+[31.617s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/urdf/mr2027_field.urdf.xacro
+[31.618s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/urdf/omuni.urdf.xacro
+[31.619s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/launch
+[31.620s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/launch/robot_visualizer.xml
+[31.621s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/rviz
+[31.621s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/rviz/robot_visualizer.rviz
+[31.622s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes
+[31.623s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_2.stl
+[31.649s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_keisokurinn_3d_02_01_1.stl
+[31.650s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_core.stl
+[31.663s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1.stl
+[31.684s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_2_core.stl
+[31.699s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_3omuni_ziku01_01_1.stl
+[31.699s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/mfield.stl
+[31.700s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_keisokurinn_3d_01_02_1.stl
+[31.700s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/c_26_off_omuni_1.dae
+[31.711s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/RoboMaster_M3508_P19_Brushless_DC_Gear_Motor_Non_Cable_1.dae
+[31.718s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_3_core.stl
+[31.732s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/c_26_off_omuni_1.stl
+[31.744s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/c_10_15_4_F_1.dae
+[31.746s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/c_10_15_4_F_1.stl
+[31.748s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/mfield.dae
+[31.749s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/RoboMaster_M3508_P19_Brushless_DC_Gear_Motor_Non_Cable_1.stl
+[31.758s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_3.dae
+[31.778s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_keisokurinn_3d_01_02_1.dae
+[31.779s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_keisokurinn_3d_02_01_1.dae
+[31.779s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_3omuni_ziku01_01_1.dae
+[31.779s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_2.dae
+[31.799s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_3.stl
+[31.823s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1.dae
+[31.845s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/ament_index/resource_index/package_run_dependencies/robot_auto
+[31.845s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/ament_index/resource_index/parent_prefix_path/robot_auto
+[31.846s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/environment/ament_prefix_path.sh
+[31.846s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/environment/ament_prefix_path.dsv
+[31.847s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/environment/path.sh
+[31.847s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/environment/path.dsv
+[31.848s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/local_setup.bash
+[31.848s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/local_setup.sh
+[31.849s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/local_setup.zsh
+[31.850s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/local_setup.dsv
+[31.850s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/package.dsv
+[31.850s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/ament_index/resource_index/packages/robot_auto
+[31.850s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/ament_index/resource_index/rclcpp_components/robot_auto
+[31.850s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/cmake/robot_autoConfig.cmake
+[31.850s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/cmake/robot_autoConfig-version.cmake
+[31.850s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/package.xml
+[31.854s] Invoked command in '/home/tsosh/auto_ws/build/robot_auto' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_auto

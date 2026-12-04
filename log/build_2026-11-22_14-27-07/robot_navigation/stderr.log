@@ -1,0 +1,11 @@
+In file included from [01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:1[m[K:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/include/robot_navigation/map_display.hpp:29:70:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Krclcpp::Publisher<visualization_msgs::msg::MarkerArray_<std::allocator<void> > >::SharedPtr robot_navigation::MapDisplay::marker_publisher_[m[K’
+   29 | lisher<visualization_msgs::msg::MarkerArray>::SharedPtr [01;31m[Kmarker_publisher_[m[K;
+      |                                                         [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/include/robot_navigation/map_display.hpp:25:5:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Krclcpp::Publisher<visualization_msgs::msg::MarkerArray_<std::allocator<void> > >::SharedPtr robot_navigation::MapDisplay::marker_publisher_[m[K’
+   25 |     [01;36m[Kmarker_publisher_[m[K;
+      |     [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/robot_navigation_components.dir/build.make:90: CMakeFiles/robot_navigation_components.dir/src/map_display.cpp.o] エラー 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/robot_navigation_components.dir/all] エラー 2
+gmake: *** [Makefile:146: all] エラー 2

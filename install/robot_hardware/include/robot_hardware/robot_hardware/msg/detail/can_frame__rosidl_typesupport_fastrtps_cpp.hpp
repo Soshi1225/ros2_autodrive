@@ -1,0 +1,1 @@
+/home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/can_frame__rosidl_typesupport_fastrtps_cpp.hpp

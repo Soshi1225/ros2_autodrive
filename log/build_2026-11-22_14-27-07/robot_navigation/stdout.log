@@ -1,0 +1,3 @@
+[ 28%] Built target csv_map_node
+[ 57%] Built target map_display_node
+[ 71%] [32mBuilding CXX object CMakeFiles/robot_navigation_components.dir/src/map_display.cpp.o[0m

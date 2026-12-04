@@ -1,0 +1,44 @@
+[0.029s] Invoking command in '/home/tsosh/auto_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/tsosh/auto_ws/src/robot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tsosh/auto_ws/install/robot_description
+[0.248s] -- The C compiler identification is GNU 13.3.0
+[1.117s] -- The CXX compiler identification is GNU 13.3.0
+[1.577s] -- Detecting C compiler ABI info
+[1.830s] -- Detecting C compiler ABI info - done
+[1.846s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.846s] -- Detecting C compile features
+[1.846s] -- Detecting C compile features - done
+[1.971s] -- Detecting CXX compiler ABI info
+[2.326s] -- Detecting CXX compiler ABI info - done
+[2.342s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.343s] -- Detecting CXX compile features
+[2.343s] -- Detecting CXX compile features - done
+[2.350s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.592s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.709s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.775s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.938s] -- Added test 'lint_cmake' to check CMake code style
+[2.941s] -- Added test 'xmllint' to check XML markup files
+[2.946s] -- Configuring done (2.9s)
+[2.953s] -- Generating done (0.0s)
+[2.955s] -- Build files have been written to: /home/tsosh/auto_ws/build/robot_description
+[2.970s] Invoked command in '/home/tsosh/auto_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/tsosh/auto_ws/src/robot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tsosh/auto_ws/install/robot_description
+[2.971s] Invoking command in '/home/tsosh/auto_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_description -- -j12 -l12
+[3.019s] Invoked command in '/home/tsosh/auto_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_description -- -j12 -l12
+[3.020s] Invoking command in '/home/tsosh/auto_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_description
+[3.033s] -- Install configuration: ""
+[3.033s] -- Execute custom install script
+[3.035s] -- Symlinking: /home/tsosh/auto_ws/install/robot_description/share/ament_index/resource_index/package_run_dependencies/robot_description
+[3.050s] -- Symlinking: /home/tsosh/auto_ws/install/robot_description/share/ament_index/resource_index/parent_prefix_path/robot_description
+[3.065s] -- Symlinking: /home/tsosh/auto_ws/install/robot_description/share/robot_description/environment/ament_prefix_path.sh
+[3.080s] -- Symlinking: /home/tsosh/auto_ws/install/robot_description/share/robot_description/environment/ament_prefix_path.dsv
+[3.095s] -- Symlinking: /home/tsosh/auto_ws/install/robot_description/share/robot_description/environment/path.sh
+[3.106s] -- Symlinking: /home/tsosh/auto_ws/install/robot_description/share/robot_description/environment/path.dsv
+[3.117s] -- Symlinking: /home/tsosh/auto_ws/install/robot_description/share/robot_description/local_setup.bash
+[3.132s] -- Symlinking: /home/tsosh/auto_ws/install/robot_description/share/robot_description/local_setup.sh
+[3.143s] -- Symlinking: /home/tsosh/auto_ws/install/robot_description/share/robot_description/local_setup.zsh
+[3.157s] -- Symlinking: /home/tsosh/auto_ws/install/robot_description/share/robot_description/local_setup.dsv
+[3.168s] -- Symlinking: /home/tsosh/auto_ws/install/robot_description/share/robot_description/package.dsv
+[3.183s] -- Symlinking: /home/tsosh/auto_ws/install/robot_description/share/ament_index/resource_index/packages/robot_description
+[3.198s] -- Symlinking: /home/tsosh/auto_ws/install/robot_description/share/robot_description/cmake/robot_descriptionConfig.cmake
+[3.207s] -- Symlinking: /home/tsosh/auto_ws/install/robot_description/share/robot_description/cmake/robot_descriptionConfig-version.cmake
+[3.218s] -- Symlinking: /home/tsosh/auto_ws/install/robot_description/share/robot_description/package.xml
+[3.234s] Invoked command in '/home/tsosh/auto_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_description

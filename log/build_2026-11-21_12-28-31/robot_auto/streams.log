@@ -1,0 +1,57 @@
+[0.025s] Invoking command in '/home/tsosh/auto_ws/build/robot_auto': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_auto -- -j12 -l12
+[0.168s] [ 50%] Building CXX object CMakeFiles/rviz_base_sim.dir/src/rviz_base_sim.cpp.o
+[30.348s] [100%] Linking CXX shared library librviz_base_sim.so
+[31.713s] [100%] Built target rviz_base_sim
+[31.738s] Invoked command in '/home/tsosh/auto_ws/build/robot_auto' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_auto -- -j12 -l12
+[31.760s] Invoking command in '/home/tsosh/auto_ws/build/robot_auto': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_auto
+[31.783s] -- Install configuration: ""
+[31.783s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/lib/librviz_base_sim.so
+[31.806s] -- Set non-toolchain portion of runtime path of "/home/tsosh/auto_ws/install/robot_auto/lib/librviz_base_sim.so" to ""
+[31.808s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/urdf
+[31.808s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/urdf/mr2027_field.urdf.xacro
+[31.809s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/urdf/omuni.urdf.xacro
+[31.809s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/launch
+[31.809s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/launch/robot_visualizer.xml
+[31.811s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/rviz
+[31.813s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/rviz/robot_visualizer.rviz
+[31.815s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes
+[31.815s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_2.stl
+[31.815s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_keisokurinn_3d_02_01_1.stl
+[31.815s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_core.stl
+[31.815s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1.stl
+[31.815s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_2_core.stl
+[31.815s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_3omuni_ziku01_01_1.stl
+[31.815s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/mfield.stl
+[31.815s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_keisokurinn_3d_01_02_1.stl
+[31.818s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/c_26_off_omuni_1.dae
+[31.820s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/RoboMaster_M3508_P19_Brushless_DC_Gear_Motor_Non_Cable_1.dae
+[31.822s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_3_core.stl
+[31.823s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/c_26_off_omuni_1.stl
+[31.823s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/c_10_15_4_F_1.dae
+[31.824s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/c_10_15_4_F_1.stl
+[31.826s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/mfield.dae
+[31.828s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/RoboMaster_M3508_P19_Brushless_DC_Gear_Motor_Non_Cable_1.stl
+[31.829s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_3.dae
+[31.831s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_keisokurinn_3d_01_02_1.dae
+[31.832s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_keisokurinn_3d_02_01_1.dae
+[31.833s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_3omuni_ziku01_01_1.dae
+[31.833s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_2.dae
+[31.833s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1_3.stl
+[31.833s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/meshes/o26_omuni_01_01_1.dae
+[31.834s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/ament_index/resource_index/package_run_dependencies/robot_auto
+[31.835s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/ament_index/resource_index/parent_prefix_path/robot_auto
+[31.837s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/environment/ament_prefix_path.sh
+[31.838s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/environment/ament_prefix_path.dsv
+[31.838s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/environment/path.sh
+[31.839s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/environment/path.dsv
+[31.841s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/local_setup.bash
+[31.844s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/local_setup.sh
+[31.846s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/local_setup.zsh
+[31.846s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/local_setup.dsv
+[31.847s] -- Installing: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/package.dsv
+[31.849s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/ament_index/resource_index/packages/robot_auto
+[31.849s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/ament_index/resource_index/rclcpp_components/robot_auto
+[31.850s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/cmake/robot_autoConfig.cmake
+[31.850s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/cmake/robot_autoConfig-version.cmake
+[31.851s] -- Up-to-date: /home/tsosh/auto_ws/install/robot_auto/share/robot_auto/package.xml
+[31.851s] Invoked command in '/home/tsosh/auto_ws/build/robot_auto' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_auto

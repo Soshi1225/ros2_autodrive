@@ -1,0 +1,6 @@
+/home/tsosh/auto_ws/build/robot_hardware/rosidl_adapter/robot_hardware:msg/CanFrame.idl
+/home/tsosh/auto_ws/build/robot_hardware/rosidl_adapter/robot_hardware:msg/EarielPosition.idl
+/home/tsosh/auto_ws/build/robot_hardware/rosidl_adapter/robot_hardware:msg/EarielYawPitch.idl
+/home/tsosh/auto_ws/build/robot_hardware/rosidl_adapter/robot_hardware:msg/JupiterCommand.idl
+/home/tsosh/auto_ws/build/robot_hardware/rosidl_adapter/robot_hardware:msg/JupiterConfiguration.idl
+/home/tsosh/auto_ws/build/robot_hardware/rosidl_adapter/robot_hardware:msg/JupiterFeedback.idl

@@ -1,0 +1,6 @@
+Invoking command in '/home/tsosh/auto_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/tsosh/auto_ws/src/robot_description -DCMAKE_INSTALL_PREFIX=/home/tsosh/auto_ws/install/robot_description
+Invoked command in '/home/tsosh/auto_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/tsosh/auto_ws/src/robot_description -DCMAKE_INSTALL_PREFIX=/home/tsosh/auto_ws/install/robot_description
+Invoking command in '/home/tsosh/auto_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_description -- -j12 -l12
+Invoked command in '/home/tsosh/auto_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_description -- -j12 -l12
+Invoking command in '/home/tsosh/auto_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_description
+Invoked command in '/home/tsosh/auto_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_description

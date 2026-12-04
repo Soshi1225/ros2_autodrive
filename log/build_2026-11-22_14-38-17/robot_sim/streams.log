@@ -1,0 +1,30 @@
+[0.043s] Invoking command in '/home/tsosh/auto_ws/build/robot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_sim -- -j12 -l12
+[0.084s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.409s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.417s] -- Found ament_index_cpp: 1.8.4 (/opt/ros/jazzy/share/ament_index_cpp/cmake)
+[0.423s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.619s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.631s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.644s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.659s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.710s] -- Found nav_msgs: 5.3.8 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[0.752s] -- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.792s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.794s] -- Found rmw_cyclonedds_cpp: 2.2.4 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[0.921s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.988s] -- Found rclcpp_components: 28.1.22 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[1.020s] -- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[1.048s] -- Found tf2_ros: 0.36.23 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[1.161s] -- Found visualization_msgs: 5.3.8 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[1.308s] -- Configuring done (1.2s)
+[1.332s] -- Generating done (0.0s)
+[1.338s] -- Build files have been written to: /home/tsosh/auto_ws/build/robot_sim
+[1.376s] [ 50%] [32mBuilding CXX object CMakeFiles/rviz_base_sim_component.dir/src/rviz_base_sim.cpp.o[0m
+[1.629s] [01m[K/home/tsosh/auto_ws/src/robot_sim/src/rviz_base_sim.cpp:17:10:[m[K [01;31m[Kfatal error: [m[Krobot_navigation/csv_map.hpp: そのようなファイルやディレクトリはありません
+[1.629s]    17 | #include [01;31m[K"robot_navigation/csv_map.hpp"[m[K
+[1.629s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.629s] compilation terminated.
+[1.633s] gmake[2]: *** [CMakeFiles/rviz_base_sim_component.dir/build.make:76: CMakeFiles/rviz_base_sim_component.dir/src/rviz_base_sim.cpp.o] エラー 1
+[1.634s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/rviz_base_sim_component.dir/all] エラー 2
+[1.634s] gmake: *** [Makefile:146: all] エラー 2
+[1.636s] Invoked command in '/home/tsosh/auto_ws/build/robot_sim' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_sim -- -j12 -l12

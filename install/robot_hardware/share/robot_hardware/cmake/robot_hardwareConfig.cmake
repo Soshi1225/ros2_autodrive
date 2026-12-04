@@ -1,0 +1,1 @@
+/home/tsosh/auto_ws/build/robot_hardware/ament_cmake_core/robot_hardwareConfig.cmake

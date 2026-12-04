@@ -1,0 +1,1 @@
+/home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_fastrtps_c/robot_hardware/msg/rosidl_typesupport_fastrtps_c__visibility_control.h

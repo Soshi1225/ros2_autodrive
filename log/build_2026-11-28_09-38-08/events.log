@@ -1,0 +1,587 @@
+[0.000000] (-) TimerEvent: {}
+[0.000545] (-) JobUnselected: {'identifier': 'robot_bringup'}
+[0.001331] (-) JobUnselected: {'identifier': 'robot_description'}
+[0.001549] (-) JobUnselected: {'identifier': 'robot_navigation'}
+[0.001797] (-) JobUnselected: {'identifier': 'robot_sim'}
+[0.002472] (robot_hardware) JobQueued: {'identifier': 'robot_hardware', 'dependencies': OrderedDict()}
+[0.003136] (robot_hardware) JobStarted: {'identifier': 'robot_hardware'}
+[0.025481] (robot_hardware) JobProgress: {'identifier': 'robot_hardware', 'progress': 'cmake'}
+[0.028901] (robot_hardware) Command: {'cmd': ['/usr/bin/cmake', '/home/tsosh/auto_ws/src/robot_hardware', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/tsosh/auto_ws/install/robot_hardware'], 'cwd': '/home/tsosh/auto_ws/build/robot_hardware', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/opt/ros/jazzy/lib', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/mnt/c/Users/tsosh/AppData/Local/Programs/Microsoft VS Code', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'CODEX_CI': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'tsosh', 'CODEX_INTERNAL_ORIGINATOR_OVERRIDE': 'codex_vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"ja","osLocale":"ja","resolvedLanguage":"ja","defaultMessagesFile":"/home/tsosh/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/tsosh/.vscode-server/data/clp/f8ca4e85f8cabc49bc63eda43d82eb99.ja/tcf.json","messagesFile":"/home/tsosh/.vscode-server/data/clp/f8ca4e85f8cabc49bc63eda43d82eb99.ja/f136060ef32c2c6653356b07b5382dad0b0c5dcee5423f996b0a01a657dfdc97/nls.messages.json","corruptMarkerFile":"/home/tsosh/.vscode-server/data/clp/f8ca4e85f8cabc49bc63eda43d82eb99.ja/corrupted.info"},"locale":"ja","availableLanguages":{"*":"ja"},"_languagePackId":"f8ca4e85f8cabc49bc63eda43d82eb99.ja","_languagePackSupport":true,"_translationsConfigFile":"/home/tsosh/.vscode-server/data/clp/f8ca4e85f8cabc49bc63eda43d82eb99.ja/tcf.json","_cacheRoot":"/home/tsosh/.vscode-server/data/clp/f8ca4e85f8cabc49bc63eda43d82eb99.ja","_resolvedLanguagePackCoreLocation":"/home/tsosh/.vscode-server/data/clp/f8ca4e85f8cabc49bc63eda43d82eb99.ja/f136060ef32c2c6653356b07b5382dad0b0c5dcee5423f996b0a01a657dfdc97","_corruptedFile":"/home/tsosh/.vscode-server/data/clp/f8ca4e85f8cabc49bc63eda43d82eb99.ja/corrupted.info"}', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'VSCODE_WSL_EXT_LOCATION': '/mnt/c/Users/tsosh/.vscode/extensions/ms-vscode-remote.remote-wsl-1.104.7', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'DEBUG': 'release', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/tsosh', 'VSCODE_RECONNECTION_GRACE_TIME': '10800000', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-83f35318-4ab5-433f-a23f-d88327303262.sock', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'cat', 'COPILOT_OTEL_FILE_EXPORTER_PATH': '/dev/null', 'LC_CTYPE': 'C.UTF-8', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': '', 'WSL_DISTRO_NAME': 'Ubuntu-24.04', 'WAYLAND_DISPLAY': 'wayland-0', 'VSCODE_L10N_BUNDLE_LOCATION': 'vscode-local:/c%3A/Users/tsosh/.vscode/extensions/ms-ceintl.vscode-language-pack-ja-1.131.2026090407/translations/extensions/vscode.json-language-features.i18n.json', 'CODEX_PERMISSION_PROFILE': ':workspace', 'CODEX_TOOL_CALL_ID': 'exec-f0d1e517-e048-4a01-b28a-005cb084c878', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'tsosh', 'NAME': 'soshipc', 'WSL_INTEROP': '/run/WSL/6890_interop', 'VSCODE_HANDLES_SIGPIPE': 'true', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS': '1', 'RUST_LOG': 'warn', 'TERM': 'xterm-256color', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/tsosh/.local/bin:/home/tsosh/.codex/tmp/arg0-linux/codex-arg0kGNQqc:/home/tsosh/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/bin/remote-cli:/home/tsosh/.local/bin:/home/tsosh/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/MATLAB/R2026a/bin:/mnt/c/Program Files/usbipd-win/:/mnt/c/msys64/ucrt64/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/WSL/:/mnt/c/Users/tsosh/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/tsosh/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/tsosh/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/tsosh/Downloads/Microsoft VS Code/bin:/mnt/c/Users/tsosh/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/tsosh/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/tsosh/AppData/Local/Unity/bin:/mnt/c/Users/tsosh/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim:/snap/bin:/home/tsosh/.dotnet/tools:/home/tsosh/.vscode-server/extensions/openai.chatgpt-26.1120.50957-linux-x64/bin/linux-x86_64', 'CODEX_VERSION': '0.171.0-alpha.13.2', 'CODEX_SESSION_ID': '01a21f7f-2af8-7b02-9258-4154de6096cc', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'CODEX_SANDBOX_NETWORK_DISABLED': '1', 'LANG': 'ja_JP.UTF-8', 'DOTNET_BUNDLE_EXTRACT_BASE_DIR': '/home/tsosh/.cache/dotnet_bundle_extract', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'GH_PAGER': 'cat', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ELECTRON_RUN_AS_NODE': '1', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CODEX_THREAD_ID': '01a21f7f-2af8-7b02-9258-4154de6096cc', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'PWD': '/home/tsosh/auto_ws/build/robot_hardware', 'LC_ALL': 'C.UTF-8', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'COPILOT_CLI_ENABLED_FEATURE_FLAGS': 'SHELL_SPAWN_BACKEND', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'WSLENV': 'VSCODE_WSL_EXT_LOCATION/up'}), 'shell': False}
+[0.098127] (-) TimerEvent: {}
+[0.198603] (-) TimerEvent: {}
+[0.299108] (-) TimerEvent: {}
+[0.365520] (robot_hardware) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.399359] (-) TimerEvent: {}
+[0.499944] (-) TimerEvent: {}
+[0.600496] (-) TimerEvent: {}
+[0.700974] (-) TimerEvent: {}
+[0.801421] (-) TimerEvent: {}
+[0.902084] (-) TimerEvent: {}
+[1.002570] (-) TimerEvent: {}
+[1.103007] (-) TimerEvent: {}
+[1.203451] (-) TimerEvent: {}
+[1.304021] (-) TimerEvent: {}
+[1.404676] (-) TimerEvent: {}
+[1.414236] (robot_hardware) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[1.504993] (-) TimerEvent: {}
+[1.605481] (-) TimerEvent: {}
+[1.706007] (-) TimerEvent: {}
+[1.806741] (-) TimerEvent: {}
+[1.907204] (-) TimerEvent: {}
+[2.007703] (-) TimerEvent: {}
+[2.108205] (-) TimerEvent: {}
+[2.208673] (-) TimerEvent: {}
+[2.309162] (-) TimerEvent: {}
+[2.326620] (robot_hardware) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[2.409384] (-) TimerEvent: {}
+[2.509879] (-) TimerEvent: {}
+[2.610454] (-) TimerEvent: {}
+[2.711040] (-) TimerEvent: {}
+[2.801188] (robot_hardware) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.812536] (-) TimerEvent: {}
+[2.821200] (robot_hardware) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.822230] (robot_hardware) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.823195] (robot_hardware) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.912794] (-) TimerEvent: {}
+[2.929349] (robot_hardware) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[3.013027] (-) TimerEvent: {}
+[3.113517] (-) TimerEvent: {}
+[3.213969] (-) TimerEvent: {}
+[3.307357] (robot_hardware) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.314376] (-) TimerEvent: {}
+[3.331466] (robot_hardware) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.332156] (robot_hardware) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.332677] (robot_hardware) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.341292] (robot_hardware) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[3.414677] (-) TimerEvent: {}
+[3.515171] (-) TimerEvent: {}
+[3.615693] (-) TimerEvent: {}
+[3.691510] (robot_hardware) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[3.716020] (-) TimerEvent: {}
+[3.816439] (-) TimerEvent: {}
+[3.848585] (robot_hardware) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[3.916688] (-) TimerEvent: {}
+[3.939194] (robot_hardware) StdoutLine: {'line': b'-- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[4.016988] (-) TimerEvent: {}
+[4.117506] (-) TimerEvent: {}
+[4.218099] (-) TimerEvent: {}
+[4.242391] (robot_hardware) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[4.277566] (robot_hardware) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[4.312302] (robot_hardware) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[4.318401] (-) TimerEvent: {}
+[4.351234] (robot_hardware) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.418683] (-) TimerEvent: {}
+[4.519175] (-) TimerEvent: {}
+[4.537988] (robot_hardware) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[4.547573] (robot_hardware) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 2.2.4 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)\n'}
+[4.619441] (-) TimerEvent: {}
+[4.720038] (-) TimerEvent: {}
+[4.820520] (-) TimerEvent: {}
+[4.870525] (robot_hardware) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[4.920785] (-) TimerEvent: {}
+[5.021357] (-) TimerEvent: {}
+[5.040795] (robot_hardware) StdoutLine: {'line': b'-- Found rclcpp_components: 28.1.22 (/opt/ros/jazzy/share/rclcpp_components/cmake)\n'}
+[5.121562] (-) TimerEvent: {}
+[5.143081] (robot_hardware) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[5.213704] (robot_hardware) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[5.221784] (-) TimerEvent: {}
+[5.322177] (-) TimerEvent: {}
+[5.422694] (-) TimerEvent: {}
+[5.523080] (-) TimerEvent: {}
+[5.623482] (-) TimerEvent: {}
+[5.723959] (-) TimerEvent: {}
+[5.824512] (-) TimerEvent: {}
+[5.925427] (-) TimerEvent: {}
+[6.026436] (-) TimerEvent: {}
+[6.127032] (-) TimerEvent: {}
+[6.227596] (-) TimerEvent: {}
+[6.328203] (-) TimerEvent: {}
+[6.428726] (-) TimerEvent: {}
+[6.529202] (-) TimerEvent: {}
+[6.629774] (-) TimerEvent: {}
+[6.636179] (robot_hardware) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[6.729979] (-) TimerEvent: {}
+[6.830467] (-) TimerEvent: {}
+[6.931006] (-) TimerEvent: {}
+[7.031684] (-) TimerEvent: {}
+[7.132186] (-) TimerEvent: {}
+[7.232789] (-) TimerEvent: {}
+[7.333297] (-) TimerEvent: {}
+[7.433940] (-) TimerEvent: {}
+[7.534527] (-) TimerEvent: {}
+[7.635116] (-) TimerEvent: {}
+[7.735712] (-) TimerEvent: {}
+[7.836224] (-) TimerEvent: {}
+[7.936801] (-) TimerEvent: {}
+[8.037270] (-) TimerEvent: {}
+[8.137800] (-) TimerEvent: {}
+[8.238230] (-) TimerEvent: {}
+[8.338799] (-) TimerEvent: {}
+[8.439262] (-) TimerEvent: {}
+[8.473662] (robot_hardware) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[8.540153] (-) TimerEvent: {}
+[8.640721] (-) TimerEvent: {}
+[8.741445] (-) TimerEvent: {}
+[8.842078] (-) TimerEvent: {}
+[8.942649] (-) TimerEvent: {}
+[9.043200] (-) TimerEvent: {}
+[9.126329] (robot_hardware) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[9.143537] (-) TimerEvent: {}
+[9.170864] (robot_hardware) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[9.243860] (-) TimerEvent: {}
+[9.344305] (-) TimerEvent: {}
+[9.444831] (-) TimerEvent: {}
+[9.493366] (robot_hardware) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[9.545111] (-) TimerEvent: {}
+[9.645562] (-) TimerEvent: {}
+[9.746215] (-) TimerEvent: {}
+[9.846765] (-) TimerEvent: {}
+[9.947317] (-) TimerEvent: {}
+[10.047731] (-) TimerEvent: {}
+[10.148262] (-) TimerEvent: {}
+[10.253480] (-) TimerEvent: {}
+[10.353975] (-) TimerEvent: {}
+[10.454484] (-) TimerEvent: {}
+[10.553676] (robot_hardware) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[10.554711] (-) TimerEvent: {}
+[10.655152] (-) TimerEvent: {}
+[10.717627] (robot_hardware) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[10.755408] (-) TimerEvent: {}
+[10.774221] (robot_hardware) StdoutLine: {'line': b'-- Configuring done (10.7s)\n'}
+[10.855687] (-) TimerEvent: {}
+[10.916618] (robot_hardware) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[10.951890] (robot_hardware) StdoutLine: {'line': b'-- Build files have been written to: /home/tsosh/auto_ws/build/robot_hardware\n'}
+[10.956000] (-) TimerEvent: {}
+[10.980599] (robot_hardware) CommandEnded: {'returncode': 0}
+[10.984336] (robot_hardware) JobProgress: {'identifier': 'robot_hardware', 'progress': 'build'}
+[10.984972] (robot_hardware) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/tsosh/auto_ws/build/robot_hardware', '--', '-j12', '-l12'], 'cwd': '/home/tsosh/auto_ws/build/robot_hardware', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/opt/ros/jazzy/lib', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/mnt/c/Users/tsosh/AppData/Local/Programs/Microsoft VS Code', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'CODEX_CI': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'tsosh', 'CODEX_INTERNAL_ORIGINATOR_OVERRIDE': 'codex_vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"ja","osLocale":"ja","resolvedLanguage":"ja","defaultMessagesFile":"/home/tsosh/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/tsosh/.vscode-server/data/clp/f8ca4e85f8cabc49bc63eda43d82eb99.ja/tcf.json","messagesFile":"/home/tsosh/.vscode-server/data/clp/f8ca4e85f8cabc49bc63eda43d82eb99.ja/f136060ef32c2c6653356b07b5382dad0b0c5dcee5423f996b0a01a657dfdc97/nls.messages.json","corruptMarkerFile":"/home/tsosh/.vscode-server/data/clp/f8ca4e85f8cabc49bc63eda43d82eb99.ja/corrupted.info"},"locale":"ja","availableLanguages":{"*":"ja"},"_languagePackId":"f8ca4e85f8cabc49bc63eda43d82eb99.ja","_languagePackSupport":true,"_translationsConfigFile":"/home/tsosh/.vscode-server/data/clp/f8ca4e85f8cabc49bc63eda43d82eb99.ja/tcf.json","_cacheRoot":"/home/tsosh/.vscode-server/data/clp/f8ca4e85f8cabc49bc63eda43d82eb99.ja","_resolvedLanguagePackCoreLocation":"/home/tsosh/.vscode-server/data/clp/f8ca4e85f8cabc49bc63eda43d82eb99.ja/f136060ef32c2c6653356b07b5382dad0b0c5dcee5423f996b0a01a657dfdc97","_corruptedFile":"/home/tsosh/.vscode-server/data/clp/f8ca4e85f8cabc49bc63eda43d82eb99.ja/corrupted.info"}', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'VSCODE_WSL_EXT_LOCATION': '/mnt/c/Users/tsosh/.vscode/extensions/ms-vscode-remote.remote-wsl-1.104.7', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'DEBUG': 'release', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/tsosh', 'VSCODE_RECONNECTION_GRACE_TIME': '10800000', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-83f35318-4ab5-433f-a23f-d88327303262.sock', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'cat', 'COPILOT_OTEL_FILE_EXPORTER_PATH': '/dev/null', 'LC_CTYPE': 'C.UTF-8', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': '', 'WSL_DISTRO_NAME': 'Ubuntu-24.04', 'WAYLAND_DISPLAY': 'wayland-0', 'VSCODE_L10N_BUNDLE_LOCATION': 'vscode-local:/c%3A/Users/tsosh/.vscode/extensions/ms-ceintl.vscode-language-pack-ja-1.131.2026090407/translations/extensions/vscode.json-language-features.i18n.json', 'CODEX_PERMISSION_PROFILE': ':workspace', 'CODEX_TOOL_CALL_ID': 'exec-f0d1e517-e048-4a01-b28a-005cb084c878', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'tsosh', 'NAME': 'soshipc', 'WSL_INTEROP': '/run/WSL/6890_interop', 'VSCODE_HANDLES_SIGPIPE': 'true', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS': '1', 'RUST_LOG': 'warn', 'TERM': 'xterm-256color', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/tsosh/.local/bin:/home/tsosh/.codex/tmp/arg0-linux/codex-arg0kGNQqc:/home/tsosh/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/bin/remote-cli:/home/tsosh/.local/bin:/home/tsosh/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/MATLAB/R2026a/bin:/mnt/c/Program Files/usbipd-win/:/mnt/c/msys64/ucrt64/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/WSL/:/mnt/c/Users/tsosh/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/tsosh/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/tsosh/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/tsosh/Downloads/Microsoft VS Code/bin:/mnt/c/Users/tsosh/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/tsosh/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/tsosh/AppData/Local/Unity/bin:/mnt/c/Users/tsosh/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim:/snap/bin:/home/tsosh/.dotnet/tools:/home/tsosh/.vscode-server/extensions/openai.chatgpt-26.1120.50957-linux-x64/bin/linux-x86_64', 'CODEX_VERSION': '0.171.0-alpha.13.2', 'CODEX_SESSION_ID': '01a21f7f-2af8-7b02-9258-4154de6096cc', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'CODEX_SANDBOX_NETWORK_DISABLED': '1', 'LANG': 'ja_JP.UTF-8', 'DOTNET_BUNDLE_EXTRACT_BASE_DIR': '/home/tsosh/.cache/dotnet_bundle_extract', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'GH_PAGER': 'cat', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ELECTRON_RUN_AS_NODE': '1', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CODEX_THREAD_ID': '01a21f7f-2af8-7b02-9258-4154de6096cc', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'PWD': '/home/tsosh/auto_ws/build/robot_hardware', 'LC_ALL': 'C.UTF-8', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'COPILOT_CLI_ENABLED_FEATURE_FLAGS': 'SHELL_SPAWN_BACKEND', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'WSLENV': 'VSCODE_WSL_EXT_LOCATION/up'}), 'shell': False}
+[11.056353] (-) TimerEvent: {}
+[11.092765] (robot_hardware) StdoutLine: {'line': b'[  5%] Generating Rust code for ROS interfaces\n'}
+[11.093494] (robot_hardware) StdoutLine: {'line': b'[  5%] Generating type hashes for ROS interfaces\n'}
+[11.096947] (robot_hardware) StdoutLine: {'line': b'[  7%] Building CXX object CMakeFiles/canable_node.dir/rclcpp_components/node_main_canable_node.cpp.o\n'}
+[11.114410] (robot_hardware) StdoutLine: {'line': b'[  7%] Built target ament_cmake_python_symlink_robot_hardware\n'}
+[11.156651] (-) TimerEvent: {}
+[11.257140] (-) TimerEvent: {}
+[11.357591] (-) TimerEvent: {}
+[11.458032] (-) TimerEvent: {}
+[11.558620] (-) TimerEvent: {}
+[11.630893] (robot_hardware) StdoutLine: {'line': b'[  7%] Built target robot_hardware__rosidl_generator_type_description\n'}
+[11.658886] (-) TimerEvent: {}
+[11.673541] (robot_hardware) StdoutLine: {'line': b'[ 10%] Generating C code for ROS interfaces\n'}
+[11.685344] (robot_hardware) StdoutLine: {'line': b'[ 10%] Built target robot_hardware__rs\n'}
+[11.710803] (robot_hardware) StdoutLine: {'line': b'[ 12%] Generating C++ code for ROS interfaces\n'}
+[11.745788] (robot_hardware) StdoutLine: {'line': b'running egg_info\n'}
+[11.748353] (robot_hardware) StdoutLine: {'line': b'creating robot_hardware.egg-info\n'}
+[11.759125] (-) TimerEvent: {}
+[11.800361] (robot_hardware) StdoutLine: {'line': b'writing robot_hardware.egg-info/PKG-INFO\n'}
+[11.801279] (robot_hardware) StdoutLine: {'line': b'writing dependency_links to robot_hardware.egg-info/dependency_links.txt\n'}
+[11.802168] (robot_hardware) StdoutLine: {'line': b'writing top-level names to robot_hardware.egg-info/top_level.txt\n'}
+[11.802578] (robot_hardware) StdoutLine: {'line': b"writing manifest file 'robot_hardware.egg-info/SOURCES.txt'\n"}
+[11.859389] (-) TimerEvent: {}
+[11.959889] (-) TimerEvent: {}
+[11.960854] (robot_hardware) StdoutLine: {'line': b"reading manifest file 'robot_hardware.egg-info/SOURCES.txt'\n"}
+[11.962501] (robot_hardware) StdoutLine: {'line': b"writing manifest file 'robot_hardware.egg-info/SOURCES.txt'\n"}
+[12.040357] (robot_hardware) StdoutLine: {'line': b'[ 12%] Built target ament_cmake_python_build_robot_hardware_egg\n'}
+[12.060142] (-) TimerEvent: {}
+[12.160632] (-) TimerEvent: {}
+[12.261130] (-) TimerEvent: {}
+[12.323455] (robot_hardware) StdoutLine: {'line': b'[ 12%] Built target robot_hardware__cpp\n'}
+[12.353135] (robot_hardware) StdoutLine: {'line': b'[ 15%] Building C object CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/can_frame__description.c.o\n'}
+[12.358884] (robot_hardware) StdoutLine: {'line': b'[ 17%] Building C object CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/can_frame__type_support.c.o\n'}
+[12.359915] (robot_hardware) StdoutLine: {'line': b'[ 20%] Building C object CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/can_frame__functions.c.o\n'}
+[12.361296] (-) TimerEvent: {}
+[12.461738] (-) TimerEvent: {}
+[12.481731] (robot_hardware) StdoutLine: {'line': b'[ 23%] Linking C shared library librobot_hardware__rosidl_generator_c.so\n'}
+[12.562046] (-) TimerEvent: {}
+[12.662783] (-) TimerEvent: {}
+[12.725921] (robot_hardware) StdoutLine: {'line': b'[ 23%] Built target robot_hardware__rosidl_generator_c\n'}
+[12.752786] (robot_hardware) StdoutLine: {'line': b'[ 25%] Generating C++ introspection for ROS interfaces\n'}
+[12.754360] (robot_hardware) StdoutLine: {'line': b'[ 33%] Generating C type support for eProsima Fast-RTPS\n'}
+[12.754901] (robot_hardware) StdoutLine: {'line': b'[ 33%] Generating C introspection for ROS interfaces\n'}
+[12.755090] (robot_hardware) StdoutLine: {'line': b'[ 33%] Generating C++ type support for eProsima Fast-RTPS\n'}
+[12.755245] (robot_hardware) StdoutLine: {'line': b'[ 35%] Generating C type support dispatch for ROS interfaces\n'}
+[12.758907] (robot_hardware) StdoutLine: {'line': b'[ 38%] Generating C++ type support dispatch for ROS interfaces\n'}
+[12.766404] (-) TimerEvent: {}
+[12.866944] (-) TimerEvent: {}
+[12.967411] (-) TimerEvent: {}
+[13.067889] (-) TimerEvent: {}
+[13.168404] (-) TimerEvent: {}
+[13.268925] (-) TimerEvent: {}
+[13.369477] (-) TimerEvent: {}
+[13.419629] (robot_hardware) StdoutLine: {'line': b'[ 41%] Building CXX object CMakeFiles/robot_hardware__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_hardware/msg/can_frame__type_support.cpp.o\n'}
+[13.422824] (robot_hardware) StdoutLine: {'line': b'[ 43%] Building CXX object CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp.o\n'}
+[13.469756] (-) TimerEvent: {}
+[13.472334] (robot_hardware) StdoutLine: {'line': b'[ 46%] Building CXX object CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/can_frame__type_support.cpp.o\n'}
+[13.475830] (robot_hardware) StdoutLine: {'line': b'[ 48%] Building C object CMakeFiles/robot_hardware__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_hardware/msg/detail/can_frame__type_support.c.o\n'}
+[13.520036] (robot_hardware) StdoutLine: {'line': b'[ 51%] Building CXX object CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/can_frame__type_support.cpp.o\n'}
+[13.524353] (robot_hardware) StdoutLine: {'line': b'[ 53%] Building CXX object CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/can_frame__type_support_c.cpp.o\n'}
+[13.537037] (robot_hardware) StdoutLine: {'line': b'[ 56%] Linking CXX shared library librobot_hardware__rosidl_typesupport_c.so\n'}
+[13.570129] (-) TimerEvent: {}
+[13.585081] (robot_hardware) StdoutLine: {'line': b'[ 58%] Linking C shared library librobot_hardware__rosidl_typesupport_introspection_c.so\n'}
+[13.670394] (-) TimerEvent: {}
+[13.770927] (-) TimerEvent: {}
+[13.832523] (robot_hardware) StdoutLine: {'line': b'[ 58%] Built target robot_hardware__rosidl_typesupport_c\n'}
+[13.861189] (robot_hardware) StdoutLine: {'line': b'[ 58%] Built target robot_hardware__rosidl_typesupport_introspection_c\n'}
+[13.871173] (-) TimerEvent: {}
+[13.971727] (-) TimerEvent: {}
+[14.072311] (-) TimerEvent: {}
+[14.172913] (-) TimerEvent: {}
+[14.273714] (-) TimerEvent: {}
+[14.374460] (-) TimerEvent: {}
+[14.387326] (robot_hardware) StdoutLine: {'line': b'[ 61%] Linking CXX shared library librobot_hardware__rosidl_typesupport_cpp.so\n'}
+[14.472035] (robot_hardware) StdoutLine: {'line': b'[ 64%] Linking CXX shared library librobot_hardware__rosidl_typesupport_introspection_cpp.so\n'}
+[14.474699] (-) TimerEvent: {}
+[14.575281] (-) TimerEvent: {}
+[14.640313] (robot_hardware) StdoutLine: {'line': b'[ 64%] Built target robot_hardware__rosidl_typesupport_cpp\n'}
+[14.675577] (-) TimerEvent: {}
+[14.710315] (robot_hardware) StdoutLine: {'line': b'[ 66%] Building CXX object CMakeFiles/canable_component.dir/src/canable.cpp.o\n'}
+[14.775875] (-) TimerEvent: {}
+[14.856747] (robot_hardware) StdoutLine: {'line': b'[ 66%] Built target robot_hardware__rosidl_typesupport_introspection_cpp\n'}
+[14.876145] (-) TimerEvent: {}
+[14.976713] (-) TimerEvent: {}
+[15.039233] (robot_hardware) StdoutLine: {'line': b'[ 69%] Linking CXX shared library librobot_hardware__rosidl_typesupport_fastrtps_c.so\n'}
+[15.077025] (-) TimerEvent: {}
+[15.116445] (robot_hardware) StdoutLine: {'line': b'[ 71%] Linking CXX shared library librobot_hardware__rosidl_typesupport_fastrtps_cpp.so\n'}
+[15.177361] (-) TimerEvent: {}
+[15.273677] (robot_hardware) StdoutLine: {'line': b'[ 71%] Built target robot_hardware__rosidl_typesupport_fastrtps_c\n'}
+[15.277617] (-) TimerEvent: {}
+[15.378291] (-) TimerEvent: {}
+[15.433785] (robot_hardware) StdoutLine: {'line': b'[ 71%] Built target robot_hardware__rosidl_typesupport_fastrtps_cpp\n'}
+[15.479070] (robot_hardware) StdoutLine: {'line': b'[ 71%] Built target robot_hardware\n'}
+[15.479876] (-) TimerEvent: {}
+[15.531327] (robot_hardware) StdoutLine: {'line': b'[ 74%] Generating Python code for ROS interfaces\n'}
+[15.580157] (-) TimerEvent: {}
+[15.680727] (-) TimerEvent: {}
+[15.781265] (-) TimerEvent: {}
+[15.881928] (-) TimerEvent: {}
+[15.982527] (-) TimerEvent: {}
+[16.083116] (-) TimerEvent: {}
+[16.183708] (-) TimerEvent: {}
+[16.280821] (robot_hardware) StdoutLine: {'line': b'[ 74%] Built target robot_hardware__py\n'}
+[16.284025] (-) TimerEvent: {}
+[16.329266] (robot_hardware) StdoutLine: {'line': b'[ 76%] Building C object CMakeFiles/robot_hardware__rosidl_generator_py.dir/rosidl_generator_py/robot_hardware/msg/_can_frame_s.c.o\n'}
+[16.384307] (-) TimerEvent: {}
+[16.484835] (-) TimerEvent: {}
+[16.585404] (-) TimerEvent: {}
+[16.685948] (-) TimerEvent: {}
+[16.740546] (robot_hardware) StdoutLine: {'line': b'[ 79%] Linking C shared library librobot_hardware__rosidl_generator_py.so\n'}
+[16.786289] (-) TimerEvent: {}
+[16.886813] (-) TimerEvent: {}
+[16.975866] (robot_hardware) StdoutLine: {'line': b'[ 79%] Built target robot_hardware__rosidl_generator_py\n'}
+[16.987136] (-) TimerEvent: {}
+[17.027138] (robot_hardware) StdoutLine: {'line': b'[ 82%] Building C object CMakeFiles/robot_hardware_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastrtps_c.c.o\n'}
+[17.027670] (robot_hardware) StdoutLine: {'line': b'[ 84%] Building C object CMakeFiles/robot_hardware_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_introspection_c.c.o\n'}
+[17.028554] (robot_hardware) StdoutLine: {'line': b'[ 87%] Building C object CMakeFiles/robot_hardware_s__rosidl_typesupport_c.dir/rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_c.c.o\n'}
+[17.087441] (-) TimerEvent: {}
+[17.187997] (-) TimerEvent: {}
+[17.232801] (robot_hardware) StdoutLine: {'line': b'[ 89%] Linking C shared module rosidl_generator_py/robot_hardware/robot_hardware_s__rosidl_typesupport_introspection_c.so\n'}
+[17.255485] (robot_hardware) StdoutLine: {'line': b'[ 92%] Linking C shared module rosidl_generator_py/robot_hardware/robot_hardware_s__rosidl_typesupport_c.so\n'}
+[17.268742] (robot_hardware) StdoutLine: {'line': b'[ 94%] Linking C shared module rosidl_generator_py/robot_hardware/robot_hardware_s__rosidl_typesupport_fastrtps_c.so\n'}
+[17.288290] (-) TimerEvent: {}
+[17.388809] (-) TimerEvent: {}
+[17.466845] (robot_hardware) StdoutLine: {'line': b'[ 94%] Built target robot_hardware_s__rosidl_typesupport_introspection_c\n'}
+[17.479891] (robot_hardware) StdoutLine: {'line': b'[ 94%] Built target robot_hardware_s__rosidl_typesupport_c\n'}
+[17.489110] (-) TimerEvent: {}
+[17.489940] (robot_hardware) StdoutLine: {'line': b'[ 94%] Built target robot_hardware_s__rosidl_typesupport_fastrtps_c\n'}
+[17.589376] (-) TimerEvent: {}
+[17.689987] (-) TimerEvent: {}
+[17.790521] (-) TimerEvent: {}
+[17.891081] (-) TimerEvent: {}
+[17.991661] (-) TimerEvent: {}
+[18.092197] (-) TimerEvent: {}
+[18.192800] (-) TimerEvent: {}
+[18.293425] (-) TimerEvent: {}
+[18.393956] (-) TimerEvent: {}
+[18.494614] (-) TimerEvent: {}
+[18.595124] (-) TimerEvent: {}
+[18.695617] (-) TimerEvent: {}
+[18.796098] (-) TimerEvent: {}
+[18.896633] (-) TimerEvent: {}
+[18.997149] (-) TimerEvent: {}
+[19.097716] (-) TimerEvent: {}
+[19.198323] (-) TimerEvent: {}
+[19.298943] (-) TimerEvent: {}
+[19.399528] (-) TimerEvent: {}
+[19.500102] (-) TimerEvent: {}
+[19.600584] (-) TimerEvent: {}
+[19.701068] (-) TimerEvent: {}
+[19.801613] (-) TimerEvent: {}
+[19.902208] (-) TimerEvent: {}
+[20.002851] (-) TimerEvent: {}
+[20.103408] (-) TimerEvent: {}
+[20.204014] (-) TimerEvent: {}
+[20.304614] (-) TimerEvent: {}
+[20.323011] (robot_hardware) StdoutLine: {'line': b'[ 97%] Linking CXX executable canable_node\n'}
+[20.404850] (-) TimerEvent: {}
+[20.505355] (-) TimerEvent: {}
+[20.605965] (-) TimerEvent: {}
+[20.706524] (-) TimerEvent: {}
+[20.725667] (robot_hardware) StdoutLine: {'line': b'[ 97%] Built target canable_node\n'}
+[20.806780] (-) TimerEvent: {}
+[20.907316] (-) TimerEvent: {}
+[21.007872] (-) TimerEvent: {}
+[21.108358] (-) TimerEvent: {}
+[21.208864] (-) TimerEvent: {}
+[21.309460] (-) TimerEvent: {}
+[21.410030] (-) TimerEvent: {}
+[21.510656] (-) TimerEvent: {}
+[21.611339] (-) TimerEvent: {}
+[21.711891] (-) TimerEvent: {}
+[21.812414] (-) TimerEvent: {}
+[21.913011] (-) TimerEvent: {}
+[22.013544] (-) TimerEvent: {}
+[22.114188] (-) TimerEvent: {}
+[22.215061] (-) TimerEvent: {}
+[22.315747] (-) TimerEvent: {}
+[22.416307] (-) TimerEvent: {}
+[22.516783] (-) TimerEvent: {}
+[22.617211] (-) TimerEvent: {}
+[22.717812] (-) TimerEvent: {}
+[22.818461] (-) TimerEvent: {}
+[22.919052] (-) TimerEvent: {}
+[23.019662] (-) TimerEvent: {}
+[23.120109] (-) TimerEvent: {}
+[23.220644] (-) TimerEvent: {}
+[23.321168] (-) TimerEvent: {}
+[23.421796] (-) TimerEvent: {}
+[23.522460] (-) TimerEvent: {}
+[23.622998] (-) TimerEvent: {}
+[23.723541] (-) TimerEvent: {}
+[23.824136] (-) TimerEvent: {}
+[23.924771] (-) TimerEvent: {}
+[24.025395] (-) TimerEvent: {}
+[24.125949] (-) TimerEvent: {}
+[24.226496] (-) TimerEvent: {}
+[24.327068] (-) TimerEvent: {}
+[24.427652] (-) TimerEvent: {}
+[24.528150] (-) TimerEvent: {}
+[24.628791] (-) TimerEvent: {}
+[24.729325] (-) TimerEvent: {}
+[24.829839] (-) TimerEvent: {}
+[24.930523] (-) TimerEvent: {}
+[25.031029] (-) TimerEvent: {}
+[25.131549] (-) TimerEvent: {}
+[25.232125] (-) TimerEvent: {}
+[25.332662] (-) TimerEvent: {}
+[25.433163] (-) TimerEvent: {}
+[25.533657] (-) TimerEvent: {}
+[25.634111] (-) TimerEvent: {}
+[25.734759] (-) TimerEvent: {}
+[25.835482] (-) TimerEvent: {}
+[25.936036] (-) TimerEvent: {}
+[26.036550] (-) TimerEvent: {}
+[26.137064] (-) TimerEvent: {}
+[26.237645] (-) TimerEvent: {}
+[26.338497] (-) TimerEvent: {}
+[26.439127] (-) TimerEvent: {}
+[26.539682] (-) TimerEvent: {}
+[26.640353] (-) TimerEvent: {}
+[26.740934] (-) TimerEvent: {}
+[26.841518] (-) TimerEvent: {}
+[26.942103] (-) TimerEvent: {}
+[27.042758] (-) TimerEvent: {}
+[27.143274] (-) TimerEvent: {}
+[27.243872] (-) TimerEvent: {}
+[27.344449] (-) TimerEvent: {}
+[27.445240] (-) TimerEvent: {}
+[27.545822] (-) TimerEvent: {}
+[27.646426] (-) TimerEvent: {}
+[27.746882] (-) TimerEvent: {}
+[27.847400] (-) TimerEvent: {}
+[27.947972] (-) TimerEvent: {}
+[28.048425] (-) TimerEvent: {}
+[28.149040] (-) TimerEvent: {}
+[28.249505] (-) TimerEvent: {}
+[28.349942] (-) TimerEvent: {}
+[28.450582] (-) TimerEvent: {}
+[28.551132] (-) TimerEvent: {}
+[28.651648] (-) TimerEvent: {}
+[28.752139] (-) TimerEvent: {}
+[28.852626] (-) TimerEvent: {}
+[28.953091] (-) TimerEvent: {}
+[29.053537] (-) TimerEvent: {}
+[29.154031] (-) TimerEvent: {}
+[29.254601] (-) TimerEvent: {}
+[29.355206] (-) TimerEvent: {}
+[29.455808] (-) TimerEvent: {}
+[29.556758] (-) TimerEvent: {}
+[29.657225] (-) TimerEvent: {}
+[29.757726] (-) TimerEvent: {}
+[29.858221] (-) TimerEvent: {}
+[29.958867] (-) TimerEvent: {}
+[30.059328] (-) TimerEvent: {}
+[30.159875] (-) TimerEvent: {}
+[30.260583] (-) TimerEvent: {}
+[30.361128] (-) TimerEvent: {}
+[30.461643] (-) TimerEvent: {}
+[30.562126] (-) TimerEvent: {}
+[30.662748] (-) TimerEvent: {}
+[30.763246] (-) TimerEvent: {}
+[30.863731] (-) TimerEvent: {}
+[30.964228] (-) TimerEvent: {}
+[31.064711] (-) TimerEvent: {}
+[31.165253] (-) TimerEvent: {}
+[31.265725] (-) TimerEvent: {}
+[31.366203] (-) TimerEvent: {}
+[31.466750] (-) TimerEvent: {}
+[31.567185] (-) TimerEvent: {}
+[31.667668] (-) TimerEvent: {}
+[31.768122] (-) TimerEvent: {}
+[31.868547] (-) TimerEvent: {}
+[31.968942] (-) TimerEvent: {}
+[32.069464] (-) TimerEvent: {}
+[32.170054] (-) TimerEvent: {}
+[32.270617] (-) TimerEvent: {}
+[32.371131] (-) TimerEvent: {}
+[32.471667] (-) TimerEvent: {}
+[32.572281] (-) TimerEvent: {}
+[32.672852] (-) TimerEvent: {}
+[32.773365] (-) TimerEvent: {}
+[32.873918] (-) TimerEvent: {}
+[32.899406] (robot_hardware) StdoutLine: {'line': b'[100%] Linking CXX shared library libcanable_component.so\n'}
+[32.974202] (-) TimerEvent: {}
+[33.074693] (-) TimerEvent: {}
+[33.175180] (-) TimerEvent: {}
+[33.275893] (-) TimerEvent: {}
+[33.376501] (-) TimerEvent: {}
+[33.477089] (-) TimerEvent: {}
+[33.577803] (-) TimerEvent: {}
+[33.610025] (robot_hardware) StdoutLine: {'line': b'[100%] Built target canable_component\n'}
+[33.648840] (robot_hardware) CommandEnded: {'returncode': 0}
+[33.650733] (robot_hardware) JobProgress: {'identifier': 'robot_hardware', 'progress': 'install'}
+[33.669562] (robot_hardware) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/tsosh/auto_ws/build/robot_hardware'], 'cwd': '/home/tsosh/auto_ws/build/robot_hardware', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/opt/ros/jazzy/lib', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/mnt/c/Users/tsosh/AppData/Local/Programs/Microsoft VS Code', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'CODEX_CI': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'tsosh', 'CODEX_INTERNAL_ORIGINATOR_OVERRIDE': 'codex_vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"ja","osLocale":"ja","resolvedLanguage":"ja","defaultMessagesFile":"/home/tsosh/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/tsosh/.vscode-server/data/clp/f8ca4e85f8cabc49bc63eda43d82eb99.ja/tcf.json","messagesFile":"/home/tsosh/.vscode-server/data/clp/f8ca4e85f8cabc49bc63eda43d82eb99.ja/f136060ef32c2c6653356b07b5382dad0b0c5dcee5423f996b0a01a657dfdc97/nls.messages.json","corruptMarkerFile":"/home/tsosh/.vscode-server/data/clp/f8ca4e85f8cabc49bc63eda43d82eb99.ja/corrupted.info"},"locale":"ja","availableLanguages":{"*":"ja"},"_languagePackId":"f8ca4e85f8cabc49bc63eda43d82eb99.ja","_languagePackSupport":true,"_translationsConfigFile":"/home/tsosh/.vscode-server/data/clp/f8ca4e85f8cabc49bc63eda43d82eb99.ja/tcf.json","_cacheRoot":"/home/tsosh/.vscode-server/data/clp/f8ca4e85f8cabc49bc63eda43d82eb99.ja","_resolvedLanguagePackCoreLocation":"/home/tsosh/.vscode-server/data/clp/f8ca4e85f8cabc49bc63eda43d82eb99.ja/f136060ef32c2c6653356b07b5382dad0b0c5dcee5423f996b0a01a657dfdc97","_corruptedFile":"/home/tsosh/.vscode-server/data/clp/f8ca4e85f8cabc49bc63eda43d82eb99.ja/corrupted.info"}', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'VSCODE_WSL_EXT_LOCATION': '/mnt/c/Users/tsosh/.vscode/extensions/ms-vscode-remote.remote-wsl-1.104.7', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'DEBUG': 'release', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/tsosh', 'VSCODE_RECONNECTION_GRACE_TIME': '10800000', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-83f35318-4ab5-433f-a23f-d88327303262.sock', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'cat', 'COPILOT_OTEL_FILE_EXPORTER_PATH': '/dev/null', 'LC_CTYPE': 'C.UTF-8', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': '', 'WSL_DISTRO_NAME': 'Ubuntu-24.04', 'WAYLAND_DISPLAY': 'wayland-0', 'VSCODE_L10N_BUNDLE_LOCATION': 'vscode-local:/c%3A/Users/tsosh/.vscode/extensions/ms-ceintl.vscode-language-pack-ja-1.131.2026090407/translations/extensions/vscode.json-language-features.i18n.json', 'CODEX_PERMISSION_PROFILE': ':workspace', 'CODEX_TOOL_CALL_ID': 'exec-f0d1e517-e048-4a01-b28a-005cb084c878', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'tsosh', 'NAME': 'soshipc', 'WSL_INTEROP': '/run/WSL/6890_interop', 'VSCODE_HANDLES_SIGPIPE': 'true', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS': '1', 'RUST_LOG': 'warn', 'TERM': 'xterm-256color', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/tsosh/.local/bin:/home/tsosh/.codex/tmp/arg0-linux/codex-arg0kGNQqc:/home/tsosh/.vscode-server/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/bin/remote-cli:/home/tsosh/.local/bin:/home/tsosh/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/MATLAB/R2026a/bin:/mnt/c/Program Files/usbipd-win/:/mnt/c/msys64/ucrt64/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/WSL/:/mnt/c/Users/tsosh/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/tsosh/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/tsosh/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/tsosh/Downloads/Microsoft VS Code/bin:/mnt/c/Users/tsosh/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/tsosh/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/tsosh/AppData/Local/Unity/bin:/mnt/c/Users/tsosh/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim:/snap/bin:/home/tsosh/.dotnet/tools:/home/tsosh/.vscode-server/extensions/openai.chatgpt-26.1120.50957-linux-x64/bin/linux-x86_64', 'CODEX_VERSION': '0.171.0-alpha.13.2', 'CODEX_SESSION_ID': '01a21f7f-2af8-7b02-9258-4154de6096cc', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'CODEX_SANDBOX_NETWORK_DISABLED': '1', 'LANG': 'ja_JP.UTF-8', 'DOTNET_BUNDLE_EXTRACT_BASE_DIR': '/home/tsosh/.cache/dotnet_bundle_extract', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'GH_PAGER': 'cat', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'ELECTRON_RUN_AS_NODE': '1', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CODEX_THREAD_ID': '01a21f7f-2af8-7b02-9258-4154de6096cc', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'PWD': '/home/tsosh/auto_ws/build/robot_hardware', 'LC_ALL': 'C.UTF-8', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'COPILOT_CLI_ENABLED_FEATURE_FLAGS': 'SHELL_SPAWN_BACKEND', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'WSLENV': 'VSCODE_WSL_EXT_LOCATION/up'}), 'shell': False}
+[33.678044] (-) TimerEvent: {}
+[33.684626] (robot_hardware) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[33.685904] (robot_hardware) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[33.687389] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/ament_index/resource_index/rosidl_interfaces/robot_hardware\n'}
+[33.705425] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/msg/CanFrame.json\n'}
+[33.723919] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/can_frame.h\n'}
+[33.741755] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__functions.h\n'}
+[33.759445] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__struct.h\n'}
+[33.777189] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__type_support.h\n'}
+[33.778225] (-) TimerEvent: {}
+[33.795963] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/rosidl_generator_c__visibility_control.h\n'}
+[33.813780] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/environment/library_path.sh\n'}
+[33.831376] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/environment/library_path.dsv\n'}
+[33.850072] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__rosidl_typesupport_fastrtps_c.h\n'}
+[33.866767] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[33.878470] (-) TimerEvent: {}
+[33.886598] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/can_frame.hpp\n'}
+[33.904346] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__builder.hpp\n'}
+[33.922121] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__struct.hpp\n'}
+[33.939721] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__traits.hpp\n'}
+[33.956901] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__type_support.hpp\n'}
+[33.973858] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[33.978654] (-) TimerEvent: {}
+[34.026142] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[34.049470] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[34.066796] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__rosidl_typesupport_introspection_c.h\n'}
+[34.079170] (-) TimerEvent: {}
+[34.086193] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[34.104428] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/include/robot_hardware/robot_hardware/msg/detail/can_frame__rosidl_typesupport_introspection_cpp.hpp\n'}
+[34.122916] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/environment/pythonpath.sh\n'}
+[34.140784] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/environment/pythonpath.dsv\n'}
+[34.160278] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[34.178498] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[34.179387] (-) TimerEvent: {}
+[34.195709] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[34.214138] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[34.235832] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/__init__.py\n'}
+[34.252192] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_c.c\n'}
+[34.268529] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[34.279613] (-) TimerEvent: {}
+[34.285949] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[34.302168] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/msg/__init__.py\n'}
+[34.318788] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/msg/_can_frame.py\n'}
+[34.335658] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/msg/_can_frame_s.c\n'}
+[34.354984] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/robot_hardware_s__rosidl_typesupport_c.so\n'}
+[34.372445] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/robot_hardware_s__rosidl_typesupport_fastrtps_c.so\n'}
+[34.379770] (-) TimerEvent: {}
+[34.392740] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/robot_hardware_s__rosidl_typesupport_introspection_c.so\n'}
+[34.410986] (robot_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/robot_hardware_s__rosidl_typesupport_fastrtps_c.so\n'}
+[34.412117] (robot_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/robot_hardware_s__rosidl_typesupport_introspection_c.so\n'}
+[34.412300] (robot_hardware) StdoutLine: {'line': b'-- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/robot_hardware_s__rosidl_typesupport_c.so\n'}
+[34.447772] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/rust/Cargo.toml\n'}
+[34.465151] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/rust/build.rs\n'}
+[34.480014] (-) TimerEvent: {}
+[34.483986] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/rust/src/lib.rs\n'}
+[34.500596] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/rust/src/msg.rs\n'}
+[34.519065] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/rust/src/msg/rmw.rs\n'}
+[34.545746] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/msg/CanFrame.idl\n'}
+[34.569606] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/msg/CanFrame.msg\n'}
+[34.580425] (-) TimerEvent: {}
+[34.591863] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/lib/robot_hardware/canable_node\n'}
+[34.613651] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/lib/libcanable_component.so\n'}
+[34.639370] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/launch/hardware.launch.xml\n'}
+[34.660686] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/ament_index/resource_index/package_run_dependencies/robot_hardware\n'}
+[34.680840] (-) TimerEvent: {}
+[34.681926] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/ament_index/resource_index/parent_prefix_path/robot_hardware\n'}
+[34.733566] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/environment/ament_prefix_path.sh\n'}
+[34.756101] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/environment/ament_prefix_path.dsv\n'}
+[34.781219] (-) TimerEvent: {}
+[34.781991] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/environment/path.sh\n'}
+[34.801728] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/environment/path.dsv\n'}
+[34.823070] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/local_setup.bash\n'}
+[34.843033] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/local_setup.sh\n'}
+[34.859303] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/local_setup.zsh\n'}
+[34.877317] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/local_setup.dsv\n'}
+[34.881452] (-) TimerEvent: {}
+[34.894181] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/package.dsv\n'}
+[34.911582] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/ament_index/resource_index/packages/robot_hardware\n'}
+[34.930487] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/ament_index/resource_index/rclcpp_components/robot_hardware\n'}
+[34.949273] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/rosidl_cmake-extras.cmake\n'}
+[34.969062] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[34.981770] (-) TimerEvent: {}
+[34.988243] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[35.007562] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[35.024443] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[35.045481] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[35.061926] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[35.080049] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[35.082012] (-) TimerEvent: {}
+[35.096955] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/robot_hardwareConfig.cmake\n'}
+[35.146726] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/robot_hardwareConfig-version.cmake\n'}
+[35.167696] (robot_hardware) StdoutLine: {'line': b'-- Symlinking: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/package.xml\n'}
+[35.182271] (-) TimerEvent: {}
+[35.184417] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_generator_c.so\n'}
+[35.185338] (robot_hardware) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_generator_c.so" to ""\n'}
+[35.185615] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_typesupport_fastrtps_c.so\n'}
+[35.186495] (robot_hardware) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[35.187426] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_typesupport_fastrtps_cpp.so\n'}
+[35.187610] (robot_hardware) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[35.187699] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_typesupport_introspection_c.so\n'}
+[35.188181] (robot_hardware) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_typesupport_introspection_c.so" to ""\n'}
+[35.188429] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_typesupport_c.so\n'}
+[35.188927] (robot_hardware) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_typesupport_c.so" to ""\n'}
+[35.189172] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_typesupport_introspection_cpp.so\n'}
+[35.189689] (robot_hardware) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[35.190324] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_typesupport_cpp.so\n'}
+[35.190742] (robot_hardware) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_typesupport_cpp.so" to ""\n'}
+[35.272360] (robot_hardware) StdoutLine: {'line': b"Listing '/home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware'...\n"}
+[35.272873] (robot_hardware) StdoutLine: {'line': b"Compiling '/home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/__init__.py'...\n"}
+[35.273157] (robot_hardware) StdoutLine: {'line': b"Listing '/home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/msg'...\n"}
+[35.273302] (robot_hardware) StdoutLine: {'line': b"Compiling '/home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/msg/__init__.py'...\n"}
+[35.273429] (robot_hardware) StdoutLine: {'line': b"Compiling '/home/tsosh/auto_ws/install/robot_hardware/lib/python3.12/site-packages/robot_hardware/msg/_can_frame.py'...\n"}
+[35.282491] (-) TimerEvent: {}
+[35.283807] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_generator_py.so\n'}
+[35.284894] (robot_hardware) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/tsosh/auto_ws/install/robot_hardware/lib/librobot_hardware__rosidl_generator_py.so" to ""\n'}
+[35.286142] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/export_robot_hardware__rosidl_generator_cExport.cmake\n'}
+[35.287017] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/export_robot_hardware__rosidl_generator_cExport-noconfig.cmake\n'}
+[35.287634] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/export_robot_hardware__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[35.288006] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/export_robot_hardware__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[35.288344] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/export_robot_hardware__rosidl_generator_cppExport.cmake\n'}
+[35.289530] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/export_robot_hardware__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[35.289779] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/export_robot_hardware__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[35.290071] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/robot_hardware__rosidl_typesupport_introspection_cExport.cmake\n'}
+[35.290421] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/robot_hardware__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[35.290647] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/robot_hardware__rosidl_typesupport_cExport.cmake\n'}
+[35.290860] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/robot_hardware__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[35.291213] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/robot_hardware__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[35.291450] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/robot_hardware__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[35.291600] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/robot_hardware__rosidl_typesupport_cppExport.cmake\n'}
+[35.291728] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/robot_hardware__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[35.292325] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/export_robot_hardware__rosidl_generator_pyExport.cmake\n'}
+[35.292884] (robot_hardware) StdoutLine: {'line': b'-- Installing: /home/tsosh/auto_ws/install/robot_hardware/share/robot_hardware/cmake/export_robot_hardware__rosidl_generator_pyExport-noconfig.cmake\n'}
+[35.295944] (robot_hardware) CommandEnded: {'returncode': 0}
+[35.351380] (robot_hardware) JobEnded: {'identifier': 'robot_hardware', 'rc': 0}
+[35.353975] (-) EventReactorShutdown: {}

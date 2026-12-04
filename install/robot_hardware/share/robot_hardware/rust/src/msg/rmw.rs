@@ -1,0 +1,1 @@
+/home/tsosh/auto_ws/build/robot_hardware/rosidl_generator_rs/robot_hardware/rust/src/msg/rmw.rs

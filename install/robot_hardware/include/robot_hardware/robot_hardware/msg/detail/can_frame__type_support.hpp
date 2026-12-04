@@ -1,0 +1,1 @@
+/home/tsosh/auto_ws/build/robot_hardware/rosidl_generator_cpp/robot_hardware/msg/detail/can_frame__type_support.hpp

@@ -1,0 +1,51 @@
+[0.041s] Invoking command in '/home/tsosh/auto_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/tsosh/auto_ws/src/robot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tsosh/auto_ws/install/robot_description
+[0.078s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.731s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.238s] -- Configuring done (1.2s)
+[1.262s] -- Generating done (0.0s)
+[1.279s] -- Build files have been written to: /home/tsosh/auto_ws/build/robot_description
+[1.366s] Invoked command in '/home/tsosh/auto_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/tsosh/auto_ws/src/robot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tsosh/auto_ws/install/robot_description
+[1.370s] Invoking command in '/home/tsosh/auto_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_description -- -j12 -l12
+[1.490s] Invoked command in '/home/tsosh/auto_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/tsosh/auto_ws/build/robot_description -- -j12 -l12
+[1.514s] Invoking command in '/home/tsosh/auto_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_description
+[1.530s] -- Install configuration: ""
+[1.531s] -- Execute custom install script
+[1.532s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/urdf/robot.urdf.xacro
+[1.535s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/meshes/RoboMaster_M3508_P19_Brushless_DC_Gear_Motor_Non_Cable_1.dae
+[1.535s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/meshes/RoboMaster_M3508_P19_Brushless_DC_Gear_Motor_Non_Cable_1.stl
+[1.536s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/meshes/c_10_15_4_F_1.dae
+[1.537s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/meshes/c_10_15_4_F_1.stl
+[1.537s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/meshes/c_26_off_omuni_1.dae
+[1.538s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/meshes/c_26_off_omuni_1.stl
+[1.538s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/meshes/o26_3omuni_ziku01_01_1.dae
+[1.539s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/meshes/o26_3omuni_ziku01_01_1.stl
+[1.539s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/meshes/o26_keisokurinn_3d_01_02_1.dae
+[1.540s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/meshes/o26_keisokurinn_3d_01_02_1.stl
+[1.540s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/meshes/o26_keisokurinn_3d_02_01_1.dae
+[1.540s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/meshes/o26_keisokurinn_3d_02_01_1.stl
+[1.542s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/meshes/o26_omuni_01_01_1.dae
+[1.542s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/meshes/o26_omuni_01_01_1.stl
+[1.543s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/meshes/o26_omuni_01_01_1_2.dae
+[1.545s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/meshes/o26_omuni_01_01_1_2.stl
+[1.545s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/meshes/o26_omuni_01_01_1_2_core.stl
+[1.546s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/meshes/o26_omuni_01_01_1_3.dae
+[1.547s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/meshes/o26_omuni_01_01_1_3.stl
+[1.547s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/meshes/o26_omuni_01_01_1_3_core.stl
+[1.548s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/meshes/o26_omuni_01_01_1_core.stl
+[1.548s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/launch/description.launch.xml
+[1.549s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/ament_index/resource_index/package_run_dependencies/robot_description
+[1.550s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/ament_index/resource_index/parent_prefix_path/robot_description
+[1.550s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/environment/ament_prefix_path.sh
+[1.550s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/environment/ament_prefix_path.dsv
+[1.550s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/environment/path.sh
+[1.550s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/environment/path.dsv
+[1.551s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/local_setup.bash
+[1.551s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/local_setup.sh
+[1.551s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/local_setup.zsh
+[1.551s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/local_setup.dsv
+[1.551s] -- Symlinking: /home/tsosh/auto_ws/install/robot_description/share/robot_description/package.dsv
+[1.573s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/ament_index/resource_index/packages/robot_description
+[1.574s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/cmake/robot_descriptionConfig.cmake
+[1.574s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/cmake/robot_descriptionConfig-version.cmake
+[1.574s] -- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_description/share/robot_description/package.xml
+[1.578s] Invoked command in '/home/tsosh/auto_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/tsosh/auto_ws/build/robot_description

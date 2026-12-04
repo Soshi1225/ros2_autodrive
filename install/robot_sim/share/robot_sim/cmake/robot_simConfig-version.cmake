@@ -1,0 +1,1 @@
+/home/tsosh/auto_ws/build/robot_sim/ament_cmake_core/robot_simConfig-version.cmake

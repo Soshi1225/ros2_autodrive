@@ -1,0 +1,1 @@
+/home/tsosh/auto_ws/build/robot_hardware/rosidl_generator_c/robot_hardware/msg/eariel_yaw_pitch.h

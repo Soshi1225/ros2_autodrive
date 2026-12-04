@@ -1,0 +1,48 @@
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found ament_index_cpp: 1.8.4 (/opt/ros/jazzy/share/ament_index_cpp/cmake)
+-- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found nav_msgs: 5.3.8 (/opt/ros/jazzy/share/nav_msgs/cmake)
+-- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_cyclonedds_cpp: 2.2.4 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+-- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+-- Found rclcpp_components: 28.1.22 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+-- Found tf2_ros: 0.36.23 (/opt/ros/jazzy/share/tf2_ros/cmake)
+-- Found visualization_msgs: 5.3.8 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+-- Configuring done (1.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/tsosh/auto_ws/build/robot_navigation
+[ 14%] [32mBuilding CXX object CMakeFiles/map_display_node.dir/rclcpp_components/node_main_map_display_node.cpp.o[0m
+[ 42%] Built target csv_map_node
+[ 57%] [32mBuilding CXX object CMakeFiles/robot_navigation_components.dir/src/map_display.cpp.o[0m
+In file included from [01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:1[m[K:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/include/robot_navigation/map_display.hpp:29:70:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Krclcpp::Publisher<visualization_msgs::msg::MarkerArray_<std::allocator<void> > >::SharedPtr robot_navigation::MapDisplay::marker_publisher_[m[K’
+   29 | lisher<visualization_msgs::msg::MarkerArray>::SharedPtr [01;31m[Kmarker_publisher_[m[K;
+      |                                                         [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/include/robot_navigation/map_display.hpp:25:5:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Krclcpp::Publisher<visualization_msgs::msg::MarkerArray_<std::allocator<void> > >::SharedPtr robot_navigation::MapDisplay::marker_publisher_[m[K’
+   25 |     [01;36m[Kmarker_publisher_[m[K;
+      |     [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:[m[K In member function ‘[01m[Kvoid robot_navigation::MapDisplay::[01;32m[Kmap_callback[m[K(nav_msgs::msg::OccupancyGrid_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:46:25:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+   46 | void MapDisplay::publish[01;31m[K([m[Kconst CsvMap & map)
+      |                         [01;31m[K^[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:[m[K At global scope:
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:102:62:[m[K [01;31m[Kerror: [m[Kexpected constructor, destructor, or type conversion at end of input
+  102 | RCLCPP_COMPONENTS_REGISTER_NODE(robot_navigation::MapDisplay)
+      |                                                              [01;31m[K^[m[K
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:102:62:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+[01m[K/home/tsosh/auto_ws/src/robot_navigation/src/map_display.cpp:11:1:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+   11 | [01;36m[K{[m[K
+      | [01;36m[K^[m[K
+[ 71%] [32m[1mLinking CXX executable map_display_node[0m
+[ 71%] Built target map_display_node
+gmake[2]: *** [CMakeFiles/robot_navigation_components.dir/build.make:90: CMakeFiles/robot_navigation_components.dir/src/map_display.cpp.o] エラー 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/robot_navigation_components.dir/all] エラー 2
+gmake: *** [Makefile:146: all] エラー 2

@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/tsosh/auto_ws/build/robot_hardware/libcanable_component.so" "/home/tsosh/auto_ws/build/robot_hardware/libdevice_components.so" "TARGETS" "canable_component" "device_components" "LIBRARY_DESTINATION" "lib")

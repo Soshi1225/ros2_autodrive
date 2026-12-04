@@ -1,0 +1,26 @@
+[ 50%] Built target joy_to_twist_component
+[ 66%] Built target joy_to_twist
+[ 83%] Building CXX object CMakeFiles/velocity_selector.dir/src/velocity_selector.cpp.o
+[100%] Linking CXX executable velocity_selector
+[100%] Built target velocity_selector
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/lib/robot_controller/joy_to_twist
+-- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/lib/libjoy_to_twist_component.so
+-- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/lib/robot_controller/velocity_selector
+-- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/ament_index/resource_index/package_run_dependencies/robot_controller
+-- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/ament_index/resource_index/parent_prefix_path/robot_controller
+-- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/environment/path.sh
+-- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/environment/path.dsv
+-- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/local_setup.bash
+-- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/local_setup.sh
+-- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/local_setup.zsh
+-- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/local_setup.dsv
+-- Symlinking: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/package.dsv
+-- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/ament_index/resource_index/packages/robot_controller
+-- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/ament_index/resource_index/rclcpp_components/robot_controller
+-- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/cmake/robot_controllerConfig.cmake
+-- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/cmake/robot_controllerConfig-version.cmake
+-- Up-to-date symlink: /home/tsosh/auto_ws/install/robot_controller/share/robot_controller/package.xml

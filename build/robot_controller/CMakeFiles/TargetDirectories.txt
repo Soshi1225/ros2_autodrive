@@ -1,0 +1,12 @@
+/home/tsosh/auto_ws/build/robot_controller/CMakeFiles/uninstall.dir
+/home/tsosh/auto_ws/build/robot_controller/CMakeFiles/robot_controller_uninstall.dir
+/home/tsosh/auto_ws/build/robot_controller/CMakeFiles/joy_to_twist_component.dir
+/home/tsosh/auto_ws/build/robot_controller/CMakeFiles/joy_to_twist.dir
+/home/tsosh/auto_ws/build/robot_controller/CMakeFiles/velocity_selector.dir
+/home/tsosh/auto_ws/build/robot_controller/CMakeFiles/test.dir
+/home/tsosh/auto_ws/build/robot_controller/CMakeFiles/edit_cache.dir
+/home/tsosh/auto_ws/build/robot_controller/CMakeFiles/rebuild_cache.dir
+/home/tsosh/auto_ws/build/robot_controller/CMakeFiles/list_install_components.dir
+/home/tsosh/auto_ws/build/robot_controller/CMakeFiles/install.dir
+/home/tsosh/auto_ws/build/robot_controller/CMakeFiles/install/local.dir
+/home/tsosh/auto_ws/build/robot_controller/CMakeFiles/install/strip.dir

@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/tsosh/auto_ws/build/robot_navigation/librobot_navigation_components.so" "TARGETS" "robot_navigation_components" "ARCHIVE_DESTINATION" "lib" "LIBRARY_DESTINATION" "lib" "RUNTIME_DESTINATION" "bin")
