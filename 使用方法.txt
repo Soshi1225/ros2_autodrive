@@ -131,6 +131,12 @@ Oberon の受信
 ・/oberon/encoders は CAN ID = ベース ID + DIP × 16 の符号付きエンコーダー値です。
 ・/oberon/limit_switches はその次の CAN ID の状態バイトです。bit 0～3 がスイッチ 1～4 に対応します。
 
+コントローラーでの電源切り替えと車輪 RPM 指令
+・ros2 launch main hardware.launch.xml can_interface:=can0 jupiter_command_base_id:=<指令ベースID> jupiter_rpm_mode:=<速度制御モード番号> で、電源切り替えと RPM 変換を CAN 機器と同じコンテナに読み込みます。ID とモード番号は Jupiter ファームウェアの定義に合わせます。
+・/joy のボタン 0 を押すたびに電源指令を切り替えます。power_button パラメーターでボタン番号を変更できます。
+・電源 ON 指令後、/joint_states の対象3輪の velocity（rad/s）を RPM に変換し、Jupiter のモーター ID 1、2、3 に送信します。wheel_joints パラメーターはモーター ID 順のジョイント名です。既定値は機体 URDF のモーター名末尾 1、4、5 に対応する車輪の順です。
+・実測した車輪状態を別ノードが /joint_states に配信する構成では、起動引数 joint_states_topic で車輪速度指令用のトピックを指定してください。
+
 Raspberry Pi 5 でナビゲーションも動かす場合
 Raspberry Pi 5 では、共通のビルド手順の colcon コマンドを次のようにすると、並行コンパイルを2ジョブに抑え、Release ビルドで実行時の処理を最適化できます。
      CMAKE_BUILD_PARALLEL_LEVEL=2 colcon build --symlink-install --executor sequential --cmake-args -DCMAKE_BUILD_TYPE=Release
