@@ -1,6 +1,8 @@
 <?xml version="1.0"?>
 <launch>
   <arg name="can_interface" default="can0" />
+  <arg name="oberon_base_id" default="272" />
+  <arg name="oberon_dip" default="0" />
   <arg name="jupiter_dip" default="0" />
   <arg name="jupiter_command_base_id" default="-1" />
   <arg name="jupiter_motor_type_id" default="-1" />
@@ -29,6 +31,14 @@
       <param name="status_id" value="$(var jupiter_status_id)" type="int" />
       <param name="pid_id" value="$(var jupiter_pid_id)" type="int" />
       <param name="feedback_base_id" value="$(var jupiter_feedback_base_id)" type="int" />
+    </composable_node>
+    <composable_node pkg="robot_hardware" plugin="robot_hardware::PowerBoard" name="power_board">
+      <extra_arg name="use_intra_process_comms" value="true" />
+    </composable_node>
+    <composable_node pkg="robot_hardware" plugin="robot_hardware::Oberon" name="oberon">
+      <extra_arg name="use_intra_process_comms" value="true" />
+      <param name="base_id" value="$(var oberon_base_id)" type="int" />
+      <param name="dip" value="$(var oberon_dip)" type="int" />
     </composable_node>
   </node_container>
 </launch>

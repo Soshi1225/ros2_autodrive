@@ -99,8 +99,8 @@ ROS 2 側の起動と受信
 はしもと かずさ「CANable 2.0で高速can通信 with ROS 2」
 https://qiita.com/kzs321kzs/items/463f1b1ce21877e8b4b6
 
-実機用 Eariel と Jupiter
-hardware.launch.xml を起動すると、CANable、Eariel、Jupiter が1つのコンテナで動作し、コンテナ内で CAN メッセージを受け渡します。CAN インターフェースが見つからない間は1秒ごとに再確認します。同じ CAN バスで使う場合は、すべての機器のビットレートを揃えてください。添付の Jupiter コードは 1 Mbps です。
+実機用 CAN 機器
+hardware.launch.xml を起動すると、CANable、Eariel、Jupiter、PowerBoard、Oberon が1つのコンテナで動作し、コンテナ内で CAN メッセージを受け渡します。CAN インターフェースが見つからない間は1秒ごとに再確認します。同じ CAN バスで使う場合は、すべての機器のビットレートを揃えてください。添付の Jupiter コードは 1 Mbps です。
 
 Eariel の受信
 ・/eariel/position は CAN 0x103 の符号付き整数 X、Y です。
@@ -121,6 +121,15 @@ jupiter_pid_id は 1536 (0x600)、jupiter_feedback_base_id は 1792 (0x700) が�
 ・jupiter_motor_type_id は ID_CMD_MOTOR_TYPE
 ・jupiter_status_id は ID_FB_STATUS（DIP 加算なし）
 既定値 -1 の機能は無効です。各 ID の設定後、指令元のノードから必要な周期で指令を発行してください。
+
+PowerBoard の受信と送信
+・/power_board/feedback は CAN 0x120 の電源状態バイトと電流値（mA）です。
+・/power_board/set_power に std_msgs/msg/Bool を発行すると、CAN 0x121 で電源指令を1回送信します。
+
+Oberon の受信
+・起動引数 oberon_base_id に Oberon.h の OBERON_BASE_ID を10進数で指定し、oberon_dip に基板の DIP 番号を指定します。既定値はそれぞれ -1（受信無効）と 0 です。
+・/oberon/encoders は CAN ID = ベース ID + DIP × 16 の符号付きエンコーダー値です。
+・/oberon/limit_switches はその次の CAN ID の状態バイトです。bit 0～3 がスイッチ 1～4 に対応します。
 
 Raspberry Pi 5 でナビゲーションも動かす場合
 Raspberry Pi 5 では、共通のビルド手順の colcon コマンドを次のようにすると、並行コンパイルを2ジョブに抑え、Release ビルドで実行時の処理を最適化できます。
