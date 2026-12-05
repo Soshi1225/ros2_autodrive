@@ -4,10 +4,10 @@
 
 #include <string.h>
 
-#include "robot_hardware/msg/detail/jupiter_command__type_support.h"
 #include "robot_hardware/msg/detail/jupiter_command__struct.h"
-#include "rosidl_typesupport_interface/macros.h"
 #include "robot_hardware/msg/detail/jupiter_command__functions.h"
+#include "rosidl_typesupport_interface/macros.h"
+#include "robot_hardware/msg/detail/jupiter_command__type_support.h"
 
 #ifdef __cplusplus
 extern "C"

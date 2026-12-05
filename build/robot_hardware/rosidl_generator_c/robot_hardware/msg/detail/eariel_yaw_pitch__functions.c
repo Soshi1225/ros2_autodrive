@@ -102,9 +102,6 @@ robot_hardware__msg__EarielYawPitch__Sequence__init(robot_hardware__msg__EarielY
   robot_hardware__msg__EarielYawPitch * data = NULL;
 
   if (size) {
-    if (size > SIZE_MAX / sizeof(robot_hardware__msg__EarielYawPitch)) {
-      return false;
-    }
     data = (robot_hardware__msg__EarielYawPitch *)allocator.zero_allocate(size, sizeof(robot_hardware__msg__EarielYawPitch), allocator.state);
     if (!data) {
       return false;
@@ -210,9 +207,6 @@ robot_hardware__msg__EarielYawPitch__Sequence__copy(
     return false;
   }
   if (output->capacity < input->size) {
-    if (input->size > SIZE_MAX / sizeof(robot_hardware__msg__EarielYawPitch)) {
-      return false;
-    }
     const size_t allocation_size =
       input->size * sizeof(robot_hardware__msg__EarielYawPitch);
     rcutils_allocator_t allocator = rcutils_get_default_allocator();

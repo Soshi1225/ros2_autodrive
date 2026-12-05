@@ -11,6 +11,10 @@ file(REMOVE_RECURSE
   "CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/jupiter_configuration__type_support_c.cpp.o.d"
   "CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/jupiter_feedback__type_support_c.cpp.o"
   "CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/jupiter_feedback__type_support_c.cpp.o.d"
+  "CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.cpp.o"
+  "CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.cpp.o.d"
+  "CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.cpp.o"
+  "CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.cpp.o.d"
   "librobot_hardware__rosidl_typesupport_fastrtps_c.pdb"
   "librobot_hardware__rosidl_typesupport_fastrtps_c.so"
   "rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/can_frame__rosidl_typesupport_fastrtps_c.h"
@@ -25,6 +29,10 @@ file(REMOVE_RECURSE
   "rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/jupiter_configuration__type_support_c.cpp"
   "rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/jupiter_feedback__rosidl_typesupport_fastrtps_c.h"
   "rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/jupiter_feedback__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.cpp"
+  "rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.cpp"
 )
 
 # Per-language clean rules from dependency scanning.

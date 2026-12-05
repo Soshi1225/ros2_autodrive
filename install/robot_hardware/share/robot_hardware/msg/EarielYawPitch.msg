@@ -1,1 +1,3 @@
-/home/tsosh/auto_ws/src/robot_hardware/CAN/msg/EarielYawPitch.msg
+# Raw firmware angular units from CAN ID 0x104.
+float32 yaw
+float32 pitch

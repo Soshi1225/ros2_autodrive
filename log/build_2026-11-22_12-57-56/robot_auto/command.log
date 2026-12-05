@@ -1,1 +1,0 @@
-Invoking command in '/home/tsosh/auto_ws/build/robot_auto': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/tsosh/auto_ws/src/robot_auto -DCMAKE_INSTALL_PREFIX=/home/tsosh/auto_ws/install/robot_auto

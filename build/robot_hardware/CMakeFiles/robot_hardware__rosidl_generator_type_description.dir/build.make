@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/tsosh/auto_ws/src/robot_hardware/CAN
+CMAKE_SOURCE_DIR = /home/robot6/ros2_autodrive/src/robot_hardware/CAN
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/tsosh/auto_ws/build/robot_hardware
+CMAKE_BINARY_DIR = /home/robot6/ros2_autodrive/build/robot_hardware
 
 # Utility rule file for robot_hardware__rosidl_generator_type_description.
 
@@ -72,6 +72,8 @@ CMakeFiles/robot_hardware__rosidl_generator_type_description: rosidl_generator_t
 CMakeFiles/robot_hardware__rosidl_generator_type_description: rosidl_generator_type_description/robot_hardware/msg/JupiterCommand.json
 CMakeFiles/robot_hardware__rosidl_generator_type_description: rosidl_generator_type_description/robot_hardware/msg/JupiterConfiguration.json
 CMakeFiles/robot_hardware__rosidl_generator_type_description: rosidl_generator_type_description/robot_hardware/msg/JupiterFeedback.json
+CMakeFiles/robot_hardware__rosidl_generator_type_description: rosidl_generator_type_description/robot_hardware/msg/OberonEncoders.json
+CMakeFiles/robot_hardware__rosidl_generator_type_description: rosidl_generator_type_description/robot_hardware/msg/PowerBoardFeedback.json
 
 rosidl_generator_type_description/robot_hardware/msg/CanFrame.json: /opt/ros/jazzy/lib/rosidl_generator_type_description/rosidl_generator_type_description
 rosidl_generator_type_description/robot_hardware/msg/CanFrame.json: /opt/ros/jazzy/lib/python3.12/site-packages/rosidl_generator_type_description/__init__.py
@@ -81,8 +83,10 @@ rosidl_generator_type_description/robot_hardware/msg/CanFrame.json: rosidl_adapt
 rosidl_generator_type_description/robot_hardware/msg/CanFrame.json: rosidl_adapter/robot_hardware/msg/JupiterCommand.idl
 rosidl_generator_type_description/robot_hardware/msg/CanFrame.json: rosidl_adapter/robot_hardware/msg/JupiterConfiguration.idl
 rosidl_generator_type_description/robot_hardware/msg/CanFrame.json: rosidl_adapter/robot_hardware/msg/JupiterFeedback.idl
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/tsosh/auto_ws/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating type hashes for ROS interfaces"
-	/usr/bin/python3 /opt/ros/jazzy/lib/rosidl_generator_type_description/rosidl_generator_type_description --generator-arguments-file /home/tsosh/auto_ws/build/robot_hardware/rosidl_generator_type_description__arguments.json
+rosidl_generator_type_description/robot_hardware/msg/CanFrame.json: rosidl_adapter/robot_hardware/msg/OberonEncoders.idl
+rosidl_generator_type_description/robot_hardware/msg/CanFrame.json: rosidl_adapter/robot_hardware/msg/PowerBoardFeedback.idl
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating type hashes for ROS interfaces"
+	/usr/bin/python3 /opt/ros/jazzy/lib/rosidl_generator_type_description/rosidl_generator_type_description --generator-arguments-file /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_generator_type_description__arguments.json
 
 rosidl_generator_type_description/robot_hardware/msg/EarielPosition.json: rosidl_generator_type_description/robot_hardware/msg/CanFrame.json
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_type_description/robot_hardware/msg/EarielPosition.json
@@ -99,6 +103,12 @@ rosidl_generator_type_description/robot_hardware/msg/JupiterConfiguration.json: 
 rosidl_generator_type_description/robot_hardware/msg/JupiterFeedback.json: rosidl_generator_type_description/robot_hardware/msg/CanFrame.json
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_type_description/robot_hardware/msg/JupiterFeedback.json
 
+rosidl_generator_type_description/robot_hardware/msg/OberonEncoders.json: rosidl_generator_type_description/robot_hardware/msg/CanFrame.json
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_type_description/robot_hardware/msg/OberonEncoders.json
+
+rosidl_generator_type_description/robot_hardware/msg/PowerBoardFeedback.json: rosidl_generator_type_description/robot_hardware/msg/CanFrame.json
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_type_description/robot_hardware/msg/PowerBoardFeedback.json
+
 robot_hardware__rosidl_generator_type_description: CMakeFiles/robot_hardware__rosidl_generator_type_description
 robot_hardware__rosidl_generator_type_description: rosidl_generator_type_description/robot_hardware/msg/CanFrame.json
 robot_hardware__rosidl_generator_type_description: rosidl_generator_type_description/robot_hardware/msg/EarielPosition.json
@@ -106,6 +116,8 @@ robot_hardware__rosidl_generator_type_description: rosidl_generator_type_descrip
 robot_hardware__rosidl_generator_type_description: rosidl_generator_type_description/robot_hardware/msg/JupiterCommand.json
 robot_hardware__rosidl_generator_type_description: rosidl_generator_type_description/robot_hardware/msg/JupiterConfiguration.json
 robot_hardware__rosidl_generator_type_description: rosidl_generator_type_description/robot_hardware/msg/JupiterFeedback.json
+robot_hardware__rosidl_generator_type_description: rosidl_generator_type_description/robot_hardware/msg/OberonEncoders.json
+robot_hardware__rosidl_generator_type_description: rosidl_generator_type_description/robot_hardware/msg/PowerBoardFeedback.json
 robot_hardware__rosidl_generator_type_description: CMakeFiles/robot_hardware__rosidl_generator_type_description.dir/build.make
 .PHONY : robot_hardware__rosidl_generator_type_description
 
@@ -118,6 +130,6 @@ CMakeFiles/robot_hardware__rosidl_generator_type_description.dir/clean:
 .PHONY : CMakeFiles/robot_hardware__rosidl_generator_type_description.dir/clean
 
 CMakeFiles/robot_hardware__rosidl_generator_type_description.dir/depend:
-	cd /home/tsosh/auto_ws/build/robot_hardware && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/tsosh/auto_ws/src/robot_hardware/CAN /home/tsosh/auto_ws/src/robot_hardware/CAN /home/tsosh/auto_ws/build/robot_hardware /home/tsosh/auto_ws/build/robot_hardware /home/tsosh/auto_ws/build/robot_hardware/CMakeFiles/robot_hardware__rosidl_generator_type_description.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/robot6/ros2_autodrive/build/robot_hardware && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/robot6/ros2_autodrive/src/robot_hardware/CAN /home/robot6/ros2_autodrive/src/robot_hardware/CAN /home/robot6/ros2_autodrive/build/robot_hardware /home/robot6/ros2_autodrive/build/robot_hardware /home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles/robot_hardware__rosidl_generator_type_description.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/robot_hardware__rosidl_generator_type_description.dir/depend
 

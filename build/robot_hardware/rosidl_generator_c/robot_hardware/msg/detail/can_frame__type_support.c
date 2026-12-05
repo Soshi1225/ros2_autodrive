@@ -4,9 +4,9 @@
 
 #include <string.h>
 
-#include "rosidl_typesupport_interface/macros.h"
-#include "robot_hardware/msg/detail/can_frame__functions.h"
 #include "robot_hardware/msg/detail/can_frame__type_support.h"
+#include "robot_hardware/msg/detail/can_frame__functions.h"
+#include "rosidl_typesupport_interface/macros.h"
 #include "robot_hardware/msg/detail/can_frame__struct.h"
 
 #ifdef __cplusplus

@@ -6,6 +6,8 @@ file(REMOVE_RECURSE
   "rosidl_generator_type_description/robot_hardware/msg/JupiterCommand.json"
   "rosidl_generator_type_description/robot_hardware/msg/JupiterConfiguration.json"
   "rosidl_generator_type_description/robot_hardware/msg/JupiterFeedback.json"
+  "rosidl_generator_type_description/robot_hardware/msg/OberonEncoders.json"
+  "rosidl_generator_type_description/robot_hardware/msg/PowerBoardFeedback.json"
 )
 
 # Per-language clean rules from dependency scanning.

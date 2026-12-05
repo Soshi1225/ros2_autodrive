@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/tsosh/auto_ws/build/robot_controller/rclcpp_components/node_main_joy_to_twist.cpp" "CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.o" "gcc" "CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.o.d"
+  "/home/robot6/ros2_autodrive/build/robot_controller/rclcpp_components/node_main_joy_to_twist.cpp" "CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.o" "gcc" "CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

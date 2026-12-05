@@ -76,7 +76,7 @@ cdr_deserialize(
   cdr >> ros_message.mode;
 
   return true;
-}  // NOLINT(readability/fn_size)
+}
 
 
 size_t

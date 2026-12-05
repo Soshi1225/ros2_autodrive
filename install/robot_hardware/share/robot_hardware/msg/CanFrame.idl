@@ -1,1 +1,27 @@
-/home/tsosh/auto_ws/build/robot_hardware/rosidl_adapter/robot_hardware/msg/CanFrame.idl
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from robot_hardware/msg/CanFrame.msg
+// generated code does not contain a copyright notice
+
+
+module robot_hardware {
+  module msg {
+    typedef uint8 uint8__8[8];
+    @verbatim (language="comment", text=
+      "Classic CAN arbitration identifier (11-bit standard or 29-bit extended).")
+    struct CanFrame {
+      uint32 id;
+
+      boolean is_extended;
+
+      boolean is_rtr;
+
+      @verbatim (language="comment", text=
+        "Payload length for a data frame, requested length for a remote frame.")
+      uint8 dlc;
+
+      @verbatim (language="comment", text=
+        "Only the first dlc bytes are used. Remote frames carry no payload.")
+      uint8__8 data;
+    };
+  };
+};

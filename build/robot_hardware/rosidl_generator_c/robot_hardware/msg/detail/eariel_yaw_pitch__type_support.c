@@ -4,10 +4,10 @@
 
 #include <string.h>
 
-#include "robot_hardware/msg/detail/eariel_yaw_pitch__struct.h"
+#include "robot_hardware/msg/detail/eariel_yaw_pitch__type_support.h"
 #include "robot_hardware/msg/detail/eariel_yaw_pitch__functions.h"
 #include "rosidl_typesupport_interface/macros.h"
-#include "robot_hardware/msg/detail/eariel_yaw_pitch__type_support.h"
+#include "robot_hardware/msg/detail/eariel_yaw_pitch__struct.h"
 
 #ifdef __cplusplus
 extern "C"

@@ -1,14 +1,16 @@
 {
   "package_name": "robot_hardware",
-  "output_dir": "/home/tsosh/auto_ws/build/robot_hardware/rosidl_generator_py/robot_hardware",
+  "output_dir": "/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_generator_py/robot_hardware",
   "template_dir": "/opt/ros/jazzy/share/rosidl_generator_py/cmake/../resource",
   "idl_tuples": [
-    "/home/tsosh/auto_ws/build/robot_hardware/rosidl_adapter/robot_hardware:msg/CanFrame.idl",
-    "/home/tsosh/auto_ws/build/robot_hardware/rosidl_adapter/robot_hardware:msg/EarielPosition.idl",
-    "/home/tsosh/auto_ws/build/robot_hardware/rosidl_adapter/robot_hardware:msg/EarielYawPitch.idl",
-    "/home/tsosh/auto_ws/build/robot_hardware/rosidl_adapter/robot_hardware:msg/JupiterCommand.idl",
-    "/home/tsosh/auto_ws/build/robot_hardware/rosidl_adapter/robot_hardware:msg/JupiterConfiguration.idl",
-    "/home/tsosh/auto_ws/build/robot_hardware/rosidl_adapter/robot_hardware:msg/JupiterFeedback.idl"
+    "/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_adapter/robot_hardware:msg/CanFrame.idl",
+    "/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_adapter/robot_hardware:msg/EarielPosition.idl",
+    "/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_adapter/robot_hardware:msg/EarielYawPitch.idl",
+    "/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_adapter/robot_hardware:msg/JupiterCommand.idl",
+    "/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_adapter/robot_hardware:msg/JupiterConfiguration.idl",
+    "/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_adapter/robot_hardware:msg/JupiterFeedback.idl",
+    "/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_adapter/robot_hardware:msg/OberonEncoders.idl",
+    "/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_adapter/robot_hardware:msg/PowerBoardFeedback.idl"
   ],
   "target_dependencies": [
     "/opt/ros/jazzy/share/rosidl_generator_py/cmake/../../../lib/rosidl_generator_py/rosidl_generator_py",
@@ -24,11 +26,13 @@
     "/opt/ros/jazzy/share/rosidl_generator_py/cmake/../resource/_msg.py.em",
     "/opt/ros/jazzy/share/rosidl_generator_py/cmake/../resource/_srv_pkg_typesupport_entry_point.c.em",
     "/opt/ros/jazzy/share/rosidl_generator_py/cmake/../resource/_srv.py.em",
-    "/home/tsosh/auto_ws/build/robot_hardware/rosidl_adapter/robot_hardware/msg/CanFrame.idl",
-    "/home/tsosh/auto_ws/build/robot_hardware/rosidl_adapter/robot_hardware/msg/EarielPosition.idl",
-    "/home/tsosh/auto_ws/build/robot_hardware/rosidl_adapter/robot_hardware/msg/EarielYawPitch.idl",
-    "/home/tsosh/auto_ws/build/robot_hardware/rosidl_adapter/robot_hardware/msg/JupiterCommand.idl",
-    "/home/tsosh/auto_ws/build/robot_hardware/rosidl_adapter/robot_hardware/msg/JupiterConfiguration.idl",
-    "/home/tsosh/auto_ws/build/robot_hardware/rosidl_adapter/robot_hardware/msg/JupiterFeedback.idl"
+    "/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_adapter/robot_hardware/msg/CanFrame.idl",
+    "/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_adapter/robot_hardware/msg/EarielPosition.idl",
+    "/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_adapter/robot_hardware/msg/EarielYawPitch.idl",
+    "/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_adapter/robot_hardware/msg/JupiterCommand.idl",
+    "/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_adapter/robot_hardware/msg/JupiterConfiguration.idl",
+    "/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_adapter/robot_hardware/msg/JupiterFeedback.idl",
+    "/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_adapter/robot_hardware/msg/OberonEncoders.idl",
+    "/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_adapter/robot_hardware/msg/PowerBoardFeedback.idl"
   ]
 }

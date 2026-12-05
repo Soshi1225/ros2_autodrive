@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/tsosh/auto_ws/src/robot_hardware/CAN
+CMAKE_SOURCE_DIR = /home/robot6/ros2_autodrive/src/robot_hardware/CAN
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/tsosh/auto_ws/build/robot_hardware
+CMAKE_BINARY_DIR = /home/robot6/ros2_autodrive/build/robot_hardware
 
 # Include any dependencies generated for this target.
 include CMakeFiles/device_components.dir/depend.make
@@ -70,43 +70,75 @@ include CMakeFiles/device_components.dir/progress.make
 include CMakeFiles/device_components.dir/flags.make
 
 CMakeFiles/device_components.dir/src/eariel.cpp.o: CMakeFiles/device_components.dir/flags.make
-CMakeFiles/device_components.dir/src/eariel.cpp.o: /home/tsosh/auto_ws/src/robot_hardware/CAN/src/eariel.cpp
+CMakeFiles/device_components.dir/src/eariel.cpp.o: /home/robot6/ros2_autodrive/src/robot_hardware/CAN/src/eariel.cpp
 CMakeFiles/device_components.dir/src/eariel.cpp.o: CMakeFiles/device_components.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tsosh/auto_ws/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/device_components.dir/src/eariel.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/device_components.dir/src/eariel.cpp.o -MF CMakeFiles/device_components.dir/src/eariel.cpp.o.d -o CMakeFiles/device_components.dir/src/eariel.cpp.o -c /home/tsosh/auto_ws/src/robot_hardware/CAN/src/eariel.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/device_components.dir/src/eariel.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/device_components.dir/src/eariel.cpp.o -MF CMakeFiles/device_components.dir/src/eariel.cpp.o.d -o CMakeFiles/device_components.dir/src/eariel.cpp.o -c /home/robot6/ros2_autodrive/src/robot_hardware/CAN/src/eariel.cpp
 
 CMakeFiles/device_components.dir/src/eariel.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/device_components.dir/src/eariel.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tsosh/auto_ws/src/robot_hardware/CAN/src/eariel.cpp > CMakeFiles/device_components.dir/src/eariel.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/robot6/ros2_autodrive/src/robot_hardware/CAN/src/eariel.cpp > CMakeFiles/device_components.dir/src/eariel.cpp.i
 
 CMakeFiles/device_components.dir/src/eariel.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/device_components.dir/src/eariel.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tsosh/auto_ws/src/robot_hardware/CAN/src/eariel.cpp -o CMakeFiles/device_components.dir/src/eariel.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/robot6/ros2_autodrive/src/robot_hardware/CAN/src/eariel.cpp -o CMakeFiles/device_components.dir/src/eariel.cpp.s
 
 CMakeFiles/device_components.dir/src/jupiter.cpp.o: CMakeFiles/device_components.dir/flags.make
-CMakeFiles/device_components.dir/src/jupiter.cpp.o: /home/tsosh/auto_ws/src/robot_hardware/CAN/src/jupiter.cpp
+CMakeFiles/device_components.dir/src/jupiter.cpp.o: /home/robot6/ros2_autodrive/src/robot_hardware/CAN/src/jupiter.cpp
 CMakeFiles/device_components.dir/src/jupiter.cpp.o: CMakeFiles/device_components.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tsosh/auto_ws/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/device_components.dir/src/jupiter.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/device_components.dir/src/jupiter.cpp.o -MF CMakeFiles/device_components.dir/src/jupiter.cpp.o.d -o CMakeFiles/device_components.dir/src/jupiter.cpp.o -c /home/tsosh/auto_ws/src/robot_hardware/CAN/src/jupiter.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/device_components.dir/src/jupiter.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/device_components.dir/src/jupiter.cpp.o -MF CMakeFiles/device_components.dir/src/jupiter.cpp.o.d -o CMakeFiles/device_components.dir/src/jupiter.cpp.o -c /home/robot6/ros2_autodrive/src/robot_hardware/CAN/src/jupiter.cpp
 
 CMakeFiles/device_components.dir/src/jupiter.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/device_components.dir/src/jupiter.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tsosh/auto_ws/src/robot_hardware/CAN/src/jupiter.cpp > CMakeFiles/device_components.dir/src/jupiter.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/robot6/ros2_autodrive/src/robot_hardware/CAN/src/jupiter.cpp > CMakeFiles/device_components.dir/src/jupiter.cpp.i
 
 CMakeFiles/device_components.dir/src/jupiter.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/device_components.dir/src/jupiter.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tsosh/auto_ws/src/robot_hardware/CAN/src/jupiter.cpp -o CMakeFiles/device_components.dir/src/jupiter.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/robot6/ros2_autodrive/src/robot_hardware/CAN/src/jupiter.cpp -o CMakeFiles/device_components.dir/src/jupiter.cpp.s
+
+CMakeFiles/device_components.dir/src/oberon.cpp.o: CMakeFiles/device_components.dir/flags.make
+CMakeFiles/device_components.dir/src/oberon.cpp.o: /home/robot6/ros2_autodrive/src/robot_hardware/CAN/src/oberon.cpp
+CMakeFiles/device_components.dir/src/oberon.cpp.o: CMakeFiles/device_components.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/device_components.dir/src/oberon.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/device_components.dir/src/oberon.cpp.o -MF CMakeFiles/device_components.dir/src/oberon.cpp.o.d -o CMakeFiles/device_components.dir/src/oberon.cpp.o -c /home/robot6/ros2_autodrive/src/robot_hardware/CAN/src/oberon.cpp
+
+CMakeFiles/device_components.dir/src/oberon.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/device_components.dir/src/oberon.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/robot6/ros2_autodrive/src/robot_hardware/CAN/src/oberon.cpp > CMakeFiles/device_components.dir/src/oberon.cpp.i
+
+CMakeFiles/device_components.dir/src/oberon.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/device_components.dir/src/oberon.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/robot6/ros2_autodrive/src/robot_hardware/CAN/src/oberon.cpp -o CMakeFiles/device_components.dir/src/oberon.cpp.s
+
+CMakeFiles/device_components.dir/src/power_board.cpp.o: CMakeFiles/device_components.dir/flags.make
+CMakeFiles/device_components.dir/src/power_board.cpp.o: /home/robot6/ros2_autodrive/src/robot_hardware/CAN/src/power_board.cpp
+CMakeFiles/device_components.dir/src/power_board.cpp.o: CMakeFiles/device_components.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/device_components.dir/src/power_board.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/device_components.dir/src/power_board.cpp.o -MF CMakeFiles/device_components.dir/src/power_board.cpp.o.d -o CMakeFiles/device_components.dir/src/power_board.cpp.o -c /home/robot6/ros2_autodrive/src/robot_hardware/CAN/src/power_board.cpp
+
+CMakeFiles/device_components.dir/src/power_board.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/device_components.dir/src/power_board.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/robot6/ros2_autodrive/src/robot_hardware/CAN/src/power_board.cpp > CMakeFiles/device_components.dir/src/power_board.cpp.i
+
+CMakeFiles/device_components.dir/src/power_board.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/device_components.dir/src/power_board.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/robot6/ros2_autodrive/src/robot_hardware/CAN/src/power_board.cpp -o CMakeFiles/device_components.dir/src/power_board.cpp.s
 
 # Object files for target device_components
 device_components_OBJECTS = \
 "CMakeFiles/device_components.dir/src/eariel.cpp.o" \
-"CMakeFiles/device_components.dir/src/jupiter.cpp.o"
+"CMakeFiles/device_components.dir/src/jupiter.cpp.o" \
+"CMakeFiles/device_components.dir/src/oberon.cpp.o" \
+"CMakeFiles/device_components.dir/src/power_board.cpp.o"
 
 # External object files for target device_components
 device_components_EXTERNAL_OBJECTS =
 
 libdevice_components.so: CMakeFiles/device_components.dir/src/eariel.cpp.o
 libdevice_components.so: CMakeFiles/device_components.dir/src/jupiter.cpp.o
+libdevice_components.so: CMakeFiles/device_components.dir/src/oberon.cpp.o
+libdevice_components.so: CMakeFiles/device_components.dir/src/power_board.cpp.o
 libdevice_components.so: CMakeFiles/device_components.dir/build.make
 libdevice_components.so: /opt/ros/jazzy/lib/libcomponent_manager.so
 libdevice_components.so: /opt/ros/jazzy/lib/libstd_msgs__rosidl_typesupport_fastrtps_c.so
@@ -148,7 +180,7 @@ libdevice_components.so: /opt/ros/jazzy/lib/libstatistics_msgs__rosidl_generator
 libdevice_components.so: /opt/ros/jazzy/lib/libtracetools.so
 libdevice_components.so: /opt/ros/jazzy/lib/librcl_logging_interface.so
 libdevice_components.so: /opt/ros/jazzy/lib/libclass_loader.so
-libdevice_components.so: /usr/lib/x86_64-linux-gnu/libconsole_bridge.so.1.0
+libdevice_components.so: /usr/lib/aarch64-linux-gnu/libconsole_bridge.so.1.0
 libdevice_components.so: /opt/ros/jazzy/lib/libcomposition_interfaces__rosidl_typesupport_fastrtps_c.so
 libdevice_components.so: /opt/ros/jazzy/lib/libcomposition_interfaces__rosidl_typesupport_introspection_c.so
 libdevice_components.so: /opt/ros/jazzy/lib/libcomposition_interfaces__rosidl_typesupport_fastrtps_cpp.so
@@ -181,7 +213,7 @@ libdevice_components.so: /opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesu
 libdevice_components.so: /opt/ros/jazzy/lib/librosidl_typesupport_fastrtps_cpp.so
 libdevice_components.so: /opt/ros/jazzy/lib/librmw.so
 libdevice_components.so: /opt/ros/jazzy/lib/librosidl_dynamic_typesupport.so
-libdevice_components.so: /opt/ros/jazzy/lib/libfastcdr.so.2.2.8
+libdevice_components.so: /opt/ros/jazzy/lib/libfastcdr.so.2.2.5
 libdevice_components.so: /opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_introspection_cpp.so
 libdevice_components.so: /opt/ros/jazzy/lib/librosidl_typesupport_introspection_cpp.so
 libdevice_components.so: /opt/ros/jazzy/lib/librosidl_typesupport_introspection_c.so
@@ -196,7 +228,7 @@ libdevice_components.so: /opt/ros/jazzy/lib/librcpputils.so
 libdevice_components.so: /opt/ros/jazzy/lib/librosidl_runtime_c.so
 libdevice_components.so: /opt/ros/jazzy/lib/librcutils.so
 libdevice_components.so: CMakeFiles/device_components.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/tsosh/auto_ws/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX shared library libdevice_components.so"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX shared library libdevice_components.so"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/device_components.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -208,6 +240,6 @@ CMakeFiles/device_components.dir/clean:
 .PHONY : CMakeFiles/device_components.dir/clean
 
 CMakeFiles/device_components.dir/depend:
-	cd /home/tsosh/auto_ws/build/robot_hardware && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/tsosh/auto_ws/src/robot_hardware/CAN /home/tsosh/auto_ws/src/robot_hardware/CAN /home/tsosh/auto_ws/build/robot_hardware /home/tsosh/auto_ws/build/robot_hardware /home/tsosh/auto_ws/build/robot_hardware/CMakeFiles/device_components.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/robot6/ros2_autodrive/build/robot_hardware && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/robot6/ros2_autodrive/src/robot_hardware/CAN /home/robot6/ros2_autodrive/src/robot_hardware/CAN /home/robot6/ros2_autodrive/build/robot_hardware /home/robot6/ros2_autodrive/build/robot_hardware /home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles/device_components.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/device_components.dir/depend
 

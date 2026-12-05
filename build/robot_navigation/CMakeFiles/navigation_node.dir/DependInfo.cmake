@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/tsosh/auto_ws/src/robot_navigation/src/navigation_node.cpp" "CMakeFiles/navigation_node.dir/src/navigation_node.cpp.o" "gcc" "CMakeFiles/navigation_node.dir/src/navigation_node.cpp.o.d"
+  "/home/robot6/ros2_autodrive/src/robot_navigation/src/navigation_node.cpp" "CMakeFiles/navigation_node.dir/src/navigation_node.cpp.o" "gcc" "CMakeFiles/navigation_node.dir/src/navigation_node.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

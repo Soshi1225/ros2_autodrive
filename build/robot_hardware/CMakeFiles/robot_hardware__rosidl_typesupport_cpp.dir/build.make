@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/tsosh/auto_ws/src/robot_hardware/CAN
+CMAKE_SOURCE_DIR = /home/robot6/ros2_autodrive/src/robot_hardware/CAN
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/tsosh/auto_ws/build/robot_hardware
+CMAKE_BINARY_DIR = /home/robot6/ros2_autodrive/build/robot_hardware
 
 # Include any dependencies generated for this target.
 include CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/depend.make
@@ -81,8 +81,10 @@ rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp: rosidl_ad
 rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp: rosidl_adapter/robot_hardware/msg/JupiterCommand.idl
 rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp: rosidl_adapter/robot_hardware/msg/JupiterConfiguration.idl
 rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp: rosidl_adapter/robot_hardware/msg/JupiterFeedback.idl
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/tsosh/auto_ws/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating C++ type support dispatch for ROS interfaces"
-	/usr/bin/python3 /opt/ros/jazzy/lib/rosidl_typesupport_cpp/rosidl_typesupport_cpp --generator-arguments-file /home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_cpp__arguments.json --typesupports rosidl_typesupport_fastrtps_cpp rosidl_typesupport_introspection_cpp
+rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp: rosidl_adapter/robot_hardware/msg/OberonEncoders.idl
+rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp: rosidl_adapter/robot_hardware/msg/PowerBoardFeedback.idl
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating C++ type support dispatch for ROS interfaces"
+	/usr/bin/python3 /opt/ros/jazzy/lib/rosidl_typesupport_cpp/rosidl_typesupport_cpp --generator-arguments-file /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp__arguments.json --typesupports rosidl_typesupport_fastrtps_cpp rosidl_typesupport_introspection_cpp
 
 rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp: rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp
@@ -99,89 +101,123 @@ rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cp
 rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp: rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp
 
+rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp: rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp
+
+rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp: rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp
+
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp.o: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/flags.make
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp.o: rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp.o: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tsosh/auto_ws/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp.o -MF CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp.o.d -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp.o -c /home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp.o -MF CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp.o.d -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp.o -c /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp
 
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp > CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp > CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp.i
 
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp.s
 
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp.o: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/flags.make
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp.o: rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp.o: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tsosh/auto_ws/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp.o -MF CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp.o.d -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp.o -c /home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp.o -MF CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp.o.d -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp.o -c /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp
 
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp > CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp > CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp.i
 
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_position__type_support.cpp.s
 
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp.o: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/flags.make
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp.o: rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp.o: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tsosh/auto_ws/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp.o -MF CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp.o.d -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp.o -c /home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp.o -MF CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp.o.d -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp.o -c /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp
 
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp > CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp > CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp.i
 
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp.s
 
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp.o: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/flags.make
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp.o: rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp.o: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tsosh/auto_ws/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp.o -MF CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp.o.d -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp.o -c /home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp.o -MF CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp.o.d -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp.o -c /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp
 
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp > CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp > CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp.i
 
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp.s
 
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp.o: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/flags.make
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp.o: rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp.o: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tsosh/auto_ws/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp.o -MF CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp.o.d -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp.o -c /home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp.o -MF CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp.o.d -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp.o -c /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp
 
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp > CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp > CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp.i
 
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp.s
 
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.o: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/flags.make
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.o: rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.o: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tsosh/auto_ws/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.o -MF CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.o.d -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.o -c /home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.o -MF CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.o.d -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.o -c /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp
 
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp > CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp > CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.i
 
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.s
+
+CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.o: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/flags.make
+CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.o: rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp
+CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.o: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.o -MF CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.o.d -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.o -c /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp
+
+CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp > CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.i
+
+CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.s
+
+CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.o: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/flags.make
+CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.o: rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp
+CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.o: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.o -MF CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.o.d -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.o -c /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp
+
+CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp > CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.i
+
+CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp -o CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.s
 
 # Object files for target robot_hardware__rosidl_typesupport_cpp
 robot_hardware__rosidl_typesupport_cpp_OBJECTS = \
@@ -190,7 +226,9 @@ robot_hardware__rosidl_typesupport_cpp_OBJECTS = \
 "CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/eariel_yaw_pitch__type_support.cpp.o" \
 "CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp.o" \
 "CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp.o" \
-"CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.o"
+"CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.o" \
+"CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.o" \
+"CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.o"
 
 # External object files for target robot_hardware__rosidl_typesupport_cpp
 robot_hardware__rosidl_typesupport_cpp_EXTERNAL_OBJECTS =
@@ -201,6 +239,8 @@ librobot_hardware__rosidl_typesupport_cpp.so: CMakeFiles/robot_hardware__rosidl_
 librobot_hardware__rosidl_typesupport_cpp.so: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp.o
 librobot_hardware__rosidl_typesupport_cpp.so: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp.o
 librobot_hardware__rosidl_typesupport_cpp.so: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.o
+librobot_hardware__rosidl_typesupport_cpp.so: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.o
+librobot_hardware__rosidl_typesupport_cpp.so: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.o
 librobot_hardware__rosidl_typesupport_cpp.so: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/build.make
 librobot_hardware__rosidl_typesupport_cpp.so: librobot_hardware__rosidl_generator_c.so
 librobot_hardware__rosidl_typesupport_cpp.so: /opt/ros/jazzy/lib/librosidl_typesupport_cpp.so
@@ -208,7 +248,7 @@ librobot_hardware__rosidl_typesupport_cpp.so: /opt/ros/jazzy/lib/librosidl_types
 librobot_hardware__rosidl_typesupport_cpp.so: /opt/ros/jazzy/lib/librosidl_runtime_c.so
 librobot_hardware__rosidl_typesupport_cpp.so: /opt/ros/jazzy/lib/librcutils.so
 librobot_hardware__rosidl_typesupport_cpp.so: CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/tsosh/auto_ws/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Linking CXX shared library librobot_hardware__rosidl_typesupport_cpp.so"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX shared library librobot_hardware__rosidl_typesupport_cpp.so"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -225,6 +265,8 @@ CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/depend: rosidl_typesupport
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/depend: rosidl_typesupport_cpp/robot_hardware/msg/jupiter_command__type_support.cpp
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/depend: rosidl_typesupport_cpp/robot_hardware/msg/jupiter_configuration__type_support.cpp
 CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/depend: rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp
-	cd /home/tsosh/auto_ws/build/robot_hardware && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/tsosh/auto_ws/src/robot_hardware/CAN /home/tsosh/auto_ws/src/robot_hardware/CAN /home/tsosh/auto_ws/build/robot_hardware /home/tsosh/auto_ws/build/robot_hardware /home/tsosh/auto_ws/build/robot_hardware/CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/DependInfo.cmake "--color=$(COLOR)"
+CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/depend: rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp
+CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/depend: rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp
+	cd /home/robot6/ros2_autodrive/build/robot_hardware && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/robot6/ros2_autodrive/src/robot_hardware/CAN /home/robot6/ros2_autodrive/src/robot_hardware/CAN /home/robot6/ros2_autodrive/build/robot_hardware /home/robot6/ros2_autodrive/build/robot_hardware /home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/depend
 

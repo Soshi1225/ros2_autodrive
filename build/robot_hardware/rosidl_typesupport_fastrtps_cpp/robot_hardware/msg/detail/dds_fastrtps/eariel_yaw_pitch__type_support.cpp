@@ -58,7 +58,7 @@ cdr_deserialize(
   cdr >> ros_message.pitch;
 
   return true;
-}  // NOLINT(readability/fn_size)
+}
 
 
 size_t

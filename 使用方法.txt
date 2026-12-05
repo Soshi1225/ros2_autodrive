@@ -77,11 +77,12 @@ Unity 側で /map、/map_markers、/plan、/scan、/tf、/tf_static、/robot_des
 実機用 CANable 2.0
 ・robot_hardware パッケージの robot_hardware::Canable コンポーネントが、Linux の SocketCAN と ROS 2 の間で Classic CAN フレームを送受信します。実機用 launch から起動します。シミュレーションは従来どおり robot_sim の launch で起動します。
 ・CANable 2.0 は Candlelight ファームウェアを使用し、USB 接続時に can0 などのネットワークインターフェースとして認識されるようにします。
-・ビットレートは接続先の機器に合わせて設定してください。以下は can0 を 1 Mbps で起動する例です。
+・udev ルールで CANable の接続時に CAN インターフェースを設定します。既定のインターフェースは can0、ビットレートは 1 Mbps です。接続先の機器と同じビットレートにしてください。設定には初回のみ管理者権限が必要です。
+     sudo install -m 644 src/robot_hardware/CAN/udev/99-canable.rules /etc/udev/rules.d/99-canable.rules
+     sudo udevadm control --reload-rules
+     sudo udevadm trigger --subsystem-match=net --action=add
      ip -details link show can0
-     sudo ip link set dev can0 down
-     sudo ip link set dev can0 type can bitrate 1000000
-     sudo ip link set dev can0 up
+  CANable を接続し直すと、udev が設定を適用します。別のインターフェース名やビットレートを使う場合は、udev ルールを編集してから再読み込みしてください。
 
 ROS 2 側の起動と受信
 共通のビルド手順でビルドし、source install/setup.bash を読み込んでから起動します。
@@ -100,7 +101,7 @@ ROS 2 側の起動と受信
 https://qiita.com/kzs321kzs/items/463f1b1ce21877e8b4b6
 
 実機用 CAN 機器
-hardware.launch.xml を起動すると、CANable、Eariel、Jupiter、PowerBoard、Oberon が1つのコンテナで動作し、コンテナ内で CAN メッセージを受け渡します。CAN インターフェースが見つからない間は1秒ごとに再確認します。同じ CAN バスで使う場合は、すべての機器のビットレートを揃えてください。添付の Jupiter コードは 1 Mbps です。
+udev が CAN インターフェースを設定した後、hardware.launch.xml は CANable、Eariel、Jupiter、PowerBoard、Oberon を1つのコンテナで起動し、コンテナ内で CAN メッセージを受け渡します。CAN インターフェースが見つからない間は1秒ごとに再確認します。同じ CAN バスで使う場合は、すべての機器のビットレートを揃えてください。添付の Jupiter コードは 1 Mbps です。
 
 Eariel の受信
 ・/eariel/position は CAN 0x103 の符号付き整数 X、Y です。

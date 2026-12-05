@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/tsosh/auto_ws/src/robot_hardware/robot_controller
+CMAKE_SOURCE_DIR = /home/robot6/ros2_autodrive/src/robot_hardware/robot_controller
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/tsosh/auto_ws/build/robot_controller
+CMAKE_BINARY_DIR = /home/robot6/ros2_autodrive/build/robot_controller
 
 # Utility rule file for robot_controller_uninstall.
 
@@ -67,7 +67,7 @@ include CMakeFiles/robot_controller_uninstall.dir/compiler_depend.make
 include CMakeFiles/robot_controller_uninstall.dir/progress.make
 
 CMakeFiles/robot_controller_uninstall:
-	/usr/bin/cmake -P /home/tsosh/auto_ws/build/robot_controller/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
+	/usr/bin/cmake -P /home/robot6/ros2_autodrive/build/robot_controller/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
 
 robot_controller_uninstall: CMakeFiles/robot_controller_uninstall
 robot_controller_uninstall: CMakeFiles/robot_controller_uninstall.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/robot_controller_uninstall.dir/clean:
 .PHONY : CMakeFiles/robot_controller_uninstall.dir/clean
 
 CMakeFiles/robot_controller_uninstall.dir/depend:
-	cd /home/tsosh/auto_ws/build/robot_controller && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/tsosh/auto_ws/src/robot_hardware/robot_controller /home/tsosh/auto_ws/src/robot_hardware/robot_controller /home/tsosh/auto_ws/build/robot_controller /home/tsosh/auto_ws/build/robot_controller /home/tsosh/auto_ws/build/robot_controller/CMakeFiles/robot_controller_uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/robot6/ros2_autodrive/build/robot_controller && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/robot6/ros2_autodrive/src/robot_hardware/robot_controller /home/robot6/ros2_autodrive/src/robot_hardware/robot_controller /home/robot6/ros2_autodrive/build/robot_controller /home/robot6/ros2_autodrive/build/robot_controller /home/robot6/ros2_autodrive/build/robot_controller/CMakeFiles/robot_controller_uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/robot_controller_uninstall.dir/depend
 

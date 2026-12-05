@@ -1,1 +1,36 @@
-/home/tsosh/auto_ws/build/robot_hardware/rosidl_generator_type_description/robot_hardware/msg/EarielYawPitch.json
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "robot_hardware/msg/EarielYawPitch",
+      "fields": [
+        {
+          "name": "yaw",
+          "type": {
+            "type_id": 10,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "pitch",
+          "type": {
+            "type_id": 10,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "robot_hardware/msg/EarielYawPitch",
+      "hash_string": "RIHS01_acd2d7726793395c70b7277594b12759106633049f6ec7494050cccddb869eac"
+    }
+  ]
+}

@@ -1,8 +1,8 @@
-# Install script for directory: /home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py
+# Install script for directory: /home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/tsosh/auto_ws/install/robot_hardware")
+  set(CMAKE_INSTALL_PREFIX "/home/robot6/ros2_autodrive/install/robot_hardware")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 

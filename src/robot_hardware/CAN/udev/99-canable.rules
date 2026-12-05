@@ -1,0 +1,4 @@
+ACTION=="add", SUBSYSTEM=="net", KERNEL=="can0", \
+  RUN+="/usr/sbin/ip link set dev %k down", \
+  RUN+="/usr/sbin/ip link set dev %k type can bitrate 1000000", \
+  RUN+="/usr/sbin/ip link set dev %k up"

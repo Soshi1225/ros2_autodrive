@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/tsosh/auto_ws/src/robot_hardware/CAN
+CMAKE_SOURCE_DIR = /home/robot6/ros2_autodrive/src/robot_hardware/CAN
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/tsosh/auto_ws/build/robot_hardware
+CMAKE_BINARY_DIR = /home/robot6/ros2_autodrive/build/robot_hardware
 
 # Utility rule file for robot_hardware__cpp.
 
@@ -96,6 +96,16 @@ CMakeFiles/robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/j
 CMakeFiles/robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/jupiter_feedback__struct.hpp
 CMakeFiles/robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/jupiter_feedback__traits.hpp
 CMakeFiles/robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/jupiter_feedback__type_support.hpp
+CMakeFiles/robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/oberon_encoders.hpp
+CMakeFiles/robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/oberon_encoders__builder.hpp
+CMakeFiles/robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/oberon_encoders__struct.hpp
+CMakeFiles/robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/oberon_encoders__traits.hpp
+CMakeFiles/robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.hpp
+CMakeFiles/robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/power_board_feedback.hpp
+CMakeFiles/robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/power_board_feedback__builder.hpp
+CMakeFiles/robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/power_board_feedback__struct.hpp
+CMakeFiles/robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/power_board_feedback__traits.hpp
+CMakeFiles/robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.hpp
 CMakeFiles/robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/rosidl_generator_cpp__visibility_control.hpp
 
 rosidl_generator_cpp/robot_hardware/msg/can_frame.hpp: /opt/ros/jazzy/lib/rosidl_generator_cpp/rosidl_generator_cpp
@@ -123,8 +133,10 @@ rosidl_generator_cpp/robot_hardware/msg/can_frame.hpp: rosidl_adapter/robot_hard
 rosidl_generator_cpp/robot_hardware/msg/can_frame.hpp: rosidl_adapter/robot_hardware/msg/JupiterCommand.idl
 rosidl_generator_cpp/robot_hardware/msg/can_frame.hpp: rosidl_adapter/robot_hardware/msg/JupiterConfiguration.idl
 rosidl_generator_cpp/robot_hardware/msg/can_frame.hpp: rosidl_adapter/robot_hardware/msg/JupiterFeedback.idl
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/tsosh/auto_ws/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating C++ code for ROS interfaces"
-	/usr/bin/python3 /opt/ros/jazzy/share/rosidl_generator_cpp/cmake/../../../lib/rosidl_generator_cpp/rosidl_generator_cpp --generator-arguments-file /home/tsosh/auto_ws/build/robot_hardware/rosidl_generator_cpp__arguments.json
+rosidl_generator_cpp/robot_hardware/msg/can_frame.hpp: rosidl_adapter/robot_hardware/msg/OberonEncoders.idl
+rosidl_generator_cpp/robot_hardware/msg/can_frame.hpp: rosidl_adapter/robot_hardware/msg/PowerBoardFeedback.idl
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating C++ code for ROS interfaces"
+	/usr/bin/python3 /opt/ros/jazzy/share/rosidl_generator_cpp/cmake/../../../lib/rosidl_generator_cpp/rosidl_generator_cpp --generator-arguments-file /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_generator_cpp__arguments.json
 
 rosidl_generator_cpp/robot_hardware/msg/detail/can_frame__builder.hpp: rosidl_generator_cpp/robot_hardware/msg/can_frame.hpp
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/robot_hardware/msg/detail/can_frame__builder.hpp
@@ -213,6 +225,36 @@ rosidl_generator_cpp/robot_hardware/msg/detail/jupiter_feedback__traits.hpp: ros
 rosidl_generator_cpp/robot_hardware/msg/detail/jupiter_feedback__type_support.hpp: rosidl_generator_cpp/robot_hardware/msg/can_frame.hpp
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/robot_hardware/msg/detail/jupiter_feedback__type_support.hpp
 
+rosidl_generator_cpp/robot_hardware/msg/oberon_encoders.hpp: rosidl_generator_cpp/robot_hardware/msg/can_frame.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/robot_hardware/msg/oberon_encoders.hpp
+
+rosidl_generator_cpp/robot_hardware/msg/detail/oberon_encoders__builder.hpp: rosidl_generator_cpp/robot_hardware/msg/can_frame.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/robot_hardware/msg/detail/oberon_encoders__builder.hpp
+
+rosidl_generator_cpp/robot_hardware/msg/detail/oberon_encoders__struct.hpp: rosidl_generator_cpp/robot_hardware/msg/can_frame.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/robot_hardware/msg/detail/oberon_encoders__struct.hpp
+
+rosidl_generator_cpp/robot_hardware/msg/detail/oberon_encoders__traits.hpp: rosidl_generator_cpp/robot_hardware/msg/can_frame.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/robot_hardware/msg/detail/oberon_encoders__traits.hpp
+
+rosidl_generator_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.hpp: rosidl_generator_cpp/robot_hardware/msg/can_frame.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.hpp
+
+rosidl_generator_cpp/robot_hardware/msg/power_board_feedback.hpp: rosidl_generator_cpp/robot_hardware/msg/can_frame.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/robot_hardware/msg/power_board_feedback.hpp
+
+rosidl_generator_cpp/robot_hardware/msg/detail/power_board_feedback__builder.hpp: rosidl_generator_cpp/robot_hardware/msg/can_frame.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/robot_hardware/msg/detail/power_board_feedback__builder.hpp
+
+rosidl_generator_cpp/robot_hardware/msg/detail/power_board_feedback__struct.hpp: rosidl_generator_cpp/robot_hardware/msg/can_frame.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/robot_hardware/msg/detail/power_board_feedback__struct.hpp
+
+rosidl_generator_cpp/robot_hardware/msg/detail/power_board_feedback__traits.hpp: rosidl_generator_cpp/robot_hardware/msg/can_frame.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/robot_hardware/msg/detail/power_board_feedback__traits.hpp
+
+rosidl_generator_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.hpp: rosidl_generator_cpp/robot_hardware/msg/can_frame.hpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.hpp
+
 rosidl_generator_cpp/robot_hardware/msg/rosidl_generator_cpp__visibility_control.hpp: rosidl_generator_cpp/robot_hardware/msg/can_frame.hpp
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_cpp/robot_hardware/msg/rosidl_generator_cpp__visibility_control.hpp
 
@@ -242,11 +284,21 @@ robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/jupiter_feed
 robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/jupiter_feedback__struct.hpp
 robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/jupiter_feedback__traits.hpp
 robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/jupiter_feedback__type_support.hpp
+robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/oberon_encoders__builder.hpp
+robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/oberon_encoders__struct.hpp
+robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/oberon_encoders__traits.hpp
+robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.hpp
+robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/power_board_feedback__builder.hpp
+robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/power_board_feedback__struct.hpp
+robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/power_board_feedback__traits.hpp
+robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.hpp
 robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/eariel_position.hpp
 robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/eariel_yaw_pitch.hpp
 robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/jupiter_command.hpp
 robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/jupiter_configuration.hpp
 robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/jupiter_feedback.hpp
+robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/oberon_encoders.hpp
+robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/power_board_feedback.hpp
 robot_hardware__cpp: rosidl_generator_cpp/robot_hardware/msg/rosidl_generator_cpp__visibility_control.hpp
 robot_hardware__cpp: CMakeFiles/robot_hardware__cpp.dir/build.make
 .PHONY : robot_hardware__cpp
@@ -260,6 +312,6 @@ CMakeFiles/robot_hardware__cpp.dir/clean:
 .PHONY : CMakeFiles/robot_hardware__cpp.dir/clean
 
 CMakeFiles/robot_hardware__cpp.dir/depend:
-	cd /home/tsosh/auto_ws/build/robot_hardware && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/tsosh/auto_ws/src/robot_hardware/CAN /home/tsosh/auto_ws/src/robot_hardware/CAN /home/tsosh/auto_ws/build/robot_hardware /home/tsosh/auto_ws/build/robot_hardware /home/tsosh/auto_ws/build/robot_hardware/CMakeFiles/robot_hardware__cpp.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/robot6/ros2_autodrive/build/robot_hardware && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/robot6/ros2_autodrive/src/robot_hardware/CAN /home/robot6/ros2_autodrive/src/robot_hardware/CAN /home/robot6/ros2_autodrive/build/robot_hardware /home/robot6/ros2_autodrive/build/robot_hardware /home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles/robot_hardware__cpp.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/robot_hardware__cpp.dir/depend
 

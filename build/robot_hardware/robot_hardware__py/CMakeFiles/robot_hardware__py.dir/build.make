@@ -53,35 +53,39 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/tsosh/auto_ws/src/robot_hardware/CAN
+CMAKE_SOURCE_DIR = /home/robot6/ros2_autodrive/src/robot_hardware/CAN
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/tsosh/auto_ws/build/robot_hardware
+CMAKE_BINARY_DIR = /home/robot6/ros2_autodrive/build/robot_hardware
 
 # Utility rule file for robot_hardware__py.
 
 # Include any custom commands dependencies for this target.
-include /home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/compiler_depend.make
+include /home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/compiler_depend.make
 
 # Include the progress variables for this target.
-include /home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/progress.make
+include /home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/progress.make
 
-/home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastrtps_c.c
-/home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_introspection_c.c
-/home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_c.c
-/home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_can_frame.py
-/home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_eariel_position.py
-/home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_eariel_yaw_pitch.py
-/home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_jupiter_command.py
-/home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_jupiter_configuration.py
-/home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_jupiter_feedback.py
-/home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/__init__.py
-/home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_can_frame_s.c
-/home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_eariel_position_s.c
-/home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_eariel_yaw_pitch_s.c
-/home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_jupiter_command_s.c
-/home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_jupiter_configuration_s.c
-/home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_jupiter_feedback_s.c
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastrtps_c.c
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_introspection_c.c
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_c.c
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_can_frame.py
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_eariel_position.py
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_eariel_yaw_pitch.py
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_jupiter_command.py
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_jupiter_configuration.py
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_jupiter_feedback.py
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_oberon_encoders.py
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_power_board_feedback.py
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/__init__.py
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_can_frame_s.c
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_eariel_position_s.c
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_eariel_yaw_pitch_s.c
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_jupiter_command_s.c
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_jupiter_configuration_s.c
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_jupiter_feedback_s.c
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.c
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.c
 
 rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/jazzy/lib/rosidl_generator_py/rosidl_generator_py
 rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/jazzy/lib/python3.12/site-packages/rosidl_generator_py/__init__.py
@@ -102,8 +106,10 @@ rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastr
 rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/robot_hardware/msg/JupiterCommand.idl
 rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/robot_hardware/msg/JupiterConfiguration.idl
 rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/robot_hardware/msg/JupiterFeedback.idl
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/tsosh/auto_ws/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating Python code for ROS interfaces"
-	cd /home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py && /usr/bin/python3 /opt/ros/jazzy/share/rosidl_generator_py/cmake/../../../lib/rosidl_generator_py/rosidl_generator_py --generator-arguments-file /home/tsosh/auto_ws/build/robot_hardware/rosidl_generator_py__arguments.json --typesupport-impls "rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c;rosidl_typesupport_c"
+rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/robot_hardware/msg/OberonEncoders.idl
+rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/robot_hardware/msg/PowerBoardFeedback.idl
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating Python code for ROS interfaces"
+	cd /home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py && /usr/bin/python3 /opt/ros/jazzy/share/rosidl_generator_py/cmake/../../../lib/rosidl_generator_py/rosidl_generator_py --generator-arguments-file /home/robot6/ros2_autodrive/build/robot_hardware/rosidl_generator_py__arguments.json --typesupport-impls "rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c;rosidl_typesupport_c"
 
 rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_introspection_c.c: rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_introspection_c.c
@@ -129,6 +135,12 @@ rosidl_generator_py/robot_hardware/msg/_jupiter_configuration.py: rosidl_generat
 rosidl_generator_py/robot_hardware/msg/_jupiter_feedback.py: rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/robot_hardware/msg/_jupiter_feedback.py
 
+rosidl_generator_py/robot_hardware/msg/_oberon_encoders.py: rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastrtps_c.c
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/robot_hardware/msg/_oberon_encoders.py
+
+rosidl_generator_py/robot_hardware/msg/_power_board_feedback.py: rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastrtps_c.c
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/robot_hardware/msg/_power_board_feedback.py
+
 rosidl_generator_py/robot_hardware/msg/__init__.py: rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/robot_hardware/msg/__init__.py
 
@@ -150,7 +162,13 @@ rosidl_generator_py/robot_hardware/msg/_jupiter_configuration_s.c: rosidl_genera
 rosidl_generator_py/robot_hardware/msg/_jupiter_feedback_s.c: rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/robot_hardware/msg/_jupiter_feedback_s.c
 
-robot_hardware__py: /home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py
+rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.c: rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastrtps_c.c
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.c
+
+rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.c: rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastrtps_c.c
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.c
+
+robot_hardware__py: /home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py
 robot_hardware__py: rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_c.c
 robot_hardware__py: rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_fastrtps_c.c
 robot_hardware__py: rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_introspection_c.c
@@ -167,18 +185,22 @@ robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_jupiter_configuratio
 robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_jupiter_configuration_s.c
 robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_jupiter_feedback.py
 robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_jupiter_feedback_s.c
-robot_hardware__py: /home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/build.make
+robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_oberon_encoders.py
+robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.c
+robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_power_board_feedback.py
+robot_hardware__py: rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.c
+robot_hardware__py: /home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/build.make
 .PHONY : robot_hardware__py
 
 # Rule to build all files generated by this target.
-/home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/build: robot_hardware__py
-.PHONY : /home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/build
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/build: robot_hardware__py
+.PHONY : /home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/build
 
-/home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/clean:
-	cd /home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py && $(CMAKE_COMMAND) -P CMakeFiles/robot_hardware__py.dir/cmake_clean.cmake
-.PHONY : /home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/clean
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/clean:
+	cd /home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py && $(CMAKE_COMMAND) -P CMakeFiles/robot_hardware__py.dir/cmake_clean.cmake
+.PHONY : /home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/clean
 
-/home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/depend:
-	cd /home/tsosh/auto_ws/build/robot_hardware && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/tsosh/auto_ws/src/robot_hardware/CAN /home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py /home/tsosh/auto_ws/build/robot_hardware /home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py /home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/DependInfo.cmake "--color=$(COLOR)"
-.PHONY : /home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/depend
+/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/depend:
+	cd /home/robot6/ros2_autodrive/build/robot_hardware && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/robot6/ros2_autodrive/src/robot_hardware/CAN /home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py /home/robot6/ros2_autodrive/build/robot_hardware /home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py /home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/DependInfo.cmake "--color=$(COLOR)"
+.PHONY : /home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/depend
 

@@ -1,1 +1,16 @@
-/home/tsosh/auto_ws/build/robot_hardware/ament_cmake_index/share/ament_index/resource_index/rosidl_interfaces/robot_hardware
+msg/CanFrame.idl
+msg/CanFrame.msg
+msg/EarielPosition.idl
+msg/EarielPosition.msg
+msg/EarielYawPitch.idl
+msg/EarielYawPitch.msg
+msg/JupiterCommand.idl
+msg/JupiterCommand.msg
+msg/JupiterConfiguration.idl
+msg/JupiterConfiguration.msg
+msg/JupiterFeedback.idl
+msg/JupiterFeedback.msg
+msg/OberonEncoders.idl
+msg/OberonEncoders.msg
+msg/PowerBoardFeedback.idl
+msg/PowerBoardFeedback.msg

@@ -11,6 +11,10 @@ file(REMOVE_RECURSE
   "CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/jupiter_configuration__type_support.cpp.o.d"
   "CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/jupiter_feedback__type_support.cpp.o"
   "CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/jupiter_feedback__type_support.cpp.o.d"
+  "CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.cpp.o"
+  "CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.cpp.o.d"
+  "CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.cpp.o"
+  "CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.cpp.o.d"
   "librobot_hardware__rosidl_typesupport_introspection_cpp.pdb"
   "librobot_hardware__rosidl_typesupport_introspection_cpp.so"
   "rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/can_frame__rosidl_typesupport_introspection_cpp.hpp"
@@ -25,6 +29,10 @@ file(REMOVE_RECURSE
   "rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/jupiter_configuration__type_support.cpp"
   "rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/jupiter_feedback__rosidl_typesupport_introspection_cpp.hpp"
   "rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/jupiter_feedback__type_support.cpp"
+  "rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__rosidl_typesupport_introspection_cpp.hpp"
+  "rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.cpp"
+  "rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__rosidl_typesupport_introspection_cpp.hpp"
+  "rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.cpp"
 )
 
 # Per-language clean rules from dependency scanning.

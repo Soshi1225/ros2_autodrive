@@ -5,8 +5,8 @@
 #include <string.h>
 
 #include "robot_hardware/msg/detail/jupiter_configuration__functions.h"
-#include "rosidl_typesupport_interface/macros.h"
 #include "robot_hardware/msg/detail/jupiter_configuration__struct.h"
+#include "rosidl_typesupport_interface/macros.h"
 #include "robot_hardware/msg/detail/jupiter_configuration__type_support.h"
 
 #ifdef __cplusplus

@@ -4,10 +4,10 @@
 
 #include <string.h>
 
-#include "robot_hardware/msg/detail/eariel_position__struct.h"
-#include "robot_hardware/msg/detail/eariel_position__functions.h"
 #include "robot_hardware/msg/detail/eariel_position__type_support.h"
+#include "robot_hardware/msg/detail/eariel_position__struct.h"
 #include "rosidl_typesupport_interface/macros.h"
+#include "robot_hardware/msg/detail/eariel_position__functions.h"
 
 #ifdef __cplusplus
 extern "C"
