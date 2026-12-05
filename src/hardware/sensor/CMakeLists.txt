@@ -14,7 +14,11 @@ find_package(interfaces REQUIRED)
 find_package(sensor_msgs REQUIRED)
 find_package(tf2_ros REQUIRED)
 
-add_library(sensor_components SHARED src/arial_odometry.cpp src/hokuyo_scan.cpp)
+add_library(sensor_components SHARED
+  src/arial_odometry.cpp
+  src/hokuyo_scan.cpp
+  src/scip_connection.cpp
+)
 target_compile_features(sensor_components PRIVATE cxx_std_17)
 ament_target_dependencies(sensor_components
   geometry_msgs nav_msgs rclcpp rclcpp_components interfaces sensor_msgs tf2_ros

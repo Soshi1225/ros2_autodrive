@@ -10,6 +10,11 @@
     motor_type_id: -1
     status_id: -1
     pid_id: 1536
+    # Optional [motor_id, type] groups. Type 0 = M2006, 1 = M3508.
+    # motor_types: [1, 1, 2, 1, 3, 1]
+    # Optional [motor_id, kp, ki, kd] groups. Multiply each gain by 1000.
+    # rpm_pid: [1, <kp>, <ki>, <kd>, 2, <kp>, <ki>, <kd>]
+    # position_pid: [1, <kp>, <ki>, <kd>, 2, <kp>, <ki>, <kd>]
     feedback_base_id: 1792
 
 /oberon:
@@ -17,12 +22,25 @@
     base_id: 272
     dip: 0
 
+# Additional boards use /dip_<DIP>/jupiter or /dip_<DIP>/oberon.
+# Their ROS topics are under /dip_<DIP>/ and they share the same CAN bus.
+# /dip_2/jupiter:
+#   ros__parameters:
+#     command_base_id: -1
+#     motor_type_id: -1
+# /dip_2/oberon:
+#   ros__parameters:
+#     base_id: 272  # Check the DIP-adjusted IDs for overlap on the CAN bus.
+
 /main:
   ros__parameters:
     power_button: 0
     # Set to the firmware's velocity control mode before enabling RPM commands.
     jupiter_rpm_mode: -1
     joint_states_topic: joint_states
+    # Each topic and motor ID corresponds to the wheel_joints entry at the same index.
+    wheel_command_topics: [/jupiter/command, /jupiter/command, /jupiter/command]
+    wheel_motor_ids: [1, 2, 3]
     wheel_joints:
       - RoboMaster_M3508_P19_Brushless_DC_Gear_Motor_Non_Cable_1__o26_omuni_01_01_1
       - RoboMaster_M3508_P19_Brushless_DC_Gear_Motor_Non_Cable_4__o26_omuni_01_01_6

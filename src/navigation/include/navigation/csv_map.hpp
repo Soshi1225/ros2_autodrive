@@ -51,9 +51,11 @@ private:
     double end_angle;
   };
 
+  void load_map(const std::string & line_segments_path, const std::string & circles_path);
   void load_line_segments(const std::string & path);
   void load_circles(const std::string & path);
   void rasterize();
+  bool intersects_geometry(double x, double y, double margin) const;
   bool cell_is_occupied(std::ptrdiff_t x, std::ptrdiff_t y) const;
 
   static double point_segment_distance_squared(

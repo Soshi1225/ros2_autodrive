@@ -2,13 +2,37 @@
 
 #include <algorithm>
 #include <cmath>
-#include <functional>
+#include <utility>
 
 #include "navigation/robot_model.hpp"
 
 namespace
 {
 constexpr double kTwoPi = 6.28318530717958647692;
+
+void load_wheel_geometry(const urdf::LinkSharedPtr & link, robot_navigation::WheelState & state)
+{
+  const auto pose = robot_navigation::from_base(link, false);
+  for (const auto & collision : link->collision_array) {
+    if (!pose || collision->name != "wheel" || !collision->geometry ||
+      collision->geometry->type != urdf::Geometry::CYLINDER)
+    {
+      continue;
+    }
+    const auto & cylinder = static_cast<const urdf::Cylinder &>(*collision->geometry);
+    const auto axis = pose->rotation * link->parent_joint->axis;
+    const double length = std::hypot(axis.x, axis.y);
+    if (std::isfinite(cylinder.radius) && cylinder.radius > 0.0 &&
+      length > 0.0 && std::abs(axis.z) < 1e-4)
+    {
+      state.x = pose->position.x;
+      state.y = pose->position.y;
+      state.axis_x = axis.x / length;
+      state.axis_y = axis.y / length;
+      state.radius = cylinder.radius;
+    }
+  }
+}
 }  // namespace
 
 namespace robot_navigation
@@ -23,68 +47,53 @@ WheelKinematics::WheelKinematics(const rclcpp::NodeOptions & options)
   cmd_vel_subscription_ =
     create_subscription<geometry_msgs::msg::Twist>(
     "cmd_vel", 10,
-    std::bind(&WheelKinematics::cmd_vel_callback, this, std::placeholders::_1));
+    [this](const geometry_msgs::msg::Twist & command) {update_command(command);});
   model_subscription_ = create_subscription<std_msgs::msg::String>(
     "robot_description", rclcpp::QoS(1).transient_local(),
     [this](const std_msgs::msg::String & description) {
-      urdf::Model model;
-      if (!model.initString(description.data)) {
-        return;
-      }
-      std::vector<urdf::LinkSharedPtr> links;
-      model.getLinks(links);
-      std::vector<WheelState> joints;
-      for (const auto & link : links) {
-        const auto joint = link->parent_joint;
-        if (!joint || joint->mimic ||
-          (joint->type != urdf::Joint::CONTINUOUS && joint->type != urdf::Joint::REVOLUTE &&
-          joint->type != urdf::Joint::PRISMATIC))
-        {
-          continue;
-        }
-        WheelState state{joint->name};
-        if (joint->limits && joint->type != urdf::Joint::CONTINUOUS) {
-          state.position = std::clamp(0.0, joint->limits->lower, joint->limits->upper);
-        }
-        if (joint->type == urdf::Joint::CONTINUOUS) {
-          const auto pose = from_base(link, false);
-          for (const auto & collision : link->collision_array) {
-            if (!pose || collision->name != "wheel" || !collision->geometry ||
-              collision->geometry->type != urdf::Geometry::CYLINDER)
-            {
-              continue;
-            }
-            const auto & cylinder = static_cast<const urdf::Cylinder &>(*collision->geometry);
-            const auto axis = pose->rotation * joint->axis;
-            const double length = std::hypot(axis.x, axis.y);
-            if (std::isfinite(cylinder.radius) && cylinder.radius > 0.0 &&
-              length > 0.0 && std::abs(axis.z) < 1e-4)
-            {
-              state.x = pose->position.x;
-              state.y = pose->position.y;
-              state.axis_x = axis.x / length;
-              state.axis_y = axis.y / length;
-              state.radius = cylinder.radius;
-            }
-          }
-        }
-        joints.push_back(std::move(state));
-      }
-      wheels_ = std::move(joints);
+      load_robot_model(description.data);
     });
   timer_ = create_wall_timer(
     std::chrono::milliseconds(33),
-    std::bind(&WheelKinematics::timer_callback, this));
+    [this] {publish_joint_states();});
 }
 
-void WheelKinematics::cmd_vel_callback(
-  const geometry_msgs::msg::Twist::SharedPtr message)
+void WheelKinematics::load_robot_model(const std::string & description)
 {
-  cmd_vel_ = *message;
+  urdf::Model model;
+  if (!model.initString(description)) {
+    return;
+  }
+  std::vector<urdf::LinkSharedPtr> links;
+  model.getLinks(links);
+  std::vector<WheelState> joints;
+  for (const auto & link : links) {
+    const auto joint = link->parent_joint;
+    if (!joint || joint->mimic ||
+      (joint->type != urdf::Joint::CONTINUOUS && joint->type != urdf::Joint::REVOLUTE &&
+      joint->type != urdf::Joint::PRISMATIC))
+    {
+      continue;
+    }
+    WheelState state{joint->name};
+    if (joint->limits && joint->type != urdf::Joint::CONTINUOUS) {
+      state.position = std::clamp(0.0, joint->limits->lower, joint->limits->upper);
+    }
+    if (joint->type == urdf::Joint::CONTINUOUS) {
+      load_wheel_geometry(link, state);
+    }
+    joints.push_back(std::move(state));
+  }
+  wheels_ = std::move(joints);
+}
+
+void WheelKinematics::update_command(const geometry_msgs::msg::Twist & command)
+{
+  cmd_vel_ = command;
   last_command_time_ = steady_clock::now();
 }
 
-void WheelKinematics::timer_callback()
+void WheelKinematics::publish_joint_states()
 {
   const auto now = steady_clock::now();
   const double elapsed =

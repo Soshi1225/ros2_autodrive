@@ -19,10 +19,12 @@ find_package(tf2_ros REQUIRED)
 find_package(std_srvs REQUIRED)
 find_package(visualization_msgs REQUIRED)
 
-
 add_library(${PROJECT_NAME}_components SHARED
   src/csv_map.cpp
+  src/csv_map_grid.cpp
+  src/localization.cpp
   src/map_display.cpp
+  src/navigation_grid.cpp
   src/navigation_node.cpp
   src/wheel_kinematics.cpp
 )
@@ -48,7 +50,6 @@ ament_target_dependencies(${PROJECT_NAME}_components
   visualization_msgs
 )
 
-# 3. 各クラスを ROS 2 Component として登録
 rclcpp_components_register_node(${PROJECT_NAME}_components
   PLUGIN "robot_navigation::NavigationNode"
   EXECUTABLE navigation_node
@@ -80,8 +81,6 @@ install(DIRECTORY
 install(DIRECTORY include/
   DESTINATION include
 )
-
-
 
 ament_export_include_directories(include)
 ament_export_libraries(${PROJECT_NAME}_components)

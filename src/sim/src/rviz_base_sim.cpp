@@ -2,7 +2,6 @@
 #include <chrono>
 #include <cmath>
 #include <cstddef>
-#include <functional>
 #include <memory>
 #include <stdexcept>
 #include <string>
@@ -55,32 +54,7 @@ public:
     model_subscription_ = create_subscription<std_msgs::msg::String>(
       "robot_description", rclcpp::QoS(1).transient_local(),
       [this](const std_msgs::msg::String & description) {
-        if (robot_radius_ > 0.0) {
-          return;
-        }
-        urdf::Model model;
-        if (!model.initString(description.data)) {
-          RCLCPP_ERROR(get_logger(), "Invalid robot_description URDF");
-          return;
-        }
-        const auto radius = robot_navigation::footprint_radius(model);
-        const auto lidar = robot_navigation::from_base(model.getLink("lidar_link"), true);
-        if (!radius || !lidar || !map_->position_is_free(x_, y_, *radius)) {
-          RCLCPP_ERROR(
-            get_logger(),
-            "Need a valid base_link footprint, fixed lidar_link, and free initial pose");
-          return;
-        }
-        double roll, pitch;
-        lidar->rotation.getRPY(roll, pitch, lidar_yaw_);
-        if (std::abs(roll) > 1e-4 || std::abs(pitch) > 1e-4) {
-          RCLCPP_ERROR(get_logger(), "lidar_link must have zero roll and pitch in base_link");
-          return;
-        }
-        lidar_x_ = lidar->position.x;
-        lidar_y_ = lidar->position.y;
-        robot_radius_ = *radius;
-        last_update_ = steady_clock::now();
+        load_robot_model(description.data);
       });
 
     RCLCPP_INFO(
@@ -97,21 +71,51 @@ public:
 
     cmd_vel_subscription_ = create_subscription<geometry_msgs::msg::Twist>(
       "cmd_vel", 10,
-      std::bind(&RvizBaseSim::cmd_vel_callback, this, std::placeholders::_1));
+      [this](const geometry_msgs::msg::Twist & command) {update_velocity(command);});
     timer_ = create_wall_timer(
       std::chrono::milliseconds(33),
-      std::bind(&RvizBaseSim::publish_transform, this));
+      [this] {update_odometry();});
     scan_timer_ = create_wall_timer(
       std::chrono::milliseconds(100),
-      std::bind(&RvizBaseSim::publish_scan, this));
+      [this] {publish_scan();});
   }
 
 private:
   using steady_clock = std::chrono::steady_clock;
 
-  void cmd_vel_callback(const geometry_msgs::msg::Twist::SharedPtr message)
+  void load_robot_model(const std::string & description)
   {
-    cmd_vel_ = *message;
+    if (robot_radius_ > 0.0) {
+      return;
+    }
+    urdf::Model model;
+    if (!model.initString(description)) {
+      RCLCPP_ERROR(get_logger(), "Invalid robot_description URDF");
+      return;
+    }
+    const auto radius = robot_navigation::footprint_radius(model);
+    const auto lidar = robot_navigation::from_base(model.getLink("lidar_link"), true);
+    if (!radius || !lidar || !map_->position_is_free(x_, y_, *radius)) {
+      RCLCPP_ERROR(
+        get_logger(),
+        "Need a valid base_link footprint, fixed lidar_link, and free initial pose");
+      return;
+    }
+    double roll, pitch;
+    lidar->rotation.getRPY(roll, pitch, lidar_yaw_);
+    if (std::abs(roll) > 1e-4 || std::abs(pitch) > 1e-4) {
+      RCLCPP_ERROR(get_logger(), "lidar_link must have zero roll and pitch in base_link");
+      return;
+    }
+    lidar_x_ = lidar->position.x;
+    lidar_y_ = lidar->position.y;
+    robot_radius_ = *radius;
+    last_update_ = steady_clock::now();
+  }
+
+  void update_velocity(const geometry_msgs::msg::Twist & command)
+  {
+    cmd_vel_ = command;
     last_command_time_ = steady_clock::now();
   }
 
@@ -144,7 +148,7 @@ private:
     scan_publisher_->publish(scan);
   }
 
-  void publish_transform()
+  void update_odometry()
   {
     if (robot_radius_ <= 0.0) {
       return;
@@ -163,26 +167,7 @@ private:
     const double previous_x = x_;
     const double previous_y = y_;
     const double previous_yaw = yaw_;
-    const double cos_yaw = std::cos(yaw_);
-    const double sin_yaw = std::sin(yaw_);
-    const double next_x = x_ + (velocity.linear.x * cos_yaw -
-      velocity.linear.y * sin_yaw) * dt;
-    const double next_y = y_ + (velocity.linear.x * sin_yaw +
-      velocity.linear.y * cos_yaw) * dt;
-    if (map_->position_is_free(next_x, next_y, robot_radius_)) {
-      x_ = next_x;
-      y_ = next_y;
-    } else {
-      if (map_->position_is_free(next_x, y_, robot_radius_)) {
-        x_ = next_x;
-      }
-      if (map_->position_is_free(x_, next_y, robot_radius_)) {
-        y_ = next_y;
-      }
-    }
-    yaw_ = std::atan2(
-      std::sin(yaw_ + velocity.angular.z * dt),
-      std::cos(yaw_ + velocity.angular.z * dt));
+    advance_pose(velocity, dt);
 
     geometry_msgs::msg::TransformStamped transform;
     transform.header.stamp = get_clock()->now();
@@ -208,6 +193,29 @@ private:
       (-actual_dx * std::sin(previous_yaw) + actual_dy * std::cos(previous_yaw)) / dt;
     odometry.twist.twist.angular.z = velocity.angular.z;
     odometry_publisher_->publish(odometry);
+  }
+
+  void advance_pose(const geometry_msgs::msg::Twist & velocity, double dt)
+  {
+    const double cos_yaw = std::cos(yaw_);
+    const double sin_yaw = std::sin(yaw_);
+    const double next_x = x_ + (velocity.linear.x * cos_yaw -
+      velocity.linear.y * sin_yaw) * dt;
+    const double next_y = y_ + (velocity.linear.x * sin_yaw +
+      velocity.linear.y * cos_yaw) * dt;
+    if (map_->position_is_free(next_x, next_y, robot_radius_)) {
+      x_ = next_x;
+      y_ = next_y;
+    } else {
+      if (map_->position_is_free(next_x, y_, robot_radius_)) {
+        x_ = next_x;
+      }
+      if (map_->position_is_free(x_, next_y, robot_radius_)) {
+        y_ = next_y;
+      }
+    }
+    const double next_yaw = yaw_ + velocity.angular.z * dt;
+    yaw_ = std::atan2(std::sin(next_yaw), std::cos(next_yaw));
   }
 
   std::unique_ptr<robot_navigation::CsvMap> map_;

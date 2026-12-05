@@ -93,6 +93,11 @@ private:
       yaw_->value, position_->stamp};
     position_.reset();
     yaw_.reset();
+    publish_odometry(pose);
+  }
+
+  void publish_odometry(const Pose & pose)
+  {
     if (!std::isfinite(pose.x) || !std::isfinite(pose.y)) {
       return;
     }

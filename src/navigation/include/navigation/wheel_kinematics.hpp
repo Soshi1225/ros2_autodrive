@@ -1,9 +1,9 @@
 #ifndef ROBOT_NAVIGATION__WHEEL_KINEMATICS_HPP_
 #define ROBOT_NAVIGATION__WHEEL_KINEMATICS_HPP_
 
+#include <chrono>
 #include <string>
 #include <vector>
-#include <chrono>
 
 #include "geometry_msgs/msg/twist.hpp"
 #include "rclcpp/rclcpp.hpp"
@@ -36,8 +36,9 @@ public:
 private:
   using steady_clock = std::chrono::steady_clock;
 
-  void cmd_vel_callback(const geometry_msgs::msg::Twist::SharedPtr message);
-  void timer_callback();
+  void load_robot_model(const std::string & description);
+  void update_command(const geometry_msgs::msg::Twist & command);
+  void publish_joint_states();
 
   rclcpp::Subscription<geometry_msgs::msg::Twist>::SharedPtr cmd_vel_subscription_;
   rclcpp::Publisher<sensor_msgs::msg::JointState>::SharedPtr joint_state_publisher_;
