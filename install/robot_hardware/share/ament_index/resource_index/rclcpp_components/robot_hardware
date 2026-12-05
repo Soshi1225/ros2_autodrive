@@ -1,1 +1,5 @@
-/home/tsosh/auto_ws/build/robot_hardware/ament_cmake_index/share/ament_index/resource_index/rclcpp_components/robot_hardware
+robot_hardware::Canable;lib/libcanable_component.so
+robot_hardware::Eariel;lib/libdevice_components.so
+robot_hardware::Jupiter;lib/libdevice_components.so
+robot_hardware::Oberon;lib/libdevice_components.so
+robot_hardware::PowerBoard;lib/libdevice_components.so

@@ -1,0 +1,79 @@
+[0.074s] Invoking command in '/home/robot6/ros2_autodrive/build/robot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/robot6/ros2_autodrive/src/robot_hardware/robot_controller -DCMAKE_INSTALL_PREFIX=/home/robot6/ros2_autodrive/install/robot_controller
+[0.264s] -- The C compiler identification is GNU 13.3.0
+[0.424s] -- The CXX compiler identification is GNU 13.3.0
+[0.474s] -- Detecting C compiler ABI info
+[0.724s] -- Detecting C compiler ABI info - done
+[0.751s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.752s] -- Detecting C compile features
+[0.753s] -- Detecting C compile features - done
+[0.777s] -- Detecting CXX compiler ABI info
+[1.063s] -- Detecting CXX compiler ABI info - done
+[1.081s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.083s] -- Detecting CXX compile features
+[1.083s] -- Detecting CXX compile features - done
+[1.088s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.452s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.692s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[1.751s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.772s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.797s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.830s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.906s] -- Found rclcpp: 28.1.10 (/opt/ros/jazzy/share/rclcpp/cmake)
+[2.017s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.019s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.222s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[2.264s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[2.317s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.434s] -- Found rclcpp_components: 28.1.10 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[2.488s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[2.527s] -- Found std_srvs: 5.3.6 (/opt/ros/jazzy/share/std_srvs/cmake)
+[2.557s] -- Found tf2: 0.36.12 (/opt/ros/jazzy/share/tf2/cmake)
+[2.563s] -- Found tf2_ros: 0.36.12 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[2.701s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.922s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.922s] -- Configured cppcheck include dirs: 
+[2.923s] -- Configured cppcheck exclude dirs and/or files: 
+[2.924s] -- Added test 'lint_cmake' to check CMake code style
+[2.926s] -- Added test 'uncrustify' to check C / C++ code style
+[2.926s] -- Configured uncrustify additional arguments: 
+[2.927s] -- Added test 'xmllint' to check XML markup files
+[2.931s] -- Configuring done (2.8s)
+[2.974s] -- Generating done (0.0s)
+[2.987s] -- Build files have been written to: /home/robot6/ros2_autodrive/build/robot_controller
+[3.015s] Invoked command in '/home/robot6/ros2_autodrive/build/robot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/robot6/ros2_autodrive/src/robot_hardware/robot_controller -DCMAKE_INSTALL_PREFIX=/home/robot6/ros2_autodrive/install/robot_controller
+[3.017s] Invoking command in '/home/robot6/ros2_autodrive/build/robot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robot6/ros2_autodrive/build/robot_controller -- -j4 -l4
+[3.137s] [ 16%] [32mBuilding CXX object CMakeFiles/joy_to_twist_component.dir/src/joy_to_twist.cpp.o[0m
+[3.173s] [ 33%] [32mBuilding CXX object CMakeFiles/velocity_selector.dir/src/velocity_selector.cpp.o[0m
+[3.173s] [ 50%] [32mBuilding CXX object CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.o[0m
+[16.787s] [ 66%] [32m[1mLinking CXX executable joy_to_twist[0m
+[17.319s] [ 66%] Built target joy_to_twist
+[37.788s] [ 83%] [32m[1mLinking CXX shared library libjoy_to_twist_component.so[0m
+[39.044s] [ 83%] Built target joy_to_twist_component
+[44.823s] [100%] [32m[1mLinking CXX executable velocity_selector[0m
+[46.298s] [100%] Built target velocity_selector
+[46.324s] Invoked command in '/home/robot6/ros2_autodrive/build/robot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/robot6/ros2_autodrive/build/robot_controller -- -j4 -l4
+[46.326s] Invoking command in '/home/robot6/ros2_autodrive/build/robot_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/robot6/ros2_autodrive/build/robot_controller
+[46.344s] -- Install configuration: ""
+[46.344s] -- Installing: /home/robot6/ros2_autodrive/install/robot_controller/lib/robot_controller/joy_to_twist
+[46.344s] -- Set non-toolchain portion of runtime path of "/home/robot6/ros2_autodrive/install/robot_controller/lib/robot_controller/joy_to_twist" to ""
+[46.344s] -- Installing: /home/robot6/ros2_autodrive/install/robot_controller/lib/libjoy_to_twist_component.so
+[46.353s] -- Set non-toolchain portion of runtime path of "/home/robot6/ros2_autodrive/install/robot_controller/lib/libjoy_to_twist_component.so" to ""
+[46.353s] -- Installing: /home/robot6/ros2_autodrive/install/robot_controller/lib/robot_controller/velocity_selector
+[46.369s] -- Set non-toolchain portion of runtime path of "/home/robot6/ros2_autodrive/install/robot_controller/lib/robot_controller/velocity_selector" to ""
+[46.369s] -- Installing: /home/robot6/ros2_autodrive/install/robot_controller/share/ament_index/resource_index/package_run_dependencies/robot_controller
+[46.369s] -- Installing: /home/robot6/ros2_autodrive/install/robot_controller/share/ament_index/resource_index/parent_prefix_path/robot_controller
+[46.370s] -- Installing: /home/robot6/ros2_autodrive/install/robot_controller/share/robot_controller/environment/ament_prefix_path.sh
+[46.370s] -- Installing: /home/robot6/ros2_autodrive/install/robot_controller/share/robot_controller/environment/ament_prefix_path.dsv
+[46.370s] -- Installing: /home/robot6/ros2_autodrive/install/robot_controller/share/robot_controller/environment/path.sh
+[46.371s] -- Installing: /home/robot6/ros2_autodrive/install/robot_controller/share/robot_controller/environment/path.dsv
+[46.371s] -- Installing: /home/robot6/ros2_autodrive/install/robot_controller/share/robot_controller/local_setup.bash
+[46.371s] -- Installing: /home/robot6/ros2_autodrive/install/robot_controller/share/robot_controller/local_setup.sh
+[46.372s] -- Installing: /home/robot6/ros2_autodrive/install/robot_controller/share/robot_controller/local_setup.zsh
+[46.372s] -- Installing: /home/robot6/ros2_autodrive/install/robot_controller/share/robot_controller/local_setup.dsv
+[46.372s] -- Installing: /home/robot6/ros2_autodrive/install/robot_controller/share/robot_controller/package.dsv
+[46.373s] -- Installing: /home/robot6/ros2_autodrive/install/robot_controller/share/ament_index/resource_index/packages/robot_controller
+[46.374s] -- Installing: /home/robot6/ros2_autodrive/install/robot_controller/share/ament_index/resource_index/rclcpp_components/robot_controller
+[46.374s] -- Installing: /home/robot6/ros2_autodrive/install/robot_controller/share/robot_controller/cmake/robot_controllerConfig.cmake
+[46.374s] -- Installing: /home/robot6/ros2_autodrive/install/robot_controller/share/robot_controller/cmake/robot_controllerConfig-version.cmake
+[46.374s] -- Installing: /home/robot6/ros2_autodrive/install/robot_controller/share/robot_controller/package.xml
+[46.380s] Invoked command in '/home/robot6/ros2_autodrive/build/robot_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/robot6/ros2_autodrive/build/robot_controller

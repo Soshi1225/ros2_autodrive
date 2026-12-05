@@ -4,7 +4,7 @@
 # compile C with /usr/bin/cc
 C_DEFINES = -DROS_PACKAGE_NAME=\"robot_hardware\" -Drobot_hardware__rosidl_generator_py_EXPORTS
 
-C_INCLUDES = -I/home/tsosh/auto_ws/build/robot_hardware/rosidl_generator_c -I/home/tsosh/auto_ws/build/robot_hardware/rosidl_generator_py -isystem /opt/ros/jazzy/include/rosidl_runtime_c -isystem /opt/ros/jazzy/include/rcutils -isystem /opt/ros/jazzy/include/rosidl_typesupport_interface -isystem /usr/lib/python3/dist-packages/numpy/core/include -isystem /usr/include/python3.12
+C_INCLUDES = -I/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_generator_c -I/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_generator_py -isystem /opt/ros/jazzy/include/rosidl_runtime_c -isystem /opt/ros/jazzy/include/rcutils -isystem /opt/ros/jazzy/include/rosidl_typesupport_interface -isystem /usr/lib/python3/dist-packages/numpy/core/include -isystem /usr/include/python3.12
 
 C_FLAGS = -fPIC -Wall -Wextra
 

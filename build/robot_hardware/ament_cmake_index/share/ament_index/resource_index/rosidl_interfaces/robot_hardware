@@ -10,3 +10,7 @@ msg/JupiterConfiguration.idl
 msg/JupiterConfiguration.msg
 msg/JupiterFeedback.idl
 msg/JupiterFeedback.msg
+msg/OberonEncoders.idl
+msg/OberonEncoders.msg
+msg/PowerBoardFeedback.idl
+msg/PowerBoardFeedback.msg

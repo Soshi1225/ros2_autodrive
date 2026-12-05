@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/tsosh/auto_ws/src/robot_hardware/CAN
+CMAKE_SOURCE_DIR = /home/robot6/ros2_autodrive/src/robot_hardware/CAN
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/tsosh/auto_ws/build/robot_hardware
+CMAKE_BINARY_DIR = /home/robot6/ros2_autodrive/build/robot_hardware
 
 # Utility rule file for uninstall.
 
@@ -78,6 +78,6 @@ CMakeFiles/uninstall.dir/clean:
 .PHONY : CMakeFiles/uninstall.dir/clean
 
 CMakeFiles/uninstall.dir/depend:
-	cd /home/tsosh/auto_ws/build/robot_hardware && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/tsosh/auto_ws/src/robot_hardware/CAN /home/tsosh/auto_ws/src/robot_hardware/CAN /home/tsosh/auto_ws/build/robot_hardware /home/tsosh/auto_ws/build/robot_hardware /home/tsosh/auto_ws/build/robot_hardware/CMakeFiles/uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/robot6/ros2_autodrive/build/robot_hardware && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/robot6/ros2_autodrive/src/robot_hardware/CAN /home/robot6/ros2_autodrive/src/robot_hardware/CAN /home/robot6/ros2_autodrive/build/robot_hardware /home/robot6/ros2_autodrive/build/robot_hardware /home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles/uninstall.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/uninstall.dir/depend
 

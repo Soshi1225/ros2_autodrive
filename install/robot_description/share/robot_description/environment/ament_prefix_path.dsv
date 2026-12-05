@@ -1,1 +1,1 @@
-/home/tsosh/auto_ws/build/robot_description/ament_cmake_environment_hooks/ament_prefix_path.dsv
+prepend-non-duplicate;AMENT_PREFIX_PATH;

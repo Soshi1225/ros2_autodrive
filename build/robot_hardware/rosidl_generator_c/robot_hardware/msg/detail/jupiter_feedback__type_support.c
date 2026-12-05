@@ -4,10 +4,10 @@
 
 #include <string.h>
 
+#include "robot_hardware/msg/detail/jupiter_feedback__functions.h"
 #include "robot_hardware/msg/detail/jupiter_feedback__type_support.h"
 #include "robot_hardware/msg/detail/jupiter_feedback__struct.h"
 #include "rosidl_typesupport_interface/macros.h"
-#include "robot_hardware/msg/detail/jupiter_feedback__functions.h"
 
 #ifdef __cplusplus
 extern "C"

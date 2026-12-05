@@ -44,5 +44,6 @@ rclcpp_components_register_nodes(device_components
 
 install(TARGETS canable_component device_components LIBRARY DESTINATION lib)
 install(DIRECTORY launch DESTINATION share/${PROJECT_NAME})
+install(DIRECTORY udev DESTINATION share/${PROJECT_NAME})
 ament_export_dependencies(rosidl_default_runtime)
 ament_package()

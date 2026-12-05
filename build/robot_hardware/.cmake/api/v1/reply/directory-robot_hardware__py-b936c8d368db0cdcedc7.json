@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "robot_hardware__py",
+		"source" : "/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py"
+	}
+}

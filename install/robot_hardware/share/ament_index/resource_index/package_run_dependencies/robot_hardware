@@ -1,1 +1,1 @@
-/home/tsosh/auto_ws/build/robot_hardware/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/robot_hardware
+rclcpp;std_msgs;rclcpp_components;launch_ros;launch_xml;rosidl_default_runtime

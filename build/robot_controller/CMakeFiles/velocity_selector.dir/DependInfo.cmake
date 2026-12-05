@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/tsosh/auto_ws/src/robot_hardware/robot_controller/src/velocity_selector.cpp" "CMakeFiles/velocity_selector.dir/src/velocity_selector.cpp.o" "gcc" "CMakeFiles/velocity_selector.dir/src/velocity_selector.cpp.o.d"
+  "/home/robot6/ros2_autodrive/src/robot_hardware/robot_controller/src/velocity_selector.cpp" "CMakeFiles/velocity_selector.dir/src/velocity_selector.cpp.o" "gcc" "CMakeFiles/velocity_selector.dir/src/velocity_selector.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

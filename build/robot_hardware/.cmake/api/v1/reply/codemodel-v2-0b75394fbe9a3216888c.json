@@ -1,0 +1,269 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-0a8982bd4779540a4c42.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21
+					]
+				},
+				{
+					"build" : "robot_hardware__py",
+					"jsonFile" : "directory-robot_hardware__py-b936c8d368db0cdcedc7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py",
+					"targetIndexes" : 
+					[
+						7
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "robot_hardware",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_robot_hardware_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_robot_hardware_egg-94e8835ea2ef49c1d67b.json",
+					"name" : "ament_cmake_python_build_robot_hardware_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_robot_hardware::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_robot_hardware-c179eaaf1b38f4d67f69.json",
+					"name" : "ament_cmake_python_copy_robot_hardware",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "canable_component::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-canable_component-45922664a284c34006bc.json",
+					"name" : "canable_component",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "canable_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-canable_node-0b4390cc5b8fcff9d1fb.json",
+					"name" : "canable_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "device_components::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-device_components-bd3d3f63f76be365d80d.json",
+					"name" : "device_components",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_hardware::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_hardware-ee01db2c9b5f571d3b9a.json",
+					"name" : "robot_hardware",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_hardware__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_hardware__cpp-2d5940265fcf0a117816.json",
+					"name" : "robot_hardware__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "robot_hardware__py::@9ea8e487caa8a97309e2",
+					"jsonFile" : "target-robot_hardware__py-f006cc45adf496e0fe5e.json",
+					"name" : "robot_hardware__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_hardware__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_hardware__rosidl_generator_c-45a74b32dee8390193b3.json",
+					"name" : "robot_hardware__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_hardware__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_hardware__rosidl_generator_py-f20eebbbfd1c21bd45de.json",
+					"name" : "robot_hardware__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_hardware__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_hardware__rosidl_generator_type_description-3c73956f41a2ae143a37.json",
+					"name" : "robot_hardware__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_hardware__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_hardware__rosidl_typesupport_c-dfe41fcca4ab4b13618d.json",
+					"name" : "robot_hardware__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_hardware__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_hardware__rosidl_typesupport_cpp-bbc2d0ddeed70cdbf967.json",
+					"name" : "robot_hardware__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_hardware__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_hardware__rosidl_typesupport_fastrtps_c-f45734aab44a8f3ad161.json",
+					"name" : "robot_hardware__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_hardware__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_hardware__rosidl_typesupport_fastrtps_cpp-b17bc6983c11e94c0bcf.json",
+					"name" : "robot_hardware__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_hardware__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_hardware__rosidl_typesupport_introspection_c-371bfa269433f8f5debe.json",
+					"name" : "robot_hardware__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_hardware__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_hardware__rosidl_typesupport_introspection_cpp-2d6c4597d3142871cf3c.json",
+					"name" : "robot_hardware__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_hardware_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_hardware_s__rosidl_typesupport_c-f527dc6180ec60428d40.json",
+					"name" : "robot_hardware_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_hardware_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_hardware_s__rosidl_typesupport_fastrtps_c-47b28f1b5861ded0332c.json",
+					"name" : "robot_hardware_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_hardware_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_hardware_s__rosidl_typesupport_introspection_c-e4457880e36a48b3d69e.json",
+					"name" : "robot_hardware_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_hardware_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_hardware_uninstall-362351ce8d08adf42502.json",
+					"name" : "robot_hardware_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-e6bdc38a75b0e993f1ba.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/robot6/ros2_autodrive/build/robot_hardware",
+		"source" : "/home/robot6/ros2_autodrive/src/robot_hardware/CAN"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

@@ -126,9 +126,6 @@ robot_hardware__msg__JupiterCommand__Sequence__init(robot_hardware__msg__Jupiter
   robot_hardware__msg__JupiterCommand * data = NULL;
 
   if (size) {
-    if (size > SIZE_MAX / sizeof(robot_hardware__msg__JupiterCommand)) {
-      return false;
-    }
     data = (robot_hardware__msg__JupiterCommand *)allocator.zero_allocate(size, sizeof(robot_hardware__msg__JupiterCommand), allocator.state);
     if (!data) {
       return false;
@@ -234,9 +231,6 @@ robot_hardware__msg__JupiterCommand__Sequence__copy(
     return false;
   }
   if (output->capacity < input->size) {
-    if (input->size > SIZE_MAX / sizeof(robot_hardware__msg__JupiterCommand)) {
-      return false;
-    }
     const size_t allocation_size =
       input->size * sizeof(robot_hardware__msg__JupiterCommand);
     rcutils_allocator_t allocator = rcutils_get_default_allocator();

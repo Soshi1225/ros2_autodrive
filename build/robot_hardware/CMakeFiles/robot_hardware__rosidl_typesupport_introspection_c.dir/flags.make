@@ -4,7 +4,7 @@
 # compile C with /usr/bin/cc
 C_DEFINES = -DROSIDL_TYPESUPPORT_INTROSPECTION_C_BUILDING_DLL_robot_hardware -DROS_PACKAGE_NAME=\"robot_hardware\"
 
-C_INCLUDES = -I/home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_introspection_c -I/home/tsosh/auto_ws/build/robot_hardware/rosidl_generator_c -isystem /opt/ros/jazzy/include/rosidl_runtime_c -isystem /opt/ros/jazzy/include/rcutils -isystem /opt/ros/jazzy/include/rosidl_typesupport_interface -isystem /opt/ros/jazzy/include/rosidl_typesupport_introspection_c
+C_INCLUDES = -I/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_introspection_c -I/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_generator_c -isystem /opt/ros/jazzy/include/rosidl_runtime_c -isystem /opt/ros/jazzy/include/rcutils -isystem /opt/ros/jazzy/include/rosidl_typesupport_interface -isystem /opt/ros/jazzy/include/rosidl_typesupport_introspection_c
 
 C_FLAGS = -std=gnu11 -fPIC -Wall
 

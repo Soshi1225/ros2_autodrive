@@ -1,1 +1,0 @@
-Invoking command in '/home/tsosh/auto_ws/build/robot_description': /usr/bin/cmake /home/tsosh/auto_ws/src/robot_description -DCMAKE_INSTALL_PREFIX=/home/tsosh/auto_ws/install/robot_description

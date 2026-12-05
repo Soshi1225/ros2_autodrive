@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/tsosh/auto_ws/src/robot_hardware/robot_controller
+CMAKE_SOURCE_DIR = /home/robot6/ros2_autodrive/src/robot_hardware/robot_controller
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/tsosh/auto_ws/build/robot_controller
+CMAKE_BINARY_DIR = /home/robot6/ros2_autodrive/build/robot_controller
 
 # Include any dependencies generated for this target.
 include CMakeFiles/joy_to_twist.dir/depend.make
@@ -72,16 +72,16 @@ include CMakeFiles/joy_to_twist.dir/flags.make
 CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.o: CMakeFiles/joy_to_twist.dir/flags.make
 CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.o: rclcpp_components/node_main_joy_to_twist.cpp
 CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.o: CMakeFiles/joy_to_twist.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tsosh/auto_ws/build/robot_controller/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.o -MF CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.o.d -o CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.o -c /home/tsosh/auto_ws/build/robot_controller/rclcpp_components/node_main_joy_to_twist.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/robot6/ros2_autodrive/build/robot_controller/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.o -MF CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.o.d -o CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.o -c /home/robot6/ros2_autodrive/build/robot_controller/rclcpp_components/node_main_joy_to_twist.cpp
 
 CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tsosh/auto_ws/build/robot_controller/rclcpp_components/node_main_joy_to_twist.cpp > CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/robot6/ros2_autodrive/build/robot_controller/rclcpp_components/node_main_joy_to_twist.cpp > CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.i
 
 CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tsosh/auto_ws/build/robot_controller/rclcpp_components/node_main_joy_to_twist.cpp -o CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/robot6/ros2_autodrive/build/robot_controller/rclcpp_components/node_main_joy_to_twist.cpp -o CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.s
 
 # Object files for target joy_to_twist
 joy_to_twist_OBJECTS = \
@@ -93,7 +93,7 @@ joy_to_twist_EXTERNAL_OBJECTS =
 joy_to_twist: CMakeFiles/joy_to_twist.dir/rclcpp_components/node_main_joy_to_twist.cpp.o
 joy_to_twist: CMakeFiles/joy_to_twist.dir/build.make
 joy_to_twist: /opt/ros/jazzy/lib/libclass_loader.so
-joy_to_twist: /usr/lib/x86_64-linux-gnu/libconsole_bridge.so.1.0
+joy_to_twist: /usr/lib/aarch64-linux-gnu/libconsole_bridge.so.1.0
 joy_to_twist: /opt/ros/jazzy/lib/librclcpp.so
 joy_to_twist: /opt/ros/jazzy/lib/liblibstatistics_collector.so
 joy_to_twist: /opt/ros/jazzy/lib/librcl.so
@@ -106,22 +106,13 @@ joy_to_twist: /opt/ros/jazzy/lib/libtype_description_interfaces__rosidl_typesupp
 joy_to_twist: /opt/ros/jazzy/lib/libtype_description_interfaces__rosidl_generator_py.so
 joy_to_twist: /opt/ros/jazzy/lib/libtype_description_interfaces__rosidl_typesupport_c.so
 joy_to_twist: /opt/ros/jazzy/lib/libtype_description_interfaces__rosidl_generator_c.so
-joy_to_twist: /opt/ros/jazzy/lib/librcl_yaml_param_parser.so
-joy_to_twist: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_fastrtps_c.so
-joy_to_twist: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_fastrtps_cpp.so
-joy_to_twist: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_introspection_c.so
-joy_to_twist: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_introspection_cpp.so
-joy_to_twist: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_cpp.so
-joy_to_twist: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_generator_py.so
 joy_to_twist: /opt/ros/jazzy/lib/librcl_interfaces__rosidl_typesupport_fastrtps_c.so
 joy_to_twist: /opt/ros/jazzy/lib/librcl_interfaces__rosidl_typesupport_introspection_c.so
 joy_to_twist: /opt/ros/jazzy/lib/librcl_interfaces__rosidl_typesupport_fastrtps_cpp.so
 joy_to_twist: /opt/ros/jazzy/lib/librcl_interfaces__rosidl_typesupport_introspection_cpp.so
 joy_to_twist: /opt/ros/jazzy/lib/librcl_interfaces__rosidl_typesupport_cpp.so
 joy_to_twist: /opt/ros/jazzy/lib/librcl_interfaces__rosidl_generator_py.so
-joy_to_twist: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_c.so
 joy_to_twist: /opt/ros/jazzy/lib/librcl_interfaces__rosidl_typesupport_c.so
-joy_to_twist: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_generator_c.so
 joy_to_twist: /opt/ros/jazzy/lib/librcl_interfaces__rosidl_generator_c.so
 joy_to_twist: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_fastrtps_c.so
 joy_to_twist: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_introspection_c.so
@@ -130,6 +121,15 @@ joy_to_twist: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_introspecti
 joy_to_twist: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_cpp.so
 joy_to_twist: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_c.so
 joy_to_twist: /opt/ros/jazzy/lib/libservice_msgs__rosidl_generator_c.so
+joy_to_twist: /opt/ros/jazzy/lib/librcl_yaml_param_parser.so
+joy_to_twist: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_fastrtps_c.so
+joy_to_twist: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_fastrtps_cpp.so
+joy_to_twist: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_introspection_c.so
+joy_to_twist: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_introspection_cpp.so
+joy_to_twist: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_cpp.so
+joy_to_twist: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_generator_py.so
+joy_to_twist: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_c.so
+joy_to_twist: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_generator_c.so
 joy_to_twist: /opt/ros/jazzy/lib/libstatistics_msgs__rosidl_typesupport_fastrtps_c.so
 joy_to_twist: /opt/ros/jazzy/lib/libstatistics_msgs__rosidl_typesupport_fastrtps_cpp.so
 joy_to_twist: /opt/ros/jazzy/lib/libstatistics_msgs__rosidl_typesupport_introspection_c.so
@@ -143,7 +143,7 @@ joy_to_twist: /opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_fastr
 joy_to_twist: /opt/ros/jazzy/lib/librosidl_typesupport_fastrtps_cpp.so
 joy_to_twist: /opt/ros/jazzy/lib/librmw.so
 joy_to_twist: /opt/ros/jazzy/lib/librosidl_dynamic_typesupport.so
-joy_to_twist: /opt/ros/jazzy/lib/libfastcdr.so.2.2.8
+joy_to_twist: /opt/ros/jazzy/lib/libfastcdr.so.2.2.5
 joy_to_twist: /opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_introspection_cpp.so
 joy_to_twist: /opt/ros/jazzy/lib/librosidl_typesupport_introspection_cpp.so
 joy_to_twist: /opt/ros/jazzy/lib/librosidl_typesupport_introspection_c.so
@@ -161,7 +161,7 @@ joy_to_twist: /opt/ros/jazzy/lib/libtracetools.so
 joy_to_twist: /opt/ros/jazzy/lib/librcl_logging_interface.so
 joy_to_twist: /opt/ros/jazzy/lib/librcutils.so
 joy_to_twist: CMakeFiles/joy_to_twist.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/tsosh/auto_ws/build/robot_controller/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable joy_to_twist"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/robot6/ros2_autodrive/build/robot_controller/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable joy_to_twist"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/joy_to_twist.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -173,6 +173,6 @@ CMakeFiles/joy_to_twist.dir/clean:
 .PHONY : CMakeFiles/joy_to_twist.dir/clean
 
 CMakeFiles/joy_to_twist.dir/depend:
-	cd /home/tsosh/auto_ws/build/robot_controller && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/tsosh/auto_ws/src/robot_hardware/robot_controller /home/tsosh/auto_ws/src/robot_hardware/robot_controller /home/tsosh/auto_ws/build/robot_controller /home/tsosh/auto_ws/build/robot_controller /home/tsosh/auto_ws/build/robot_controller/CMakeFiles/joy_to_twist.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/robot6/ros2_autodrive/build/robot_controller && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/robot6/ros2_autodrive/src/robot_hardware/robot_controller /home/robot6/ros2_autodrive/src/robot_hardware/robot_controller /home/robot6/ros2_autodrive/build/robot_controller /home/robot6/ros2_autodrive/build/robot_controller /home/robot6/ros2_autodrive/build/robot_controller/CMakeFiles/joy_to_twist.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/joy_to_twist.dir/depend
 

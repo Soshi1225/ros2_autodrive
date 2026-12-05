@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = -DROSIDL_TYPESUPPORT_INTROSPECTION_CPP_BUILDING_DLL -DROS_PACKAGE_NAME=\"robot_hardware\"
 
-CXX_INCLUDES = -I/home/tsosh/auto_ws/build/robot_hardware/rosidl_typesupport_introspection_cpp -I/home/tsosh/auto_ws/build/robot_hardware/rosidl_generator_c -I/home/tsosh/auto_ws/build/robot_hardware/rosidl_generator_cpp -isystem /opt/ros/jazzy/include/rosidl_runtime_c -isystem /opt/ros/jazzy/include/rcutils -isystem /opt/ros/jazzy/include/rosidl_typesupport_interface -isystem /opt/ros/jazzy/include/rosidl_runtime_cpp -isystem /opt/ros/jazzy/include/rosidl_typesupport_introspection_cpp -isystem /opt/ros/jazzy/include/rosidl_typesupport_introspection_c
+CXX_INCLUDES = -I/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_typesupport_introspection_cpp -I/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_generator_c -I/home/robot6/ros2_autodrive/build/robot_hardware/rosidl_generator_cpp -isystem /opt/ros/jazzy/include/rosidl_runtime_c -isystem /opt/ros/jazzy/include/rcutils -isystem /opt/ros/jazzy/include/rosidl_typesupport_interface -isystem /opt/ros/jazzy/include/rosidl_runtime_cpp -isystem /opt/ros/jazzy/include/rosidl_typesupport_introspection_cpp -isystem /opt/ros/jazzy/include/rosidl_typesupport_introspection_c
 
 CXX_FLAGS = -std=gnu++17 -fPIC -Wall -Wextra -Wpedantic
 

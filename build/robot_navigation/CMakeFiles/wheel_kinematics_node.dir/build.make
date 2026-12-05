@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/tsosh/auto_ws/src/robot_navigation
+CMAKE_SOURCE_DIR = /home/robot6/ros2_autodrive/src/robot_navigation
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/tsosh/auto_ws/build/robot_navigation
+CMAKE_BINARY_DIR = /home/robot6/ros2_autodrive/build/robot_navigation
 
 # Include any dependencies generated for this target.
 include CMakeFiles/wheel_kinematics_node.dir/depend.make
@@ -72,16 +72,16 @@ include CMakeFiles/wheel_kinematics_node.dir/flags.make
 CMakeFiles/wheel_kinematics_node.dir/rclcpp_components/node_main_wheel_kinematics_node.cpp.o: CMakeFiles/wheel_kinematics_node.dir/flags.make
 CMakeFiles/wheel_kinematics_node.dir/rclcpp_components/node_main_wheel_kinematics_node.cpp.o: rclcpp_components/node_main_wheel_kinematics_node.cpp
 CMakeFiles/wheel_kinematics_node.dir/rclcpp_components/node_main_wheel_kinematics_node.cpp.o: CMakeFiles/wheel_kinematics_node.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/tsosh/auto_ws/build/robot_navigation/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/wheel_kinematics_node.dir/rclcpp_components/node_main_wheel_kinematics_node.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wheel_kinematics_node.dir/rclcpp_components/node_main_wheel_kinematics_node.cpp.o -MF CMakeFiles/wheel_kinematics_node.dir/rclcpp_components/node_main_wheel_kinematics_node.cpp.o.d -o CMakeFiles/wheel_kinematics_node.dir/rclcpp_components/node_main_wheel_kinematics_node.cpp.o -c /home/tsosh/auto_ws/build/robot_navigation/rclcpp_components/node_main_wheel_kinematics_node.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/robot6/ros2_autodrive/build/robot_navigation/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/wheel_kinematics_node.dir/rclcpp_components/node_main_wheel_kinematics_node.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wheel_kinematics_node.dir/rclcpp_components/node_main_wheel_kinematics_node.cpp.o -MF CMakeFiles/wheel_kinematics_node.dir/rclcpp_components/node_main_wheel_kinematics_node.cpp.o.d -o CMakeFiles/wheel_kinematics_node.dir/rclcpp_components/node_main_wheel_kinematics_node.cpp.o -c /home/robot6/ros2_autodrive/build/robot_navigation/rclcpp_components/node_main_wheel_kinematics_node.cpp
 
 CMakeFiles/wheel_kinematics_node.dir/rclcpp_components/node_main_wheel_kinematics_node.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/wheel_kinematics_node.dir/rclcpp_components/node_main_wheel_kinematics_node.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/tsosh/auto_ws/build/robot_navigation/rclcpp_components/node_main_wheel_kinematics_node.cpp > CMakeFiles/wheel_kinematics_node.dir/rclcpp_components/node_main_wheel_kinematics_node.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/robot6/ros2_autodrive/build/robot_navigation/rclcpp_components/node_main_wheel_kinematics_node.cpp > CMakeFiles/wheel_kinematics_node.dir/rclcpp_components/node_main_wheel_kinematics_node.cpp.i
 
 CMakeFiles/wheel_kinematics_node.dir/rclcpp_components/node_main_wheel_kinematics_node.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/wheel_kinematics_node.dir/rclcpp_components/node_main_wheel_kinematics_node.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/tsosh/auto_ws/build/robot_navigation/rclcpp_components/node_main_wheel_kinematics_node.cpp -o CMakeFiles/wheel_kinematics_node.dir/rclcpp_components/node_main_wheel_kinematics_node.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/robot6/ros2_autodrive/build/robot_navigation/rclcpp_components/node_main_wheel_kinematics_node.cpp -o CMakeFiles/wheel_kinematics_node.dir/rclcpp_components/node_main_wheel_kinematics_node.cpp.s
 
 # Object files for target wheel_kinematics_node
 wheel_kinematics_node_OBJECTS = \
@@ -93,7 +93,7 @@ wheel_kinematics_node_EXTERNAL_OBJECTS =
 wheel_kinematics_node: CMakeFiles/wheel_kinematics_node.dir/rclcpp_components/node_main_wheel_kinematics_node.cpp.o
 wheel_kinematics_node: CMakeFiles/wheel_kinematics_node.dir/build.make
 wheel_kinematics_node: /opt/ros/jazzy/lib/libclass_loader.so
-wheel_kinematics_node: /usr/lib/x86_64-linux-gnu/libconsole_bridge.so.1.0
+wheel_kinematics_node: /usr/lib/aarch64-linux-gnu/libconsole_bridge.so.1.0
 wheel_kinematics_node: /opt/ros/jazzy/lib/librclcpp.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/liblibstatistics_collector.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/librcl.so
@@ -106,22 +106,13 @@ wheel_kinematics_node: /opt/ros/jazzy/lib/libtype_description_interfaces__rosidl
 wheel_kinematics_node: /opt/ros/jazzy/lib/libtype_description_interfaces__rosidl_generator_py.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/libtype_description_interfaces__rosidl_typesupport_c.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/libtype_description_interfaces__rosidl_generator_c.so
-wheel_kinematics_node: /opt/ros/jazzy/lib/librcl_yaml_param_parser.so
-wheel_kinematics_node: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_fastrtps_c.so
-wheel_kinematics_node: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_fastrtps_cpp.so
-wheel_kinematics_node: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_introspection_c.so
-wheel_kinematics_node: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_introspection_cpp.so
-wheel_kinematics_node: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_cpp.so
-wheel_kinematics_node: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_generator_py.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/librcl_interfaces__rosidl_typesupport_fastrtps_c.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/librcl_interfaces__rosidl_typesupport_introspection_c.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/librcl_interfaces__rosidl_typesupport_fastrtps_cpp.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/librcl_interfaces__rosidl_typesupport_introspection_cpp.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/librcl_interfaces__rosidl_typesupport_cpp.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/librcl_interfaces__rosidl_generator_py.so
-wheel_kinematics_node: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_c.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/librcl_interfaces__rosidl_typesupport_c.so
-wheel_kinematics_node: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_generator_c.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/librcl_interfaces__rosidl_generator_c.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_fastrtps_c.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_introspection_c.so
@@ -130,6 +121,15 @@ wheel_kinematics_node: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_in
 wheel_kinematics_node: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_cpp.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/libservice_msgs__rosidl_typesupport_c.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/libservice_msgs__rosidl_generator_c.so
+wheel_kinematics_node: /opt/ros/jazzy/lib/librcl_yaml_param_parser.so
+wheel_kinematics_node: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_fastrtps_c.so
+wheel_kinematics_node: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_fastrtps_cpp.so
+wheel_kinematics_node: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_introspection_c.so
+wheel_kinematics_node: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_introspection_cpp.so
+wheel_kinematics_node: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_cpp.so
+wheel_kinematics_node: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_generator_py.so
+wheel_kinematics_node: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_typesupport_c.so
+wheel_kinematics_node: /opt/ros/jazzy/lib/librosgraph_msgs__rosidl_generator_c.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/libstatistics_msgs__rosidl_typesupport_fastrtps_c.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/libstatistics_msgs__rosidl_typesupport_fastrtps_cpp.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/libstatistics_msgs__rosidl_typesupport_introspection_c.so
@@ -143,7 +143,7 @@ wheel_kinematics_node: /opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupp
 wheel_kinematics_node: /opt/ros/jazzy/lib/librosidl_typesupport_fastrtps_cpp.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/librmw.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/librosidl_dynamic_typesupport.so
-wheel_kinematics_node: /opt/ros/jazzy/lib/libfastcdr.so.2.2.8
+wheel_kinematics_node: /opt/ros/jazzy/lib/libfastcdr.so.2.2.5
 wheel_kinematics_node: /opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_introspection_cpp.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/librosidl_typesupport_introspection_cpp.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/librosidl_typesupport_introspection_c.so
@@ -161,7 +161,7 @@ wheel_kinematics_node: /opt/ros/jazzy/lib/libtracetools.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/librcl_logging_interface.so
 wheel_kinematics_node: /opt/ros/jazzy/lib/librcutils.so
 wheel_kinematics_node: CMakeFiles/wheel_kinematics_node.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/tsosh/auto_ws/build/robot_navigation/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable wheel_kinematics_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/robot6/ros2_autodrive/build/robot_navigation/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable wheel_kinematics_node"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/wheel_kinematics_node.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -173,6 +173,6 @@ CMakeFiles/wheel_kinematics_node.dir/clean:
 .PHONY : CMakeFiles/wheel_kinematics_node.dir/clean
 
 CMakeFiles/wheel_kinematics_node.dir/depend:
-	cd /home/tsosh/auto_ws/build/robot_navigation && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/tsosh/auto_ws/src/robot_navigation /home/tsosh/auto_ws/src/robot_navigation /home/tsosh/auto_ws/build/robot_navigation /home/tsosh/auto_ws/build/robot_navigation /home/tsosh/auto_ws/build/robot_navigation/CMakeFiles/wheel_kinematics_node.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/robot6/ros2_autodrive/build/robot_navigation && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/robot6/ros2_autodrive/src/robot_navigation /home/robot6/ros2_autodrive/src/robot_navigation /home/robot6/ros2_autodrive/build/robot_navigation /home/robot6/ros2_autodrive/build/robot_navigation /home/robot6/ros2_autodrive/build/robot_navigation/CMakeFiles/wheel_kinematics_node.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/wheel_kinematics_node.dir/depend
 

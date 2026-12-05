@@ -1,1 +1,1 @@
-/home/tsosh/auto_ws/build/robot_navigation/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/robot_navigation
+rclcpp;std_msgs;urdf;rclcpp_components;ament_index_cpp;geometry_msgs;nav_msgs;sensor_msgs;tf2;tf2_ros;visualization_msgs;std_srvs;joy;robot_controller;launch_ros;launch_xml;ament_lint_auto;ament_lint_common

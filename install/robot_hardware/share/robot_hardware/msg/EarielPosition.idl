@@ -1,1 +1,16 @@
-/home/tsosh/auto_ws/build/robot_hardware/rosidl_adapter/robot_hardware/msg/EarielPosition.idl
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from robot_hardware/msg/EarielPosition.msg
+// generated code does not contain a copyright notice
+
+
+module robot_hardware {
+  module msg {
+    @verbatim (language="comment", text=
+      "Raw counts from CAN ID 0x103.")
+    struct EarielPosition {
+      int32 x;
+
+      int32 y;
+    };
+  };
+};

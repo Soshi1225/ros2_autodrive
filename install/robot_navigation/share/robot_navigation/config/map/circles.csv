@@ -1,1 +1,1 @@
-/home/tsosh/auto_ws/src/robot_navigation/config/map/circles.csv
+center_x,center_y,center_z,radius,start_angle,end_angle

@@ -1,0 +1,65 @@
+[0.015s] Invoking command in '/home/robot6/ros2_autodrive/build/robot_sim': CMAKE_PREFIX_PATH=/home/robot6/ros2_autodrive/install/robot_navigation:/home/robot6/ros2_autodrive/install/robot_description:/home/robot6/ros2_autodrive/install/robot_controller:/home/robot6/ros2_autodrive/install/robot_sim:/home/robot6/ros2_autodrive/install/robot_hardware:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/robot6/ros2_autodrive/install/robot_navigation/lib:/home/robot6/ros2_autodrive/install/robot_controller/lib:/home/robot6/ros2_autodrive/install/robot_sim/lib:/home/robot6/ros2_autodrive/install/robot_hardware/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib /usr/bin/cmake /home/robot6/ros2_autodrive/src/robot_sim -DCMAKE_INSTALL_PREFIX=/home/robot6/ros2_autodrive/install/robot_sim
+[0.130s] -- The C compiler identification is GNU 13.3.0
+[0.246s] -- The CXX compiler identification is GNU 13.3.0
+[0.277s] -- Detecting C compiler ABI info
+[0.504s] -- Detecting C compiler ABI info - done
+[0.520s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.520s] -- Detecting C compile features
+[0.521s] -- Detecting C compile features - done
+[0.539s] -- Detecting CXX compiler ABI info
+[0.820s] -- Detecting CXX compiler ABI info - done
+[0.836s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.836s] -- Detecting CXX compile features
+[0.837s] -- Detecting CXX compile features - done
+[0.845s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.121s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.326s] -- Found ament_index_cpp: 1.8.1 (/opt/ros/jazzy/share/ament_index_cpp/cmake)
+[1.328s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[1.394s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.417s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.445s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.475s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.548s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[1.605s] -- Found rclcpp: 28.1.10 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.686s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.690s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.859s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.890s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.933s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.038s] -- Found urdf: 2.10.0 (/opt/ros/jazzy/share/urdf/cmake)
+[2.078s] -- Found rclcpp_components: 28.1.10 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[2.117s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[2.149s] -- Found tf2_ros: 0.36.12 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[2.277s] -- Found robot_navigation: 0.0.0 (/home/robot6/ros2_autodrive/install/robot_navigation/share/robot_navigation/cmake)
+[2.439s] -- Configuring done (2.4s)
+[2.469s] -- Generating done (0.0s)
+[2.479s] -- Build files have been written to: /home/robot6/ros2_autodrive/build/robot_sim
+[2.514s] Invoked command in '/home/robot6/ros2_autodrive/build/robot_sim' returned '0': CMAKE_PREFIX_PATH=/home/robot6/ros2_autodrive/install/robot_navigation:/home/robot6/ros2_autodrive/install/robot_description:/home/robot6/ros2_autodrive/install/robot_controller:/home/robot6/ros2_autodrive/install/robot_sim:/home/robot6/ros2_autodrive/install/robot_hardware:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/robot6/ros2_autodrive/install/robot_navigation/lib:/home/robot6/ros2_autodrive/install/robot_controller/lib:/home/robot6/ros2_autodrive/install/robot_sim/lib:/home/robot6/ros2_autodrive/install/robot_hardware/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib /usr/bin/cmake /home/robot6/ros2_autodrive/src/robot_sim -DCMAKE_INSTALL_PREFIX=/home/robot6/ros2_autodrive/install/robot_sim
+[2.519s] Invoking command in '/home/robot6/ros2_autodrive/build/robot_sim': CMAKE_PREFIX_PATH=/home/robot6/ros2_autodrive/install/robot_navigation:/home/robot6/ros2_autodrive/install/robot_description:/home/robot6/ros2_autodrive/install/robot_controller:/home/robot6/ros2_autodrive/install/robot_sim:/home/robot6/ros2_autodrive/install/robot_hardware:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/robot6/ros2_autodrive/install/robot_navigation/lib:/home/robot6/ros2_autodrive/install/robot_controller/lib:/home/robot6/ros2_autodrive/install/robot_sim/lib:/home/robot6/ros2_autodrive/install/robot_hardware/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib /usr/bin/cmake --build /home/robot6/ros2_autodrive/build/robot_sim -- -j4 -l4
+[2.642s] [ 50%] [32mBuilding CXX object CMakeFiles/rviz_base_sim_component.dir/src/rviz_base_sim.cpp.o[0m
+[27.549s] [100%] [32m[1mLinking CXX shared library librviz_base_sim_component.so[0m
+[29.692s] [100%] Built target rviz_base_sim_component
+[29.713s] Invoked command in '/home/robot6/ros2_autodrive/build/robot_sim' returned '0': CMAKE_PREFIX_PATH=/home/robot6/ros2_autodrive/install/robot_navigation:/home/robot6/ros2_autodrive/install/robot_description:/home/robot6/ros2_autodrive/install/robot_controller:/home/robot6/ros2_autodrive/install/robot_sim:/home/robot6/ros2_autodrive/install/robot_hardware:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/robot6/ros2_autodrive/install/robot_navigation/lib:/home/robot6/ros2_autodrive/install/robot_controller/lib:/home/robot6/ros2_autodrive/install/robot_sim/lib:/home/robot6/ros2_autodrive/install/robot_hardware/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib /usr/bin/cmake --build /home/robot6/ros2_autodrive/build/robot_sim -- -j4 -l4
+[29.715s] Invoking command in '/home/robot6/ros2_autodrive/build/robot_sim': CMAKE_PREFIX_PATH=/home/robot6/ros2_autodrive/install/robot_navigation:/home/robot6/ros2_autodrive/install/robot_description:/home/robot6/ros2_autodrive/install/robot_controller:/home/robot6/ros2_autodrive/install/robot_sim:/home/robot6/ros2_autodrive/install/robot_hardware:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/robot6/ros2_autodrive/install/robot_navigation/lib:/home/robot6/ros2_autodrive/install/robot_controller/lib:/home/robot6/ros2_autodrive/install/robot_sim/lib:/home/robot6/ros2_autodrive/install/robot_hardware/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib /usr/bin/cmake --install /home/robot6/ros2_autodrive/build/robot_sim
+[29.730s] -- Install configuration: ""
+[29.731s] -- Installing: /home/robot6/ros2_autodrive/install/robot_sim/lib/librviz_base_sim_component.so
+[29.749s] -- Set non-toolchain portion of runtime path of "/home/robot6/ros2_autodrive/install/robot_sim/lib/librviz_base_sim_component.so" to ""
+[29.749s] -- Installing: /home/robot6/ros2_autodrive/install/robot_sim/share/robot_sim/launch
+[29.750s] -- Installing: /home/robot6/ros2_autodrive/install/robot_sim/share/robot_sim/launch/sim.launch.xml
+[29.750s] -- Installing: /home/robot6/ros2_autodrive/install/robot_sim/share/ament_index/resource_index/package_run_dependencies/robot_sim
+[29.750s] -- Installing: /home/robot6/ros2_autodrive/install/robot_sim/share/ament_index/resource_index/parent_prefix_path/robot_sim
+[29.750s] -- Installing: /home/robot6/ros2_autodrive/install/robot_sim/share/robot_sim/environment/ament_prefix_path.sh
+[29.750s] -- Installing: /home/robot6/ros2_autodrive/install/robot_sim/share/robot_sim/environment/ament_prefix_path.dsv
+[29.750s] -- Installing: /home/robot6/ros2_autodrive/install/robot_sim/share/robot_sim/environment/path.sh
+[29.750s] -- Installing: /home/robot6/ros2_autodrive/install/robot_sim/share/robot_sim/environment/path.dsv
+[29.751s] -- Installing: /home/robot6/ros2_autodrive/install/robot_sim/share/robot_sim/local_setup.bash
+[29.751s] -- Installing: /home/robot6/ros2_autodrive/install/robot_sim/share/robot_sim/local_setup.sh
+[29.751s] -- Installing: /home/robot6/ros2_autodrive/install/robot_sim/share/robot_sim/local_setup.zsh
+[29.751s] -- Installing: /home/robot6/ros2_autodrive/install/robot_sim/share/robot_sim/local_setup.dsv
+[29.752s] -- Installing: /home/robot6/ros2_autodrive/install/robot_sim/share/robot_sim/package.dsv
+[29.752s] -- Installing: /home/robot6/ros2_autodrive/install/robot_sim/share/ament_index/resource_index/packages/robot_sim
+[29.752s] -- Installing: /home/robot6/ros2_autodrive/install/robot_sim/share/ament_index/resource_index/rclcpp_components/robot_sim
+[29.752s] -- Installing: /home/robot6/ros2_autodrive/install/robot_sim/share/robot_sim/cmake/robot_simConfig.cmake
+[29.753s] -- Installing: /home/robot6/ros2_autodrive/install/robot_sim/share/robot_sim/cmake/robot_simConfig-version.cmake
+[29.753s] -- Installing: /home/robot6/ros2_autodrive/install/robot_sim/share/robot_sim/package.xml
+[29.756s] Invoked command in '/home/robot6/ros2_autodrive/build/robot_sim' returned '0': CMAKE_PREFIX_PATH=/home/robot6/ros2_autodrive/install/robot_navigation:/home/robot6/ros2_autodrive/install/robot_description:/home/robot6/ros2_autodrive/install/robot_controller:/home/robot6/ros2_autodrive/install/robot_sim:/home/robot6/ros2_autodrive/install/robot_hardware:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/robot6/ros2_autodrive/install/robot_navigation/lib:/home/robot6/ros2_autodrive/install/robot_controller/lib:/home/robot6/ros2_autodrive/install/robot_sim/lib:/home/robot6/ros2_autodrive/install/robot_hardware/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib /usr/bin/cmake --install /home/robot6/ros2_autodrive/build/robot_sim

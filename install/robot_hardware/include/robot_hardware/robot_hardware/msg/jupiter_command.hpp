@@ -1,1 +1,12 @@
-/home/tsosh/auto_ws/build/robot_hardware/rosidl_generator_cpp/robot_hardware/msg/jupiter_command.hpp
+// generated from rosidl_generator_cpp/resource/idl.hpp.em
+// generated code does not contain a copyright notice
+
+#ifndef ROBOT_HARDWARE__MSG__JUPITER_COMMAND_HPP_
+#define ROBOT_HARDWARE__MSG__JUPITER_COMMAND_HPP_
+
+#include "robot_hardware/msg/detail/jupiter_command__struct.hpp"
+#include "robot_hardware/msg/detail/jupiter_command__builder.hpp"
+#include "robot_hardware/msg/detail/jupiter_command__traits.hpp"
+#include "robot_hardware/msg/detail/jupiter_command__type_support.hpp"
+
+#endif  // ROBOT_HARDWARE__MSG__JUPITER_COMMAND_HPP_

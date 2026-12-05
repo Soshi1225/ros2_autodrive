@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/tsosh/auto_ws/src/robot_hardware/CAN
+CMAKE_SOURCE_DIR = /home/robot6/ros2_autodrive/src/robot_hardware/CAN
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/tsosh/auto_ws/build/robot_hardware
+CMAKE_BINARY_DIR = /home/robot6/ros2_autodrive/build/robot_hardware
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -142,9 +142,9 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/tsosh/auto_ws/build/robot_hardware/CMakeFiles /home/tsosh/auto_ws/build/robot_hardware//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles /home/robot6/ros2_autodrive/build/robot_hardware//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/tsosh/auto_ws/build/robot_hardware/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/robot6/ros2_autodrive/build/robot_hardware/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -328,17 +328,17 @@ robot_hardware__rosidl_typesupport_cpp/fast:
 .PHONY : robot_hardware__rosidl_typesupport_cpp/fast
 
 #=============================================================================
-# Target rules for targets named ament_cmake_python_symlink_robot_hardware
+# Target rules for targets named ament_cmake_python_copy_robot_hardware
 
 # Build rule for target.
-ament_cmake_python_symlink_robot_hardware: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 ament_cmake_python_symlink_robot_hardware
-.PHONY : ament_cmake_python_symlink_robot_hardware
+ament_cmake_python_copy_robot_hardware: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 ament_cmake_python_copy_robot_hardware
+.PHONY : ament_cmake_python_copy_robot_hardware
 
 # fast build rule for target.
-ament_cmake_python_symlink_robot_hardware/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ament_cmake_python_symlink_robot_hardware.dir/build.make CMakeFiles/ament_cmake_python_symlink_robot_hardware.dir/build
-.PHONY : ament_cmake_python_symlink_robot_hardware/fast
+ament_cmake_python_copy_robot_hardware/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ament_cmake_python_copy_robot_hardware.dir/build.make CMakeFiles/ament_cmake_python_copy_robot_hardware.dir/build
+.PHONY : ament_cmake_python_copy_robot_hardware/fast
 
 #=============================================================================
 # Target rules for targets named ament_cmake_python_build_robot_hardware_egg
@@ -454,21 +454,8 @@ robot_hardware__py: cmake_check_build_system
 
 # fast build rule for target.
 robot_hardware__py/fast:
-	$(MAKE) $(MAKESILENT) -f /home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/build.make /home/tsosh/auto_ws/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/build
+	$(MAKE) $(MAKESILENT) -f /home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/build.make /home/robot6/ros2_autodrive/build/robot_hardware/robot_hardware__py/CMakeFiles/robot_hardware__py.dir/build
 .PHONY : robot_hardware__py/fast
-
-#=============================================================================
-# Target rules for targets named robot_hardware__rs
-
-# Build rule for target.
-robot_hardware__rs: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 robot_hardware__rs
-.PHONY : robot_hardware__rs
-
-# fast build rule for target.
-robot_hardware__rs/fast:
-	$(MAKE) $(MAKESILENT) -f /home/tsosh/auto_ws/build/robot_hardware/robot_hardware__rs/CMakeFiles/robot_hardware__rs.dir/build.make /home/tsosh/auto_ws/build/robot_hardware/robot_hardware__rs/CMakeFiles/robot_hardware__rs.dir/build
-.PHONY : robot_hardware__rs/fast
 
 rclcpp_components/node_main_canable_node.o: rclcpp_components/node_main_canable_node.cpp.o
 .PHONY : rclcpp_components/node_main_canable_node.o
@@ -926,6 +913,150 @@ rosidl_generator_c/robot_hardware/msg/detail/jupiter_feedback__type_support.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_c.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/jupiter_feedback__type_support.c.s
 .PHONY : rosidl_generator_c/robot_hardware/msg/detail/jupiter_feedback__type_support.c.s
 
+rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__description.o: rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__description.c.o
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__description.o
+
+# target to build an object file
+rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__description.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_c.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__description.c.o
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__description.c.o
+
+rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__description.i: rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__description.c.i
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__description.i
+
+# target to preprocess a source file
+rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__description.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_c.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__description.c.i
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__description.c.i
+
+rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__description.s: rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__description.c.s
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__description.s
+
+# target to generate assembly for a file
+rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__description.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_c.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__description.c.s
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__description.c.s
+
+rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__functions.o: rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__functions.c.o
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__functions.o
+
+# target to build an object file
+rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__functions.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_c.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__functions.c.o
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__functions.c.o
+
+rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__functions.i: rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__functions.c.i
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__functions.i
+
+# target to preprocess a source file
+rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__functions.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_c.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__functions.c.i
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__functions.c.i
+
+rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__functions.s: rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__functions.c.s
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__functions.s
+
+# target to generate assembly for a file
+rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__functions.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_c.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__functions.c.s
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__functions.c.s
+
+rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__type_support.o: rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.o
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__type_support.o
+
+# target to build an object file
+rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_c.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.o
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.o
+
+rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__type_support.i: rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.i
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__type_support.i
+
+# target to preprocess a source file
+rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_c.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.i
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.i
+
+rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__type_support.s: rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.s
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__type_support.s
+
+# target to generate assembly for a file
+rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_c.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.s
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.s
+
+rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__description.o: rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__description.c.o
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__description.o
+
+# target to build an object file
+rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__description.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_c.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__description.c.o
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__description.c.o
+
+rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__description.i: rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__description.c.i
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__description.i
+
+# target to preprocess a source file
+rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__description.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_c.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__description.c.i
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__description.c.i
+
+rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__description.s: rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__description.c.s
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__description.s
+
+# target to generate assembly for a file
+rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__description.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_c.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__description.c.s
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__description.c.s
+
+rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__functions.o: rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__functions.c.o
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__functions.o
+
+# target to build an object file
+rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__functions.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_c.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__functions.c.o
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__functions.c.o
+
+rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__functions.i: rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__functions.c.i
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__functions.i
+
+# target to preprocess a source file
+rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__functions.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_c.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__functions.c.i
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__functions.c.i
+
+rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__functions.s: rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__functions.c.s
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__functions.s
+
+# target to generate assembly for a file
+rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__functions.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_c.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__functions.c.s
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__functions.c.s
+
+rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__type_support.o: rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.o
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__type_support.o
+
+# target to build an object file
+rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_c.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.o
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.o
+
+rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__type_support.i: rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.i
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__type_support.i
+
+# target to preprocess a source file
+rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_c.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.i
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.i
+
+rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__type_support.s: rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.s
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__type_support.s
+
+# target to generate assembly for a file
+rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_c.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_c.dir/rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.s
+.PHONY : rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.s
+
 rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_c.o: rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_c.c.o
 .PHONY : rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_c.o
 
@@ -1142,6 +1273,54 @@ rosidl_generator_py/robot_hardware/msg/_jupiter_feedback_s.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_py.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_py.dir/rosidl_generator_py/robot_hardware/msg/_jupiter_feedback_s.c.s
 .PHONY : rosidl_generator_py/robot_hardware/msg/_jupiter_feedback_s.c.s
 
+rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.o: rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.c.o
+.PHONY : rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.o
+
+# target to build an object file
+rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_py.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_py.dir/rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.c.o
+.PHONY : rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.c.o
+
+rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.i: rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.c.i
+.PHONY : rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.i
+
+# target to preprocess a source file
+rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_py.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_py.dir/rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.c.i
+.PHONY : rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.c.i
+
+rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.s: rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.c.s
+.PHONY : rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.s
+
+# target to generate assembly for a file
+rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_py.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_py.dir/rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.c.s
+.PHONY : rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.c.s
+
+rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.o: rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.c.o
+.PHONY : rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.o
+
+# target to build an object file
+rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_py.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_py.dir/rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.c.o
+.PHONY : rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.c.o
+
+rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.i: rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.c.i
+.PHONY : rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.i
+
+# target to preprocess a source file
+rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_py.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_py.dir/rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.c.i
+.PHONY : rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.c.i
+
+rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.s: rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.c.s
+.PHONY : rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.s
+
+# target to generate assembly for a file
+rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_generator_py.dir/build.make CMakeFiles/robot_hardware__rosidl_generator_py.dir/rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.c.s
+.PHONY : rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.c.s
+
 rosidl_typesupport_c/robot_hardware/msg/can_frame__type_support.o: rosidl_typesupport_c/robot_hardware/msg/can_frame__type_support.cpp.o
 .PHONY : rosidl_typesupport_c/robot_hardware/msg/can_frame__type_support.o
 
@@ -1285,6 +1464,54 @@ rosidl_typesupport_c/robot_hardware/msg/jupiter_feedback__type_support.s: rosidl
 rosidl_typesupport_c/robot_hardware/msg/jupiter_feedback__type_support.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_c.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_hardware/msg/jupiter_feedback__type_support.cpp.s
 .PHONY : rosidl_typesupport_c/robot_hardware/msg/jupiter_feedback__type_support.cpp.s
+
+rosidl_typesupport_c/robot_hardware/msg/oberon_encoders__type_support.o: rosidl_typesupport_c/robot_hardware/msg/oberon_encoders__type_support.cpp.o
+.PHONY : rosidl_typesupport_c/robot_hardware/msg/oberon_encoders__type_support.o
+
+# target to build an object file
+rosidl_typesupport_c/robot_hardware/msg/oberon_encoders__type_support.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_c.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_hardware/msg/oberon_encoders__type_support.cpp.o
+.PHONY : rosidl_typesupport_c/robot_hardware/msg/oberon_encoders__type_support.cpp.o
+
+rosidl_typesupport_c/robot_hardware/msg/oberon_encoders__type_support.i: rosidl_typesupport_c/robot_hardware/msg/oberon_encoders__type_support.cpp.i
+.PHONY : rosidl_typesupport_c/robot_hardware/msg/oberon_encoders__type_support.i
+
+# target to preprocess a source file
+rosidl_typesupport_c/robot_hardware/msg/oberon_encoders__type_support.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_c.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_hardware/msg/oberon_encoders__type_support.cpp.i
+.PHONY : rosidl_typesupport_c/robot_hardware/msg/oberon_encoders__type_support.cpp.i
+
+rosidl_typesupport_c/robot_hardware/msg/oberon_encoders__type_support.s: rosidl_typesupport_c/robot_hardware/msg/oberon_encoders__type_support.cpp.s
+.PHONY : rosidl_typesupport_c/robot_hardware/msg/oberon_encoders__type_support.s
+
+# target to generate assembly for a file
+rosidl_typesupport_c/robot_hardware/msg/oberon_encoders__type_support.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_c.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_hardware/msg/oberon_encoders__type_support.cpp.s
+.PHONY : rosidl_typesupport_c/robot_hardware/msg/oberon_encoders__type_support.cpp.s
+
+rosidl_typesupport_c/robot_hardware/msg/power_board_feedback__type_support.o: rosidl_typesupport_c/robot_hardware/msg/power_board_feedback__type_support.cpp.o
+.PHONY : rosidl_typesupport_c/robot_hardware/msg/power_board_feedback__type_support.o
+
+# target to build an object file
+rosidl_typesupport_c/robot_hardware/msg/power_board_feedback__type_support.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_c.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_hardware/msg/power_board_feedback__type_support.cpp.o
+.PHONY : rosidl_typesupport_c/robot_hardware/msg/power_board_feedback__type_support.cpp.o
+
+rosidl_typesupport_c/robot_hardware/msg/power_board_feedback__type_support.i: rosidl_typesupport_c/robot_hardware/msg/power_board_feedback__type_support.cpp.i
+.PHONY : rosidl_typesupport_c/robot_hardware/msg/power_board_feedback__type_support.i
+
+# target to preprocess a source file
+rosidl_typesupport_c/robot_hardware/msg/power_board_feedback__type_support.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_c.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_hardware/msg/power_board_feedback__type_support.cpp.i
+.PHONY : rosidl_typesupport_c/robot_hardware/msg/power_board_feedback__type_support.cpp.i
+
+rosidl_typesupport_c/robot_hardware/msg/power_board_feedback__type_support.s: rosidl_typesupport_c/robot_hardware/msg/power_board_feedback__type_support.cpp.s
+.PHONY : rosidl_typesupport_c/robot_hardware/msg/power_board_feedback__type_support.s
+
+# target to generate assembly for a file
+rosidl_typesupport_c/robot_hardware/msg/power_board_feedback__type_support.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_c.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_hardware/msg/power_board_feedback__type_support.cpp.s
+.PHONY : rosidl_typesupport_c/robot_hardware/msg/power_board_feedback__type_support.cpp.s
 
 rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.o: rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.cpp.o
 .PHONY : rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.o
@@ -1430,6 +1657,54 @@ rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.s
 .PHONY : rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.cpp.s
 
+rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.o: rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.o
+.PHONY : rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.o
+
+# target to build an object file
+rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.o
+.PHONY : rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.o
+
+rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.i: rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.i
+.PHONY : rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.i
+
+# target to preprocess a source file
+rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.i
+.PHONY : rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.i
+
+rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.s: rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.s
+.PHONY : rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.s
+
+# target to generate assembly for a file
+rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.s
+.PHONY : rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.cpp.s
+
+rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.o: rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.o
+.PHONY : rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.o
+
+# target to build an object file
+rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.o
+.PHONY : rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.o
+
+rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.i: rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.i
+.PHONY : rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.i
+
+# target to preprocess a source file
+rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.i
+.PHONY : rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.i
+
+rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.s: rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.s
+.PHONY : rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.s
+
+# target to generate assembly for a file
+rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.s
+.PHONY : rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.cpp.s
+
 rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/can_frame__type_support_c.o: rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/can_frame__type_support_c.cpp.o
 .PHONY : rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/can_frame__type_support_c.o
 
@@ -1573,6 +1848,54 @@ rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/jupiter_feedback__type_s
 rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/jupiter_feedback__type_support_c.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/jupiter_feedback__type_support_c.cpp.s
 .PHONY : rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/jupiter_feedback__type_support_c.cpp.s
+
+rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.o: rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.cpp.o
+.PHONY : rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.o
+
+# target to build an object file
+rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.cpp.o
+.PHONY : rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.cpp.o
+
+rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.i: rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.cpp.i
+.PHONY : rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.i
+
+# target to preprocess a source file
+rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.cpp.i
+.PHONY : rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.cpp.i
+
+rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.s: rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.cpp.s
+.PHONY : rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.s
+
+# target to generate assembly for a file
+rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.cpp.s
+.PHONY : rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.cpp.s
+
+rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.o: rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.cpp.o
+.PHONY : rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.o
+
+# target to build an object file
+rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.cpp.o
+.PHONY : rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.cpp.o
+
+rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.i: rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.cpp.i
+.PHONY : rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.i
+
+# target to preprocess a source file
+rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.cpp.i
+.PHONY : rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.cpp.i
+
+rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.s: rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.cpp.s
+.PHONY : rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.s
+
+# target to generate assembly for a file
+rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.cpp.s
+.PHONY : rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.cpp.s
 
 rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/can_frame__type_support.o: rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/can_frame__type_support.cpp.o
 .PHONY : rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/can_frame__type_support.o
@@ -1718,6 +2041,54 @@ rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/jupiter_f
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_cpp.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/jupiter_feedback__type_support.cpp.s
 .PHONY : rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/jupiter_feedback__type_support.cpp.s
 
+rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/oberon_encoders__type_support.o: rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/oberon_encoders__type_support.cpp.o
+.PHONY : rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/oberon_encoders__type_support.o
+
+# target to build an object file
+rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/oberon_encoders__type_support.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_cpp.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/oberon_encoders__type_support.cpp.o
+.PHONY : rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/oberon_encoders__type_support.cpp.o
+
+rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/oberon_encoders__type_support.i: rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/oberon_encoders__type_support.cpp.i
+.PHONY : rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/oberon_encoders__type_support.i
+
+# target to preprocess a source file
+rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/oberon_encoders__type_support.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_cpp.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/oberon_encoders__type_support.cpp.i
+.PHONY : rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/oberon_encoders__type_support.cpp.i
+
+rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/oberon_encoders__type_support.s: rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/oberon_encoders__type_support.cpp.s
+.PHONY : rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/oberon_encoders__type_support.s
+
+# target to generate assembly for a file
+rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/oberon_encoders__type_support.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_cpp.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/oberon_encoders__type_support.cpp.s
+.PHONY : rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/oberon_encoders__type_support.cpp.s
+
+rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/power_board_feedback__type_support.o: rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/power_board_feedback__type_support.cpp.o
+.PHONY : rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/power_board_feedback__type_support.o
+
+# target to build an object file
+rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/power_board_feedback__type_support.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_cpp.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/power_board_feedback__type_support.cpp.o
+.PHONY : rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/power_board_feedback__type_support.cpp.o
+
+rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/power_board_feedback__type_support.i: rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/power_board_feedback__type_support.cpp.i
+.PHONY : rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/power_board_feedback__type_support.i
+
+# target to preprocess a source file
+rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/power_board_feedback__type_support.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_cpp.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/power_board_feedback__type_support.cpp.i
+.PHONY : rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/power_board_feedback__type_support.cpp.i
+
+rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/power_board_feedback__type_support.s: rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/power_board_feedback__type_support.cpp.s
+.PHONY : rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/power_board_feedback__type_support.s
+
+# target to generate assembly for a file
+rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/power_board_feedback__type_support.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_cpp.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/power_board_feedback__type_support.cpp.s
+.PHONY : rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/power_board_feedback__type_support.cpp.s
+
 rosidl_typesupport_introspection_c/robot_hardware/msg/detail/can_frame__type_support.o: rosidl_typesupport_introspection_c/robot_hardware/msg/detail/can_frame__type_support.c.o
 .PHONY : rosidl_typesupport_introspection_c/robot_hardware/msg/detail/can_frame__type_support.o
 
@@ -1861,6 +2232,54 @@ rosidl_typesupport_introspection_c/robot_hardware/msg/detail/jupiter_feedback__t
 rosidl_typesupport_introspection_c/robot_hardware/msg/detail/jupiter_feedback__type_support.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_introspection_c.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_hardware/msg/detail/jupiter_feedback__type_support.c.s
 .PHONY : rosidl_typesupport_introspection_c/robot_hardware/msg/detail/jupiter_feedback__type_support.c.s
+
+rosidl_typesupport_introspection_c/robot_hardware/msg/detail/oberon_encoders__type_support.o: rosidl_typesupport_introspection_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.o
+.PHONY : rosidl_typesupport_introspection_c/robot_hardware/msg/detail/oberon_encoders__type_support.o
+
+# target to build an object file
+rosidl_typesupport_introspection_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_introspection_c.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.o
+.PHONY : rosidl_typesupport_introspection_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.o
+
+rosidl_typesupport_introspection_c/robot_hardware/msg/detail/oberon_encoders__type_support.i: rosidl_typesupport_introspection_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.i
+.PHONY : rosidl_typesupport_introspection_c/robot_hardware/msg/detail/oberon_encoders__type_support.i
+
+# target to preprocess a source file
+rosidl_typesupport_introspection_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_introspection_c.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.i
+.PHONY : rosidl_typesupport_introspection_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.i
+
+rosidl_typesupport_introspection_c/robot_hardware/msg/detail/oberon_encoders__type_support.s: rosidl_typesupport_introspection_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.s
+.PHONY : rosidl_typesupport_introspection_c/robot_hardware/msg/detail/oberon_encoders__type_support.s
+
+# target to generate assembly for a file
+rosidl_typesupport_introspection_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_introspection_c.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.s
+.PHONY : rosidl_typesupport_introspection_c/robot_hardware/msg/detail/oberon_encoders__type_support.c.s
+
+rosidl_typesupport_introspection_c/robot_hardware/msg/detail/power_board_feedback__type_support.o: rosidl_typesupport_introspection_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.o
+.PHONY : rosidl_typesupport_introspection_c/robot_hardware/msg/detail/power_board_feedback__type_support.o
+
+# target to build an object file
+rosidl_typesupport_introspection_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_introspection_c.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.o
+.PHONY : rosidl_typesupport_introspection_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.o
+
+rosidl_typesupport_introspection_c/robot_hardware/msg/detail/power_board_feedback__type_support.i: rosidl_typesupport_introspection_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.i
+.PHONY : rosidl_typesupport_introspection_c/robot_hardware/msg/detail/power_board_feedback__type_support.i
+
+# target to preprocess a source file
+rosidl_typesupport_introspection_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_introspection_c.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.i
+.PHONY : rosidl_typesupport_introspection_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.i
+
+rosidl_typesupport_introspection_c/robot_hardware/msg/detail/power_board_feedback__type_support.s: rosidl_typesupport_introspection_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.s
+.PHONY : rosidl_typesupport_introspection_c/robot_hardware/msg/detail/power_board_feedback__type_support.s
+
+# target to generate assembly for a file
+rosidl_typesupport_introspection_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_introspection_c.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.s
+.PHONY : rosidl_typesupport_introspection_c/robot_hardware/msg/detail/power_board_feedback__type_support.c.s
 
 rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/can_frame__type_support.o: rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/can_frame__type_support.cpp.o
 .PHONY : rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/can_frame__type_support.o
@@ -2006,6 +2425,54 @@ rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/jupiter_feedback_
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/jupiter_feedback__type_support.cpp.s
 .PHONY : rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/jupiter_feedback__type_support.cpp.s
 
+rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.o: rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.cpp.o
+.PHONY : rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.o
+
+# target to build an object file
+rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.cpp.o
+.PHONY : rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.cpp.o
+
+rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.i: rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.cpp.i
+.PHONY : rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.i
+
+# target to preprocess a source file
+rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.cpp.i
+.PHONY : rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.cpp.i
+
+rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.s: rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.cpp.s
+.PHONY : rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.s
+
+# target to generate assembly for a file
+rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.cpp.s
+.PHONY : rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.cpp.s
+
+rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.o: rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.cpp.o
+.PHONY : rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.o
+
+# target to build an object file
+rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.cpp.o
+.PHONY : rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.cpp.o
+
+rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.i: rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.cpp.i
+.PHONY : rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.i
+
+# target to preprocess a source file
+rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.cpp.i
+.PHONY : rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.cpp.i
+
+rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.s: rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.cpp.s
+.PHONY : rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.s
+
+# target to generate assembly for a file
+rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/build.make CMakeFiles/robot_hardware__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.cpp.s
+.PHONY : rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.cpp.s
+
 src/canable.o: src/canable.cpp.o
 .PHONY : src/canable.o
 
@@ -2078,6 +2545,54 @@ src/jupiter.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/device_components.dir/build.make CMakeFiles/device_components.dir/src/jupiter.cpp.s
 .PHONY : src/jupiter.cpp.s
 
+src/oberon.o: src/oberon.cpp.o
+.PHONY : src/oberon.o
+
+# target to build an object file
+src/oberon.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/device_components.dir/build.make CMakeFiles/device_components.dir/src/oberon.cpp.o
+.PHONY : src/oberon.cpp.o
+
+src/oberon.i: src/oberon.cpp.i
+.PHONY : src/oberon.i
+
+# target to preprocess a source file
+src/oberon.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/device_components.dir/build.make CMakeFiles/device_components.dir/src/oberon.cpp.i
+.PHONY : src/oberon.cpp.i
+
+src/oberon.s: src/oberon.cpp.s
+.PHONY : src/oberon.s
+
+# target to generate assembly for a file
+src/oberon.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/device_components.dir/build.make CMakeFiles/device_components.dir/src/oberon.cpp.s
+.PHONY : src/oberon.cpp.s
+
+src/power_board.o: src/power_board.cpp.o
+.PHONY : src/power_board.o
+
+# target to build an object file
+src/power_board.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/device_components.dir/build.make CMakeFiles/device_components.dir/src/power_board.cpp.o
+.PHONY : src/power_board.cpp.o
+
+src/power_board.i: src/power_board.cpp.i
+.PHONY : src/power_board.i
+
+# target to preprocess a source file
+src/power_board.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/device_components.dir/build.make CMakeFiles/device_components.dir/src/power_board.cpp.i
+.PHONY : src/power_board.cpp.i
+
+src/power_board.s: src/power_board.cpp.s
+.PHONY : src/power_board.s
+
+# target to generate assembly for a file
+src/power_board.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/device_components.dir/build.make CMakeFiles/device_components.dir/src/power_board.cpp.s
+.PHONY : src/power_board.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -2092,12 +2607,11 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... test"
 	@echo "... ament_cmake_python_build_robot_hardware_egg"
-	@echo "... ament_cmake_python_symlink_robot_hardware"
+	@echo "... ament_cmake_python_copy_robot_hardware"
 	@echo "... robot_hardware"
 	@echo "... robot_hardware__cpp"
 	@echo "... robot_hardware__py"
 	@echo "... robot_hardware__rosidl_generator_type_description"
-	@echo "... robot_hardware__rs"
 	@echo "... robot_hardware_uninstall"
 	@echo "... uninstall"
 	@echo "... canable_component"
@@ -2171,6 +2685,24 @@ help:
 	@echo "... rosidl_generator_c/robot_hardware/msg/detail/jupiter_feedback__type_support.o"
 	@echo "... rosidl_generator_c/robot_hardware/msg/detail/jupiter_feedback__type_support.i"
 	@echo "... rosidl_generator_c/robot_hardware/msg/detail/jupiter_feedback__type_support.s"
+	@echo "... rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__description.o"
+	@echo "... rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__description.i"
+	@echo "... rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__description.s"
+	@echo "... rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__functions.o"
+	@echo "... rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__functions.i"
+	@echo "... rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__functions.s"
+	@echo "... rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__type_support.o"
+	@echo "... rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__type_support.i"
+	@echo "... rosidl_generator_c/robot_hardware/msg/detail/oberon_encoders__type_support.s"
+	@echo "... rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__description.o"
+	@echo "... rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__description.i"
+	@echo "... rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__description.s"
+	@echo "... rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__functions.o"
+	@echo "... rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__functions.i"
+	@echo "... rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__functions.s"
+	@echo "... rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__type_support.o"
+	@echo "... rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__type_support.i"
+	@echo "... rosidl_generator_c/robot_hardware/msg/detail/power_board_feedback__type_support.s"
 	@echo "... rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_c.o"
 	@echo "... rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_c.i"
 	@echo "... rosidl_generator_py/robot_hardware/_robot_hardware_s.ep.rosidl_typesupport_c.s"
@@ -2198,6 +2730,12 @@ help:
 	@echo "... rosidl_generator_py/robot_hardware/msg/_jupiter_feedback_s.o"
 	@echo "... rosidl_generator_py/robot_hardware/msg/_jupiter_feedback_s.i"
 	@echo "... rosidl_generator_py/robot_hardware/msg/_jupiter_feedback_s.s"
+	@echo "... rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.o"
+	@echo "... rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.i"
+	@echo "... rosidl_generator_py/robot_hardware/msg/_oberon_encoders_s.s"
+	@echo "... rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.o"
+	@echo "... rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.i"
+	@echo "... rosidl_generator_py/robot_hardware/msg/_power_board_feedback_s.s"
 	@echo "... rosidl_typesupport_c/robot_hardware/msg/can_frame__type_support.o"
 	@echo "... rosidl_typesupport_c/robot_hardware/msg/can_frame__type_support.i"
 	@echo "... rosidl_typesupport_c/robot_hardware/msg/can_frame__type_support.s"
@@ -2216,6 +2754,12 @@ help:
 	@echo "... rosidl_typesupport_c/robot_hardware/msg/jupiter_feedback__type_support.o"
 	@echo "... rosidl_typesupport_c/robot_hardware/msg/jupiter_feedback__type_support.i"
 	@echo "... rosidl_typesupport_c/robot_hardware/msg/jupiter_feedback__type_support.s"
+	@echo "... rosidl_typesupport_c/robot_hardware/msg/oberon_encoders__type_support.o"
+	@echo "... rosidl_typesupport_c/robot_hardware/msg/oberon_encoders__type_support.i"
+	@echo "... rosidl_typesupport_c/robot_hardware/msg/oberon_encoders__type_support.s"
+	@echo "... rosidl_typesupport_c/robot_hardware/msg/power_board_feedback__type_support.o"
+	@echo "... rosidl_typesupport_c/robot_hardware/msg/power_board_feedback__type_support.i"
+	@echo "... rosidl_typesupport_c/robot_hardware/msg/power_board_feedback__type_support.s"
 	@echo "... rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.o"
 	@echo "... rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.i"
 	@echo "... rosidl_typesupport_cpp/robot_hardware/msg/can_frame__type_support.s"
@@ -2234,6 +2778,12 @@ help:
 	@echo "... rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.o"
 	@echo "... rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.i"
 	@echo "... rosidl_typesupport_cpp/robot_hardware/msg/jupiter_feedback__type_support.s"
+	@echo "... rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.o"
+	@echo "... rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.i"
+	@echo "... rosidl_typesupport_cpp/robot_hardware/msg/oberon_encoders__type_support.s"
+	@echo "... rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.o"
+	@echo "... rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.i"
+	@echo "... rosidl_typesupport_cpp/robot_hardware/msg/power_board_feedback__type_support.s"
 	@echo "... rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/can_frame__type_support_c.o"
 	@echo "... rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/can_frame__type_support_c.i"
 	@echo "... rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/can_frame__type_support_c.s"
@@ -2252,6 +2802,12 @@ help:
 	@echo "... rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/jupiter_feedback__type_support_c.o"
 	@echo "... rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/jupiter_feedback__type_support_c.i"
 	@echo "... rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/jupiter_feedback__type_support_c.s"
+	@echo "... rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.o"
+	@echo "... rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.i"
+	@echo "... rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/oberon_encoders__type_support_c.s"
+	@echo "... rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.o"
+	@echo "... rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.i"
+	@echo "... rosidl_typesupport_fastrtps_c/robot_hardware/msg/detail/power_board_feedback__type_support_c.s"
 	@echo "... rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/can_frame__type_support.o"
 	@echo "... rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/can_frame__type_support.i"
 	@echo "... rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/can_frame__type_support.s"
@@ -2270,6 +2826,12 @@ help:
 	@echo "... rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/jupiter_feedback__type_support.o"
 	@echo "... rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/jupiter_feedback__type_support.i"
 	@echo "... rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/jupiter_feedback__type_support.s"
+	@echo "... rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/oberon_encoders__type_support.o"
+	@echo "... rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/oberon_encoders__type_support.i"
+	@echo "... rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/oberon_encoders__type_support.s"
+	@echo "... rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/power_board_feedback__type_support.o"
+	@echo "... rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/power_board_feedback__type_support.i"
+	@echo "... rosidl_typesupport_fastrtps_cpp/robot_hardware/msg/detail/dds_fastrtps/power_board_feedback__type_support.s"
 	@echo "... rosidl_typesupport_introspection_c/robot_hardware/msg/detail/can_frame__type_support.o"
 	@echo "... rosidl_typesupport_introspection_c/robot_hardware/msg/detail/can_frame__type_support.i"
 	@echo "... rosidl_typesupport_introspection_c/robot_hardware/msg/detail/can_frame__type_support.s"
@@ -2288,6 +2850,12 @@ help:
 	@echo "... rosidl_typesupport_introspection_c/robot_hardware/msg/detail/jupiter_feedback__type_support.o"
 	@echo "... rosidl_typesupport_introspection_c/robot_hardware/msg/detail/jupiter_feedback__type_support.i"
 	@echo "... rosidl_typesupport_introspection_c/robot_hardware/msg/detail/jupiter_feedback__type_support.s"
+	@echo "... rosidl_typesupport_introspection_c/robot_hardware/msg/detail/oberon_encoders__type_support.o"
+	@echo "... rosidl_typesupport_introspection_c/robot_hardware/msg/detail/oberon_encoders__type_support.i"
+	@echo "... rosidl_typesupport_introspection_c/robot_hardware/msg/detail/oberon_encoders__type_support.s"
+	@echo "... rosidl_typesupport_introspection_c/robot_hardware/msg/detail/power_board_feedback__type_support.o"
+	@echo "... rosidl_typesupport_introspection_c/robot_hardware/msg/detail/power_board_feedback__type_support.i"
+	@echo "... rosidl_typesupport_introspection_c/robot_hardware/msg/detail/power_board_feedback__type_support.s"
 	@echo "... rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/can_frame__type_support.o"
 	@echo "... rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/can_frame__type_support.i"
 	@echo "... rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/can_frame__type_support.s"
@@ -2306,6 +2874,12 @@ help:
 	@echo "... rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/jupiter_feedback__type_support.o"
 	@echo "... rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/jupiter_feedback__type_support.i"
 	@echo "... rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/jupiter_feedback__type_support.s"
+	@echo "... rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.o"
+	@echo "... rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.i"
+	@echo "... rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/oberon_encoders__type_support.s"
+	@echo "... rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.o"
+	@echo "... rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.i"
+	@echo "... rosidl_typesupport_introspection_cpp/robot_hardware/msg/detail/power_board_feedback__type_support.s"
 	@echo "... src/canable.o"
 	@echo "... src/canable.i"
 	@echo "... src/canable.s"
@@ -2315,6 +2889,12 @@ help:
 	@echo "... src/jupiter.o"
 	@echo "... src/jupiter.i"
 	@echo "... src/jupiter.s"
+	@echo "... src/oberon.o"
+	@echo "... src/oberon.i"
+	@echo "... src/oberon.s"
+	@echo "... src/power_board.o"
+	@echo "... src/power_board.i"
+	@echo "... src/power_board.s"
 .PHONY : help
 
 

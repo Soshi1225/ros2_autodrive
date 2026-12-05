@@ -1,1 +1,1 @@
-/home/tsosh/auto_ws/build/robot_sim/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/robot_sim
+rclcpp;std_msgs;urdf;rclcpp_components;ament_index_cpp;geometry_msgs;nav_msgs;sensor_msgs;tf2_ros;robot_navigation;robot_description;launch_ros;launch_xml;ament_lint_auto;ament_lint_common

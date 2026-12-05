@@ -1,6 +1,6 @@
 # CMake generated Testfile for 
-# Source directory: /home/tsosh/auto_ws/src/robot_description
-# Build directory: /home/tsosh/auto_ws/build/robot_description
+# Source directory: /home/robot6/ros2_autodrive/src/robot_description
+# Build directory: /home/robot6/ros2_autodrive/build/robot_description
 # 
 # This file includes the relevant testing commands required for 
 # testing this directory and lists subdirectories to be tested as well.

@@ -1,2 +1,0 @@
-Invoking command in '/home/tsosh/auto_ws/build/robot_sim': /usr/bin/cmake /home/tsosh/auto_ws/src/robot_sim -DCMAKE_INSTALL_PREFIX=/home/tsosh/auto_ws/install/robot_sim
-Invoked command in '/home/tsosh/auto_ws/build/robot_sim' returned '1': /usr/bin/cmake /home/tsosh/auto_ws/src/robot_sim -DCMAKE_INSTALL_PREFIX=/home/tsosh/auto_ws/install/robot_sim

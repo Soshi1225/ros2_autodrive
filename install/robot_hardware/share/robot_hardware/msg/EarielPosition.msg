@@ -1,1 +1,3 @@
-/home/tsosh/auto_ws/src/robot_hardware/CAN/msg/EarielPosition.msg
+# Raw counts from CAN ID 0x103.
+int32 x
+int32 y
