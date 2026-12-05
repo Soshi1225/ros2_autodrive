@@ -1,0 +1,12 @@
+/arial_odometry:
+  ros__parameters:
+    # Set signed conversion factors for the real device before starting the node.
+    # For 1 mm/count use 0.001. For degrees use 0.017453292519943295 rad/degree.
+    x_m_per_count: 0.0
+    y_m_per_count: 0.0
+    yaw_rad_per_unit: 0.0
+    yaw_offset_rad: 0.0
+    max_sample_age: 0.2  # seconds
+    odom_frame: odom
+    base_frame: base_link
+    publish_tf: true

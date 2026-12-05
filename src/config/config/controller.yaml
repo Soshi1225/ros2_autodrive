@@ -1,0 +1,16 @@
+/joy_node:
+  ros__parameters:
+    autorepeat_rate: 20.0
+
+/joy_to_twist:
+  ros__parameters:
+    max_xy_speed_m_s: 2.0
+    slow_max_xy_speed_m_s: 1.0
+    max_yaw_speed_rad_s: 6.283
+    slow_max_yaw_speed_rad_s: 3.1415
+    joy_timeout_sec: 0.5
+    enable_speed_limit_release: true
+    left_stick_release_button: 7
+    left_stick_x_axis: 0
+    left_stick_y_axis: 1
+    left_stick_motion_threshold: 0.1

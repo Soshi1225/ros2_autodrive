@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<launch>
+  <arg name="use_sim_time" default="false" />
+  <arg name="robot_model"
+       default="$(find-pkg-share config)/config/urdf/robot.urdf" />
+  <node_container pkg="rclcpp_components" exec="component_container"
+                  name="description_container" namespace="/">
+    <composable_node pkg="robot_state_publisher"
+                     plugin="robot_state_publisher::RobotStatePublisher"
+                     name="robot_state_publisher">
+      <param name="use_sim_time" value="$(var use_sim_time)" type="bool" />
+      <param name="robot_description" value="$(file-content '$(var robot_model)')" type="str" />
+    </composable_node>
+  </node_container>
+</launch>

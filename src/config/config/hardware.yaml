@@ -1,0 +1,29 @@
+/canable:
+  ros__parameters:
+    can_interface: can0
+
+/jupiter:
+  ros__parameters:
+    dip: 0
+    # Supply the firmware IDs to enable the corresponding features.
+    command_base_id: -1
+    motor_type_id: -1
+    status_id: -1
+    pid_id: 1536
+    feedback_base_id: 1792
+
+/oberon:
+  ros__parameters:
+    base_id: 272
+    dip: 0
+
+/main:
+  ros__parameters:
+    power_button: 0
+    # Set to the firmware's velocity control mode before enabling RPM commands.
+    jupiter_rpm_mode: -1
+    joint_states_topic: joint_states
+    wheel_joints:
+      - RoboMaster_M3508_P19_Brushless_DC_Gear_Motor_Non_Cable_1__o26_omuni_01_01_1
+      - RoboMaster_M3508_P19_Brushless_DC_Gear_Motor_Non_Cable_4__o26_omuni_01_01_6
+      - RoboMaster_M3508_P19_Brushless_DC_Gear_Motor_Non_Cable_5__o26_omuni_01_01_7

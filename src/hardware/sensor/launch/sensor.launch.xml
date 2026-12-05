@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<launch>
+  <arg name="start_arial_odometry" default="true" />
+  <arg name="start_lidar" default="true" />
+  <arg name="start_description" default="$(var start_lidar)" />
+  <arg name="arial_odometry_config"
+       default="$(find-pkg-share config)/config/arial_odometry.yaml" />
+  <arg name="hokuyo_scan_config"
+       default="$(find-pkg-share config)/config/hokuyo_scan.yaml" />
+
+  <include if="$(var start_description)"
+           file="$(find-pkg-share description)/launch/description.launch.xml" />
+  <node_container pkg="rclcpp_components" exec="component_container"
+                  name="sensor_container" namespace="/">
+    <composable_node if="$(var start_arial_odometry)" pkg="sensor"
+                     plugin="sensor::ArialOdometry" name="arial_odometry" namespace="/">
+      <param from="$(var arial_odometry_config)" />
+    </composable_node>
+    <composable_node if="$(var start_lidar)" pkg="sensor"
+                     plugin="sensor::HokuyoScan" name="hokuyo_scan" namespace="/">
+      <param from="$(var hokuyo_scan_config)" />
+    </composable_node>
+  </node_container>
+</launch>

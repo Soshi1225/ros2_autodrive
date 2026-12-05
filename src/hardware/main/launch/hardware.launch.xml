@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<launch>
+  <arg name="hardware_config" default="$(find-pkg-share config)/config/hardware.yaml" />
+  <arg name="joint_states_topic" default="joint_states" />
+
+  <include file="$(find-pkg-share can)/launch/hardware.launch.xml">
+    <arg name="hardware_config" value="$(var hardware_config)" />
+  </include>
+
+  <load_composable_node target="/hardware_container">
+    <composable_node pkg="main" plugin="robot_hardware::Main" name="main" namespace="/">
+      <extra_arg name="use_intra_process_comms" value="true" />
+      <param from="$(var hardware_config)" />
+      <remap from="joint_states" to="$(var joint_states_topic)" />
+    </composable_node>
+  </load_composable_node>
+
+  <include file="$(find-pkg-share description)/launch/description.launch.xml" />
+  <include file="$(find-pkg-share sensor)/launch/sensor.launch.xml">
+    <arg name="start_description" value="false" />
+  </include>
+  <include file="$(find-pkg-share navigation)/launch/navigation.launch.xml" />
+</launch>

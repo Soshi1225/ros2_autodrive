@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<launch>
+  <arg name="hardware_config" default="$(find-pkg-share config)/config/hardware.yaml" />
+  <node_container pkg="rclcpp_components"
+                  exec="component_container"
+                  name="hardware_container"
+                  namespace="/">
+    <composable_node pkg="can"
+                     plugin="robot_hardware::Canable"
+                     name="canable"
+                     namespace="/">
+      <extra_arg name="use_intra_process_comms" value="true" />
+      <param from="$(var hardware_config)" />
+    </composable_node>
+    <composable_node pkg="can" plugin="robot_hardware::Arial" name="arial">
+      <extra_arg name="use_intra_process_comms" value="true" />
+    </composable_node>
+    <composable_node pkg="can" plugin="robot_hardware::Jupiter" name="jupiter" namespace="/">
+      <extra_arg name="use_intra_process_comms" value="true" />
+      <param from="$(var hardware_config)" />
+    </composable_node>
+    <composable_node pkg="can" plugin="robot_hardware::PowerBoard" name="power_board">
+      <extra_arg name="use_intra_process_comms" value="true" />
+    </composable_node>
+    <composable_node pkg="can" plugin="robot_hardware::Oberon" name="oberon" namespace="/">
+      <extra_arg name="use_intra_process_comms" value="true" />
+      <param from="$(var hardware_config)" />
+    </composable_node>
+  </node_container>
+</launch>

@@ -1,0 +1,8 @@
+/hokuyo_scan:
+  ros__parameters:
+    # Keep host empty for USB/serial. Set an IPv4 address for Ethernet.
+    device: /dev/ttyACM0
+    baud: 115200
+    host: ""
+    port: 10940
+    frame_id: lidar_link

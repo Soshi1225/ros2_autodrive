@@ -1,3 +1,0 @@
-robot_navigation::CsvMap;lib/librobot_navigation_components.so
-robot_navigation::MapDisplay;lib/librobot_navigation_components.so
-robot_navigation::WheelKinematics;lib/librobot_navigation_components.so

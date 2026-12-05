@@ -1,4 +1,0 @@
-PLUGIN;lib/librviz_base_sim_component.so
-RvizBaseSim;lib/librviz_base_sim_component.so
-EXECUTABLE;lib/librviz_base_sim_component.so
-rviz_base_sim_node;lib/librviz_base_sim_component.so

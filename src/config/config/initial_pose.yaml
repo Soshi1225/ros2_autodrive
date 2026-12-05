@@ -1,0 +1,6 @@
+# Loaded by both navigation and simulation. Metres and radians.
+/**:
+  ros__parameters:
+    initial_x: 3.0
+    initial_y: 1.0
+    initial_yaw: 0.0

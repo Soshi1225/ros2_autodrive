@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<launch>
+  <arg name="robot_model"
+       default="$(find-pkg-share config)/config/urdf/robot.urdf" />
+  <arg name="navigation_config"
+       default="$(find-pkg-share config)/config/navigation.yaml" />
+  <arg name="controller_config" default="$(find-pkg-share config)/config/controller.yaml" />
+  <arg name="initial_pose_config" default="$(find-pkg-share config)/config/initial_pose.yaml" />
+  <arg name="start_joy_node" default="true" />
+  <arg name="map_markers" default="true" />
+  <arg name="wheel_animation" default="true" />
+  <arg name="use_sim_time" default="false" />
+  <arg name="line_segments_path"
+       default="$(find-pkg-share config)/config/map/line_segments.csv" />
+  <arg name="circles_path"
+       default="$(find-pkg-share config)/config/map/circles.csv" />
+
+  <node_container pkg="rclcpp_components"
+                  exec="component_container"
+                  name="rviz_base_sim_container"
+                  namespace="/">
+    <composable_node pkg="sim"
+                     plugin="RvizBaseSim"
+                     name="rviz_base_sim"
+                     namespace="/">
+      <param name="use_sim_time" value="$(var use_sim_time)" type="bool" />
+      <param from="$(var initial_pose_config)" />
+      <param name="line_segments_path" value="$(var line_segments_path)" />
+      <param name="circles_path" value="$(var circles_path)" />
+    </composable_node>
+  </node_container>
+  <include file="$(find-pkg-share description)/launch/description.launch.xml">
+    <arg name="robot_model" value="$(var robot_model)" />
+    <arg name="use_sim_time" value="$(var use_sim_time)" />
+  </include>
+  <include file="$(find-pkg-share navigation)/launch/navigation.launch.xml">
+    <arg name="navigation_config" value="$(var navigation_config)" />
+    <arg name="controller_config" value="$(var controller_config)" />
+    <arg name="initial_pose_config" value="$(var initial_pose_config)" />
+    <arg name="start_joy_node" value="$(var start_joy_node)" />
+    <arg name="map_markers" value="$(var map_markers)" />
+    <arg name="wheel_animation" value="$(var wheel_animation)" />
+    <arg name="use_sim_time" value="$(var use_sim_time)" />
+    <arg name="line_segments_path" value="$(var line_segments_path)" />
+    <arg name="circles_path" value="$(var circles_path)" />
+  </include>
+</launch>

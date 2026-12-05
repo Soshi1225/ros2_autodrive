@@ -1,2 +1,0 @@
-uint8 power_status
-uint32 milli_ampere
